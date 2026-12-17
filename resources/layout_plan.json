@@ -1,0 +1,131 @@
+{
+ "Scr_Item_AchieveMaximumPowerOutput": [
+  {
+   "page": 0,
+   "element": "Name",
+   "id": "27cbde36e09a474db047a4b5c6519ba2",
+   "fs1": 24.0,
+   "dy": -4,
+   "sx": 540
+  },
+  {
+   "page": 0,
+   "element": "Body",
+   "id": "5389da6e3a9a4440ad781da6f418c644",
+   "fs1": 26.0,
+   "dy": 0
+  },
+  {
+   "page": 0,
+   "element": "Body",
+   "id": "bb1a50812fbf42eda2ae37794da0330e",
+   "fs1": 21.0,
+   "dy": 0
+  },
+  {
+   "page": 0,
+   "element": "Memo",
+   "id": "1141ca86625e48d3ba58a79ea9e05403",
+   "sx": 520,
+   "sy": 170,
+   "dy": 31
+  },
+  {
+   "page": 2,
+   "element": "Body",
+   "id": "5d87d5189dea468d930bd4e6eeac7066",
+   "sx": 590,
+   "sy": 500,
+   "dy": 15
+  },
+  {
+   "page": 2,
+   "element": "Memo",
+   "id": "770cb3ec743742d3a5e99e4ef6712ce2",
+   "sx": 520,
+   "sy": 160,
+   "dy": 10
+  },
+  {
+   "page": 0,
+   "element": "Body",
+   "id": "316eccca",
+   "dy": 6
+  }
+ ],
+ "Scr_Item_Bundlebugs": [
+  {
+   "page": 1,
+   "element": "Body",
+   "id": "7834177b",
+   "sy": 300
+  },
+  {
+   "page": 2,
+   "element": "Body",
+   "id": "4319ed8c",
+   "sx": 360,
+   "sy": 260,
+   "dy": -20
+  }
+ ],
+ "Scr_Item_Ikane": [
+  {
+   "page": 1,
+   "element": "Body",
+   "id": "73a38b6d",
+   "sx": 560,
+   "sy": 760
+  }
+ ],
+ "Scr_Item_SafetyGuidelines": [
+  {
+   "page": 0,
+   "element": "Heading",
+   "id": "e924bfec",
+   "sy": 46
+  }
+ ],
+ "Scr_Item_Sample": [
+  {
+   "page": 0,
+   "element": "Name",
+   "id": "27cbde36",
+   "sy": 70
+  },
+  {
+   "page": 1,
+   "element": "Date",
+   "id": "12793688",
+   "sy": 90,
+   "dy": -8
+  },
+  {
+   "page": 1,
+   "element": "Body",
+   "id": "1ad68c3c",
+   "dy": -20
+  }
+ ],
+ "Scr_Item_Sample_2": [
+  {
+   "page": 0,
+   "element": "Name",
+   "id": "27cbde36",
+   "sy": 70
+  },
+  {
+   "page": 1,
+   "element": "Date",
+   "id": "12793688",
+   "sy": 90,
+   "dy": -8
+  },
+  {
+   "page": 1,
+   "element": "Body",
+   "id": "1ad68c3c",
+   "dy": -20
+  }
+ ]
+}

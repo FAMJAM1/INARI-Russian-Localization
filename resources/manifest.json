@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "INARI-perevod-ru.csv": {
+      "sha256": "e75d7420320c15e165be57c23147aacd10581cb391cc7af8bee5dccfefd598e6",
+      "size": 225576
+    },
+    "boss_intro/aki_name.png": {
+      "sha256": "2d8e05846766227dfb7297632d0d44d469e53c273ecbf30d7b3a8a33a139ee59",
+      "size": 151191
+    },
+    "boss_intro/aki_name_layer.png": {
+      "sha256": "f91e4c488c6243677cebfeac9eecacd0e68a8e64d837fef6349b4c8fa9793bfa",
+      "size": 56291
+    },
+    "boss_intro/aki_title.png": {
+      "sha256": "8d718a7805c7ba713356456849da80c08b9e4b3427a19fdece425197c12b28d0",
+      "size": 73005
+    },
+    "boss_intro/aki_title_layer.png": {
+      "sha256": "11237849e64280fd927063a3d1da2c4b87a6feccee64ac29dd9f4b33bb264830",
+      "size": 21206
+    },
+    "boss_intro/kanae_name.png": {
+      "sha256": "1bef612956a08e984f4309d31249aa7a449fd7be4094f632ad16fda84fa01c31",
+      "size": 137930
+    },
+    "boss_intro/kanae_name_layer.png": {
+      "sha256": "3368e187aa88c6d9b2670addf2279550348084340ad4c12117d65a84948c1635",
+      "size": 73810
+    },
+    "boss_intro/kanae_title.png": {
+      "sha256": "ead011309d02672cd7928d93df5e1bfbf5ab9383b9fb7daea779402672a828b6",
+      "size": 15667
+    },
+    "boss_intro/kanae_title_layer.png": {
+      "sha256": "fef4e77d4e6fa85b12a0bd2c5a23fdac681987e18012c2603925b9ae8fbc69a1",
+      "size": 22854
+    },
+    "layout_plan.json": {
+      "sha256": "a5dee5362c58d595d31a3ce75abf2164249e2eb24bf70d9e0eccfe01046926d4",
+      "size": 1875
+    }
+  },
+  "game": {
+    "title": "INARI: The Seven Daughters - Playtest",
+    "steam_appid": "5573140",
+    "steam_buildid": "27313833",
+    "unity_version": "6000.3.9f1",
+    "original": {
+      "data.unity3d": {
+        "sha256": "03b1018ebb0d808ac2cb54ffd7d94404a21c6f8175c43e7f514a553dfc730ea7",
+        "size": 207363021
+      },
+      "StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle": {
+        "sha256": "f4eacd9ed8d54c87f8ed5a54877a664d65d6fab2b6acf1f761380f025d0fd69e",
+        "size": 32810
+      },
+      "StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all.bundle": {
+        "sha256": "884e52f3c34df842418fab64ed7916234b50636f32f9b61776bddc3d723dde65",
+        "size": 2056
+      },
+      "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all_2a910c33cf83be4b8ea9dad38826f9d6.bundle": {
+        "sha256": "1516b0a34646d9a63961741893d02d42ae9b39f5e4e0f07a5450977392993d29",
+        "size": 102947867
+      },
+      "StreamingAssets/aa/catalog.bin": {
+        "sha256": "7b2f129b7c555d7e233acf8b1b743ad07c0841e0a4ad7f1cc2fe3e968f60a6f7",
+        "size": 24757
+      }
+    }
+  }
+}

@@ -1,0 +1,1517 @@
+﻿table;idx;id;en;ko;ru
+DialogueTable;1;124639420789809165;Look how <bounce><color=#FFC2CA>pleased</bounce> <color=white>they are.;이 아이들이 <bounce><color=#FFC2CA>이렇게나</bounce> <color=white>좋아한단 건,;Посмотрите, как они <bounce><color=#FFC2CA>радуются</bounce> <color=white>!
+DialogueTable;2;124639420789809167;Yes, Princess.;네, <waitfor=0.4>공주님.;Да, принцесса.
+DialogueTable;3;124639421007912960;Xe;메이;Мэй
+DialogueTable;4;124639421007912961;X ea comm;어떻게 할 거야?;Что будешь делать?
+DialogueTable;5;124639421007912962;Niam q;Player;Игрок
+DialogueTable;6;124639421007912963;Niam quis nostr;그 얘기, 조금 더 들려줘.;Расскажи об этом ещё немного.
+DialogueTable;7;124639421007912964;Niam q;Player;Игрок
+DialogueTable;8;124639421007912965;Fugiat nulla par;…그래서 결국 어떻게 됐는데?;…И чем же всё закончилось?
+DialogueTable;9;124639421007912966;Niam q;Player;Игрок
+DialogueTable;10;124639421007912967;Ut enim ad;알겠어. 출발하자.;Понятно. Пошли.
+DialogueTable;11;124639421179879426;Niam quisn;조금 더 이야기한다;Продолжить разговор
+DialogueTable;12;124639421179879427;Iam qui;바로 출발한다;Сразу отправляемся
+DialogueTable;13;124753728597139457;<shake>Like... <waitfor=0.4>you could ever... <waitfor=0.4>understand...;<shake>답한대도... <waitfor=0.4>네가 이해할 수 있을까?;<shake>Как будто... <waitfor=0.4>ты вообще способен... <waitfor=0.4>понять...
+DialogueTable;14;124761919082995713;......;......;......
+DialogueTable;15;124767818757447681;<size=30>'Cause <waitfor=0.2>{impact t=1}whatever{/impact} <waitfor=0.4>happens down here... ;<size=30>이곳에서 <waitfor=0.2>{impact t=1}무슨 일이{/impact} <waitfor=0.2>있었는지,;<size=30>Ведь <waitfor=0.2>{impact t=1}что бы ни{/impact} <waitfor=0.4>случилось здесь, внизу...
+DialogueTable;16;124713118095908864;Izuna, <waitfor=0.3><speed=5><size=30>the Reaper <speed=1><size=25><waitfor=0.3>was it?;사신, <size=30><waitfor=0.3>이즈나<size=25><waitfor=0.3>였지?;Идзуна, <waitfor=0.3><speed=5><size=30>Жнец, <speed=1><size=25><waitfor=0.3>не так ли?
+DialogueTable;17;125076059253121024;Ah. <waitfor=0.3>Here, <waitfor=0.4>courtesy is for guests,;아, <waitfor=0.3>침입자에겐 예우를 갖출 필요가 없다고...;Ах. <waitfor=0.3>У нас <waitfor=0.4>учтивость подобает гостям,
+DialogueTable;18;125076210885599233;<size=30>{impact s=0.36 t=1}not intruders.{/impact};<size=30>{impact s=0.25 t=1}그렇게, {/impact}<waitfor=0.4>가르쳐 두었거든.;<size=30>{impact s=0.36 t=1}а не захватчикам.{/impact}
+DialogueTable;19;125079035787091969;I see our boy did his part.;그 애가 잘 기억한 모양이네.;Вижу, наш мальчик справился.
+DialogueTable;20;125079998103035905;… ;… ;… 
+DialogueTable;21;125135844623261696;<shake><speed=0.5>So this is how…;<shake>이런 식으로,;<shake><speed=0.5>Значит, вот как…
+DialogueTable;22;125135974382444545;<shake>you reaped every one of my soldiers' souls.;<shake>내 병사들의 영혼을… <waitfor=0.3>전부 거두어 갔단 거지.;<shake>ты забрала души всех моих солдат.
+DialogueTable;23;125136776773771265;<shake t=1>All for what?</shake>;<shake t=1>무엇을 위해?;<shake t=1>И ради чего?</shake>
+DialogueTable;24;125136870193504257;<shake><speed=0.5>My life?<waitfor=0.3><size=30> The <i>Crimson Blossoms?</i>;<shake><speed=0.5>나의 목숨?<size=30> <waitfor=0.3>그깟 복사꽃?;<shake><speed=0.5>Моей жизни?<waitfor=0.3><size=30> <i>Алых цветов?</i>
+DialogueTable;25;125137484122169345;<size=30>You claim our land in the High Realm's name...;이 모든 것이 하늘의 것이라 주장하지만...;<size=30>Ты посягаешь на наши земли от имени Небесного мира...
+DialogueTable;26;125137579433533441;<size=30>{impact t=1}But no.{/impact} <waitfor=1.0>I have given you<waitfor=0.4> <size=35>{impact t=1}nothing.{/impact};<size=30>천만에. <waitfor=1.0>난 <waitfor=0.4> <size=35>그 무엇도 <size=30>넘겨주지 않겠어.;<size=30>{impact t=1}Но нет.{/impact} <waitfor=1.0>Я не отдала тебе<waitfor=0.4> <size=35>{impact t=1}ничего.{/impact}
+DialogueTable;27;125138180095614977;<speed=5>I am their princess.<waitfor=1>;<speed=5>그들의 공주야.<waitfor=1>;<speed=5>Я их принцесса.<waitfor=1>
+DialogueTable;28;125163252399218689;Born to die, <waitfor=0.3>yet they never cease to live...;나는 죽어가려 태어났음에도 <waitfor=0.3>살아 있길 멈추지 않는 그들을,;Рождённые, чтобы умереть, <waitfor=0.3>они всё же не перестают жить...
+DialogueTable;29;125376643642236929;<color=#AA944AFF>a single vessel holding seven <waitfor=0.3>shall strike at the dragon's neck.;<color=#AA944AFF>일곱은 하나의 그릇에 깃들어<waitfor=0.3> 용의 목을 칠 것이다.;<color=#AA944AFF>единый сосуд, вместивший семерых, <waitfor=0.3>поразит дракона в шею.
+DialogueTable;30;125376714840547329;<color=#ACA69EFF>By seven...;<color=#ACA69EFF>일곱이라면...;<color=#ACA69EFF>Семеро...
+DialogueTable;31;125376779306999809;<color=#BEBEC2FF>Yes, <waitfor=0.3>my daughters, <waitfor=0.4>most likely.;<color=#BEBEC2FF>그래, <waitfor=0.3>공주들을<waitfor=0.4> 의미하는 것이겠지.;<color=#BEBEC2FF>Да, <waitfor=0.3>скорее всего, <waitfor=0.4>мои дочери.
+DialogueTable;32;125376815562563585;<color=#BEBEC2FF>Such daydreams I have regarded as... <waitfor=0.7>mere folly on the part of mortals, until now.<waitfor=0.7> Foolish. <waitfor=0.7>Childish...;<color=#BEBEC2FF>불경함에 대한 상상은... <waitfor=0.7>필멸자들의 어리석고도 <waitfor=0.7>철없는 <br>유희에 지나지 않는다 여겨 왔으나,;<color=#BEBEC2FF>До сих пор я считал подобные мечтания... <waitfor=0.7>лишь глупостью смертных.<waitfor=0.7> Безрассудной. <waitfor=0.7>Детской...
+DialogueTable;33;125376840707416065;"<color=#BEBEC2FF>But when my own daughters entertain such notions... <waitfor=0.4>
+as their father, <waitfor=0.4>I cannot condone it.";<color=#BEBEC2FF>그 주체가 나의 딸들이라면... <waitfor=0.4>아비 된 자로서, <waitfor=0.4><br>단지 묵인할 수만은 없겠더구나.;"<color=#BEBEC2FF>Но когда такие мысли посещают моих собственных дочерей... <waitfor=0.4>
+как отец, <waitfor=0.4>я не могу этого допустить."
+DialogueTable;34;125376907984052225;<color=#BEBEC2FF>Each of my princesses governs her domain <br>with brilliance and... <waitfor=0.8><i>character.;<color=#BEBEC2FF>저마다의 총명함과 <waitfor=0.4>고집으로 <waitfor=0.2>제 영지를 다스리는 공주들이;<color=#BEBEC2FF>Каждая из моих принцесс правит своими землями <br>с блеском и... <waitfor=0.8><i>своенравием.
+DialogueTable;35;125376969250250753;<color=#BEBEC2FF>it would be unfortunate indeed.;<color=#BEBEC2FF>그것만큼...<waitfor=0.4> 난감한<waitfor=0.4> 일도 없을 테니.;<color=#BEBEC2FF>Это было бы весьма прискорбно.
+DialogueTable;36;125399291973672960;<color=#ACA69EFF>...Yes, <waitfor=0.4>my Lord.;<color=#ACA69EFF>... <waitfor=0.4>부르셨습니까, <waitfor=0.3>주군.;<color=#ACA69EFF>...Да, <waitfor=0.4>мой господин.
+DialogueTable;37;125399357497090049;<color=#ACA69EFF>I am your blade, your shadow.;<color=#ACA69EFF>저는 주군의 칼날이오,;<color=#ACA69EFF>Я ваш клинок, ваша тень.
+DialogueTable;38;125399376916717569;<color=#ACA69EFF>I am forged by your will;<color=#ACA69EFF>주군의 그림자입니다.;<color=#ACA69EFF>Я выкована вашей волей
+DialogueTable;39;125399395971440641;<color=#ACA69EFF>and cast by your light.;<color=#ACA69EFF>주군의 뜻을 위해 벼려지고,;<color=#ACA69EFF>и рождена вашим светом.
+DialogueTable;40;125409882025041920;<color=#BEBEC2FF>As the order of this world <waitfor=0.4>I so decree...<waitfor=2.5>;<color=#BEBEC2FF>나의 <waitfor=0.4>가장 충직한 집행자, <waitfor=0.4>이즈나여.;<color=#BEBEC2FF>Как воплощение порядка этого мира, <waitfor=0.4>я повелеваю...<waitfor=2.5>
+DialogueTable;41;126558457576824833;You will await His orders.;그분의 명을 기다려.;Ожидай Его приказов.
+DialogueTable;42;126920688512540672;......;......;......
+DialogueTable;43;128356683829166080;<color=#BEBEC2FF>Izuna.;<color=#BEBEC2FF>이즈나.;<color=#BEBEC2FF>Идзуна.
+DialogueTable;44;128358864305209345;<color=#BEBEC2FF>Your oath. <waitfor=0.5>Recite it for me once more.;<color=#BEBEC2FF>네 맹세를, <waitfor=0.4>다시금 읊어 보거라.;<color=#BEBEC2FF>Твоя клятва. <waitfor=0.5>Произнеси её ещё раз.
+DialogueTable;45;128359064046354433;<color=#BEBEC2FF>In the Mortal Realm...;<color=#BEBEC2FF>지상의 이들 사이에서...;<color=#BEBEC2FF>В мире смертных...
+DialogueTable;46;128359106387853313;<color=#BEBEC2FF>they speak of a prophecy,<waitfor=1.0> its origin unknown.;<color=#BEBEC2FF>출처 모를 <waitfor=0.3>예언이, <waitfor=1.0>하나 떠돌고 있더구나.;<color=#BEBEC2FF>говорят о пророчестве,<waitfor=1.0> происхождение которого неизвестно.
+DialogueTable;47;128378425700204545;<color=#AA944AFF>On the day the golden rain returns <waitfor=0.3>to split heaven and earth,;<color=#AA944AFF>금빛 폭우가 돌아와 천지를 가르는 날,;<color=#AA944AFF>В день, когда золотой дождь вновь прольётся, <waitfor=0.3>разделив небо и землю,
+DialogueTable;48;128434344702603264;Judging by the <color=#FFC2CA>freshness<color=white> of the petals,;꽃잎의 <color=#FFC2CA>신선도<color=white>로 보나, ;Судя по <color=#FFC2CA>свежести<color=white> лепестков
+DialogueTable;49;128434414999138305;and how much<color=#FFC2CA> energy <color=white>they hold...;머금고 있는 <color=#FFC2CA>동력의 밀도<color=white>로 보나…;и количеству <color=#FFC2CA>энергии<color=white> в них...
+DialogueTable;50;128434871293276161;<color=#DAD1D1FF><size=30><shine=#FFFFFFFF w=0.69 f=7.37><wave>Good!</wave></shine>;<color=#DAD1D1FF><size=30><shine=#FFFFFFFF w=0.81 f=7.37><wave>좋았어.;<color=#DAD1D1FF><size=30><shine=#FFFFFFFF w=0.69 f=7.37><wave>Отлично!</wave></shine>
+DialogueTable;51;128435041321971713;The numbers seem promising.;수치상으로 흠잡을 곳은 없는 것 같습니다.;Судя по цифрам, результаты обнадёживают.
+DialogueTable;52;128435311481286657;Now we just have to <size=30><color=#FFF0C2>increase<color=white><size=25> the produce…<waitfor=1.5>;이제 그대로 <size=30><color=#FFF0C2>생산량만 늘리면…;Теперь осталось лишь <size=30><color=#FFF0C2>увеличить<color=white><size=25> объём производства…<waitfor=1.5>
+DialogueTable;53;128436201403543553;{impact s=0.31 t=1}<size=30><waitfor=0.1>Princess!{/impact};{impact s=0.31 t=1}<size=35><waitfor=0.1>공주님! {/impact};{impact s=0.31 t=1}<size=30><waitfor=0.1>Принцесса!{/impact}
+DialogueTable;54;128436977563693057;<shake><size=25>The-The Reaper...! <waitfor=0.3><size=30><color=#F5D720FF>{impact t=1}The Reaper {/impact}<waitfor=0.3><size=25><color=white>has infiltrated the castle!;<size=25><shake>사, <waitfor=0.2>사신입니다. <waitfor=0.3>천계에서 <size=30>{impact t=1}<waitfor=0.2>사신을 보내 {/impact}<size=25><waitfor=0.2>침공해 왔습니다! ;<shake><size=25>Ж-Жнец...! <waitfor=0.3><size=30><color=#F5D720FF>{impact t=1}Жнецу {/impact}<waitfor=0.3><size=25><color=white>удалось проникнуть в замок!
+DialogueTable;55;128437329511936001;<size=30><shake t=1.11><color=#D60020>She... <waitfor=0.3>She is headed this way.;<size=25><shake t=1.11>그리고... <waitfor=0.4>그녀가... <waitfor=0.4><color=#D60020><size=30>지금 이곳으로 향하고 있습니다.;<size=30><shake t=1.11><color=#D60020>Она... <waitfor=0.3>Она направляется сюда.
+DialogueTable;56;128437668483002369;What is the meaning of this?;... <waitfor=0.4>뭐? <waitfor=0.4>지금 무슨 이야기를...;Что всё это значит?
+DialogueTable;57;128438975230996481;"The... <waitfor=0.2>The executioner known as <size=30><color=yellow>the Reaper<color=white> <size=25><waitfor=0.4>
+breached the castle walls at sunset...";해가 질 무렵,<waitfor=0.4> <color=yellow><size=30>사신<size=25><color=white>이라 불리는 집행자가 잠입하여…;"На... <waitfor=0.2>На закате та, кого называют <size=30><color=yellow>Жнецом<color=white>, <size=25><waitfor=0.4>
+прорвалась за стены замка..."
+DialogueTable;58;128439018214223873;She claims you've been stripped of your title.;공주님께서 폐위되셨단 말을 전했다고 합니다.;Она утверждает, что вас лишили титула.
+DialogueTable;59;128439071108591617;And those stationed there...<waitfor=0.3> They... <waitfor=0.3>They...;<shake>머지않아… <waitfor=0.2>성벽의 수비 병력이… <waitfor=0.2>전부...;А те, кто стоял на страже...<waitfor=0.3> Они... <waitfor=0.3>Они...
+DialogueTable;60;128439266064035841;Very well.;일단 알겠으니,;Что ж.
+DialogueTable;61;128439330438213633;<size=30><size=30>Evacuate everyone from the castle.;<size=30>궁전 안의 사람들부터 전부 대피시켜.;<size=30><size=30>Эвакуируйте всех из замка.
+DialogueTable;62;128439502610198529;<size=35><speed=5>At once!<waitfor=1>;<size=35><speed=5>어서!<waitfor=1>;<size=35><speed=5>Немедленно!<waitfor=1>
+DialogueTable;63;128439841262497793;<size=30><waitfor=0.1>{impact s=0.17 t=1}Yes,{/impact} <waitfor=0.3>{impact s=0.21 t=1}Princess!{/impact};<size=30>{impact s=0.2 t=1}네,{/impact} <waitfor=0.2>{impact s=0.26 t=1}공주님!{/impact};<size=30><waitfor=0.1>{impact s=0.17 t=1}Слушаюсь,{/impact} <waitfor=0.3>{impact s=0.21 t=1}Принцесса!{/impact}
+DialogueTable;64;128440925477498881;<color=#676767>Ikane warned us of this...<waitfor=0.5> So it's true.<waitfor=1.0>;<color=#676767>이카네의 경고가… <waitfor=0.5>사실이었어.<waitfor=1.0>;<color=#676767>Иканэ предупреждала нас об этом...<waitfor=0.5> Значит, это правда.<waitfor=1.0>
+DialogueTable;65;128442627098243073;{impact s=0.3 t=1}Princess,{/impact} <waitfor=0.3>it is too dangerous...<waitfor=1.2>;공주님, <waitfor=0.4>그건... <waitfor=0.4>너무 위험합니다.;{impact s=0.3 t=1}Принцесса,{/impact} <waitfor=0.3>это слишком опасно...<waitfor=1.2>
+DialogueTable;66;128442674577764353;If something happens to you as well...;공주님마저... <waitfor=0.3>그렇게 되신다면...;Если и с вами что-нибудь случится...
+DialogueTable;67;128442746250031105;They've sent the Reaper. <waitfor=0.3>Yuki.<waitfor=0.3> It means we're up against the <color=#FF2E49><size=30><br>High Realm's strongest blade.;사신이라면... <waitfor=0.3>천계는 그들의<color=#FF2E49> <size=30>가장 강력한 전력<size=25><color=white>을 <br>내려보낸 거야.;Они послали Жнеца. <waitfor=0.3>Юки.<waitfor=0.3> А значит, нам противостоит <color=#FF2E49><size=30><br>сильнейший клинок Небесного мира.
+DialogueTable;68;128442794367086593;<size=30>Playing it safe,;<size=30>안전하게 싸워서는,;<size=30>Одной осторожности
+DialogueTable;69;128442909005803521;won't be enough.;모두를 <waitfor=0.4>지킬 수 없어.;будет недостаточно.
+DialogueTable;70;128443543679496193;And in case things go wrong...;혹여나 일이 틀어질지도 모르니...;А если что-то пойдёт не так...
+DialogueTable;71;128443771811885057;No doubt my Father is watching from above.;이제… <waitfor=0.4>저 위에서 보고 계실 아버지께,;Несомненно, отец наблюдает за нами свыше.
+DialogueTable;72;128443937436561409;<waitfor=0.2><size=30>It's time I gave him my answer.;<size=30>마땅한 답을 드려야 할 시간이겠지.;<waitfor=0.2><size=30>Пора дать ему мой ответ.
+DialogueTable;73;129470654263074816;Could this all be <waitfor=0.4>because of the prophecy?;이 모든 게 <waitfor=0.4>그 예언 때문인 걸까요?;Неужели всё это <waitfor=0.4>из-за пророчества?
+DialogueTable;74;129788345330966528;No. <waitfor=0.3>She...;아뇨, <waitfor=0.4>공주님이라면...;Нет. <waitfor=0.3>Она...
+DialogueTable;75;129829997521092608;Every year  <waitfor=0.3><size=30><color=#FF3354>Crimson Blossoms <size=25><color=white>bloom and flourish,;해마다 이 땅에 복사꽃이 피어나 <waitfor=0.3><size=30><color=#FF3354><waitfor=0.3>세계로 퍼지고,;Каждый год  <waitfor=0.3><size=30><color=#FF3354>Алые цветы <size=25><color=white>расцветают и благоухают,
+DialogueTable;76;129849833877880832;<size=30><color=#FF3354>and cities all across the realm pulse with life.;<size=30><color=#FF3354>지상의 모든 도시들을 심장 뛰게 하는 건,;<size=30><color=#FF3354>а города по всему миру полны жизни.
+DialogueTable;77;129849882569555969;And we owe it <waitfor=0.2>all to our {impact s=0.3 t=1}Princess.{/impact}<size=30> <waitfor=0.3>Not <waitfor=0.3>your overlord.;"{impact s=0.24 t=1}전부, {/impact}<waitfor=0.3>너희 하늘이 아닌 <waitfor=0.3><speed=5><size=30>공주님<waitfor=0.3> 덕분이다.
+";И всем этим <waitfor=0.2>мы обязаны нашей {impact s=0.3 t=1}Принцессе.{/impact}<size=30> <waitfor=0.3>А не <waitfor=0.3>твоему владыке.
+DialogueTable;78;132019487745359872;<size=30>So let's end this quietly.;<size=30>그러니 조용히 끝내도록 하지.;<size=30>Так покончим с этим без лишнего шума.
+DialogueTable;79;132381249824047104;<shake>Princess Kanae.;<shake>카나에 공주.;<shake>Принцесса Канаэ.
+DialogueTable;80;132381249857601537;<color=#676767>...<waitfor=1.0>;<color=#676767>...<waitfor=1.0>;<color=#676767>...<waitfor=1.0>
+DialogueTable;81;132381252168663045;Your duty is over.;네 소임은 끝났어.;Твой долг исполнен.
+DialogueTable;82;132381252168663047;You are only returning to His embrace.;그분의 품으로 되돌아갈 뿐이니.;Ты лишь возвращаешься в Его объятия.
+DialogueTable;83;132381252168663053;...will never...;결코,;...никогда...
+DialogueTable;84;132381252168663055;...return <waitfor=0.3>to His embrace.;천신님의 품으로 <waitfor=0.3>돌아가지 않으실 겁니다.;...не вернусь <waitfor=0.3>в Его объятия.
+DialogueTable;85;132381252353212421;Then by all means, <waitfor=0.4>do your worst. <waitfor=0.4><size=30>{impact s=0.26 t=1}Izuna {/impact}<waitfor=0.3>{impact s=0.26 t=1}the Reaper.{/impact};정 그렇다면, <waitfor=0.4>어디 한번 들이밀어 봐. <waitfor=0.4><size=30>{impact s=0.26 t=1}사신 {/impact}<waitfor=0.3>{impact s=0.26 t=1}이즈나.{/impact};Что ж, <waitfor=0.4>покажи всё, на что способна. <waitfor=0.4><size=30>{impact s=0.26 t=1}Идзуна {/impact}<waitfor=0.3>{impact s=0.26 t=1}Жнец.{/impact}
+DialogueTable;86;132381252353212423;But I will defy them all.<size=30><waitfor=0.4> And kill you. <waitfor=0.4>{impact s=0.3 t=1}Time and again.{/impact};그 모든 것을 거슬러, <size=30><waitfor=1.0>{impact s=0.3 t=1}몇 번이고{/impact} <waitfor=0.4>죽여 줄 테니까.;Но я брошу вызов им всем.<size=30><waitfor=0.4> И убью тебя. <waitfor=0.4>{impact s=0.3 t=1}Снова и снова.{/impact}
+DialogueTable;87;132382126278393857;Seems the <color=#F96883FF><size=30>new cultivation method<size=25> <color=white>must have<br> done the trick.;<color=#F96883FF><size=30>새로 고안한 생육법<size=25><color=white>이 꽤나 효과가 좋은 것 같지?;Похоже, <color=#F96883FF><size=30>новый метод выращивания<size=25> <color=white>всё-таки<br> принёс плоды.
+DialogueTable;88;133954093344210945;<shake m=1>Guardian Aki, he...</shake><waitfor=0.4> has also fallen at the hands of the Reaper.;<shake m=1>아키 님 역시... </shake><waitfor=0.4><size=30>사신에게 당했습니다.;<shake m=1>Страж Аки, он...</shake><waitfor=0.4> тоже пал от руки Жнеца.
+DialogueTable;89;133954321157832705;I'm sorry, Miss Yuki. <waitfor=1.0>By the time we found him...;죄송합니다. 저희가 발견했을 땐 이미...;Простите, госпожа Юки. <waitfor=1.0>Когда мы его нашли...
+DialogueTable;90;133956286050844673;<size=35>And that oath will never be broken.;<size=35>그 맹세에 예외란 없어.;<size=35>И эта клятва никогда не будет нарушена.
+DialogueTable;91;133957313177174016;<size=35>Draw your blade, <waitfor=0.4>Reaper.;<size=35>와라, <waitfor=0.4>사신.;<size=35>Обнажи клинок, <waitfor=0.4>Жнец.
+DialogueTable;92;133959938341715968;<speed=0.5>Your people <waitfor=0.4>have a habit of ambushing.;<speed=0.5>너희는 <waitfor=0.3>기습이 버릇인가 보군.;<speed=0.5>У вас <waitfor=0.4>любят нападать из засады.
+DialogueTable;93;133960176188112897;... <waitfor=0.4>Yes.;... <waitfor=0.4>그래.;... <waitfor=0.4>Да.
+DialogueTable;94;133960472326946817;<shake>All who defy His will;<shake>천명을 막아서는 자들은,;<shake>Все, кто противится Его воле
+DialogueTable;95;133960895297339393;And the price<waitfor=0.3> was death.;그 대가는 <waitfor=0.3>죽음이었고.;И ценой<waitfor=0.3> стала смерть.
+DialogueTable;96;133961336953356289;<shake>Clever.;<shake>영리하네.;<shake>Хитро.
+DialogueTable;97;133961692206710785;<speed=0.5>But you know <waitfor=0.3><size=30><camshake=>{impact s=0.2 a=1.33 d=0.22 t=1}<speed=5>nothing {/impact}<speed=0.5><waitfor=0.3><size=25>about this place, <waitfor=0.3>Reaper.;<speed=0.5>하지만 사신 이즈나, <waitfor=0.3><size=25>넌 이곳에 대해 <waitfor=0.3><size=30>{impact s=0.3 a=1.33 d=0.22 t=1}<speed=5>아무것도{/impact} <speed=0.5><size=25><waitfor=0.3>몰라.;<speed=0.5>Но ты <waitfor=0.3><size=30><camshake=>{impact s=0.2 a=1.33 d=0.22 t=1}<speed=5>ничего {/impact}<speed=0.5><waitfor=0.3><size=25>не знаешь об этом месте, <waitfor=0.3>Жнец.
+DialogueTable;98;133961786029096961;If you want my soul, <waitfor=0.3><size=30>your fight <waitfor=0.2>is with <waitfor=0.1><size=35>{impact s=0.3 t=1}me.{/impact};내 목숨을 원한다면,<waitfor=0.3> <size=30>네 상대는 <size=35><waitfor=0.2>{impact s=0.3 t=1}나야.;Если тебе нужна моя душа, <waitfor=0.3><size=30>сражайся <waitfor=0.2>со <waitfor=0.1><size=35>{impact s=0.3 t=1}мной.{/impact}
+DialogueTable;99;133961862046662657;As for<size=30> Father, <waitfor=0.4><size=25>who brought this <color=#E82A46><size=30>calamity<size=25> <color=#FFFFFFFF>upon us...;<size=30>난 아버지께서 내리신 이 재해를, ;А что до<size=30> отца, <waitfor=0.4><size=25>навлёкшего на нас <color=#E82A46><size=30>эту беду<size=25> <color=#FFFFFFFF>...
+DialogueTable;100;133962136744214529;meet the same end.;전부 같은 결말을 맞을 뿐이니.;его постигнет та же участь.
+DialogueTable;101;134202251595956225;I cannot let it go to waste.;헛되이 쓰고 싶지 않습니다.;Я не могу позволить, чтобы это пропало даром.
+DialogueTable;102;134485936509501440;<size=35><color=#E82A46>...Let your death<waitfor=0.3> be my message to Him.;<size=30><color=#E82A46>기필코<waitfor=0.3> 네 죽음으로 답해야겠으니까.;<size=35><color=#E82A46>...Пусть твоя смерть<waitfor=0.3> станет моим посланием Ему.
+DialogueTable;103;134496875904450561;{impact s=0.45 a=1.22 t=1}<size=30>And before I am His daughter,{/impact}<waitfor=1>;{impact s=0.45 a=1.22 t=1}<size=30>나는 천신의 딸이기 전에,{/impact}<waitfor=1>;{impact s=0.45 a=1.22 t=1}<size=30>И прежде чем быть Его дочерью,{/impact}<waitfor=1>
+DialogueTable;104;134519049239347200;Don't you see how little it matters?;너희는, <waitfor=0.4><size=30>지극히<speed=0.5> {impact s=0.24 d=0.3 t=1}일부를{/impact} <size=30><speed=0.5>앗아 가며;Разве ты не видишь, как мало это значит?
+DialogueTable;105;134519241514631169;<size=30>For it is my people that bring life to this land.<waitfor=1.2>;<size=30>이 땅을 지탱하는 것은 분명 나의 인간들이고<waitfor=1.2>;<size=30>Ведь именно мой народ дарует жизнь этой земле.<waitfor=1.2>
+DialogueTable;106;134520372147994624;Princess! <waitfor=0.3>Are you hurt?;공주님! <waitfor=0.3>괜찮으십니까?;Принцесса! <waitfor=0.3>Вы не ранены?
+DialogueTable;107;134520420860641281;The Reaper is dead.;사신은 죽었어.;Жнец мёртв.
+DialogueTable;108;134520497813536769;{impact t=1}At once,{/impact} <waitfor=0.4>Princess.;{impact t=1}착수하겠습니다,{/impact} <waitfor=0.4>공주님.;{impact t=1}Немедленно исполню,{/impact} <waitfor=0.4>Принцесса.
+DialogueTable;109;134520565165670400;Assess the damage the Reaper has left in her wake,;사신의 경로를 따라 발생한 피해를 살피고,;Оцени ущерб, оставленный Жнецом,
+DialogueTable;110;134672983790665728;and report in by nightfall,<waitfor=0.3> along with a list of the fallen.;전사자들의 명단과 함께 <waitfor=0.3>밤까지 보고 부탁해.;и доложи к ночи,<waitfor=0.3> приложив список погибших.
+DialogueTable;111;135196794042662912;<size=22><color=#676767>Fate truly has <waitfor=0.4>a cruel sense of humor.;<size=22><color=#676767>하늘도 참... <waitfor=0.3> 무심하시지.;<size=22><color=#676767>У судьбы и впрямь <waitfor=0.4>жестокое чувство юмора.
+DialogueTable;112;135198880729874433;But make no mistake.;오해할까 봐 말야.;Но не обольщайся.
+DialogueTable;113;135201002183671809;<size=30>Fate may be your ally, <waitfor=0.3>and death your scythe...;<size=30>운명은 네 편이고, <waitfor=0.3>죽음은 네 도구겠지만...;<size=30>Пусть судьба на твоей стороне, <waitfor=0.3>а смерть служит тебе косой...
+DialogueTable;114;135230688024543232;It means the petals are thriving.;꽃잎들이 아주 잘 자라 주고 있단 뜻이야.;Значит, лепестки прекрасно растут.
+DialogueTable;115;135241276846981120;That <waitfor=0.3>is what flows through the veins of this realm.;그 피 흐르는 것들을 사랑했어.;Именно это <waitfor=0.3>течёт по жилам этого мира.
+DialogueTable;116;135247453819453440;<size=30><waitfor=0.1>{impact s=0.37 t=1}That{/impact} <waitfor=0.2>is far enough.;<size=30><waitfor=0.1>{impact s=0.37 t=1}거기까지다.;<size=30><waitfor=0.1>{impact s=0.37 t=1}На этом{/impact} <waitfor=0.2>всё.
+DialogueTable;117;136002013156556801;...;...;...
+DialogueTable;118;136029606731792384;;;
+DialogueTable;119;136029627330019328;<size=25><speed=0.5>Five crates to <color=yellow><size=30>Kotosen District<color=white>...;<size=30>자, <speed=0.5>잠시만요...!;<size=25><speed=0.5>Пять ящиков в <color=yellow><size=30>район Котосэн<color=white>...
+DialogueTable;120;136029793906802688;<speed=0.5>... <waitfor=0.4>Huh?;빠릿하게 안 세?;<speed=0.5>... <waitfor=0.4>А?
+DialogueTable;121;136029799388758016;;;
+DialogueTable;122;136030542195802112;<shake t=1>Hnngh... <waitfor=0.4>heave,</shake> <waitfor=1.0><size=35>{impact}HO!{/impact};...아홉, 열, 열하나. 됐고.;<shake t=1>Ух-х... <waitfor=0.4>раз,</shake> <waitfor=1.0><size=35>{impact}ДВА!{/impact}
+DialogueTable;123;136030547765837824;;;
+DialogueTable;124;136030850431008768;Oh— wait, no.;아, <waitfor=0.4>잘못 셌다.;Ой... Нет, постойте.
+DialogueTable;125;136030856030404608;;검수원 청년;Молодой инспектор
+DialogueTable;126;136031725669007360;NPC 대;집행자가 왜 여기 있겠어.;С чего бы Жнецу здесь быть?
+DialogueTable;127;136031731251625984;;;
+DialogueTable;128;136032236459737088;;이즈나;Идзуна
+DialogueTable;129;136035614799642624;(그대로 걸어가며 사라지는 NPC);야.;Эй.
+DialogueTable;130;136035618759065600;;;
+DialogueTable;131;136036300098584576;<color=#676767>... Eight, nine, ten...;<color=#676767>... 여덟, 아홉, 열...;<color=#676767>... Восемь, девять, десять...
+DialogueTable;132;136036303827320832;;검수원 청년;Молодой инспектор
+DialogueTable;133;136042989203963904;<size=25>Let's see...;어이, 아직이야? 연료만 다 차면 바로 출발할 거야.;<size=25>Так, посмотрим...
+DialogueTable;134;136042993553457152;;;
+DialogueTable;135;136048027993325568;;;
+DialogueTable;136;136048047408758784;<shake>My first day here, <waitfor=>and I’m gonna die...?;<shake>... ;<shake>Первый день на работе, <waitfor=>и я уже умру...?
+DialogueTable;137;136061618779799552;Young Handmaid;어린 시녀;Юная служанка
+DialogueTable;138;136065853365895168;<shake>W-wait, <waitfor=0.3>just a moment...<waitfor=1.0>;<shake>자, <waitfor=0.3>잠시만요...<waitfor=1.0> ;<shake>П-подождите, <waitfor=0.3>одну минутку...<waitfor=1.0>
+DialogueTable;139;136065865525182464;;;
+DialogueTable;140;136065927206617088;<shake>I haven’t made it out yet...!<waitfor=1.5>;제가 아직 대피를 못 해서요...!<waitfor=1.5>;<shake>Я ещё не успела выбраться...!<waitfor=1.5>
+DialogueTable;141;136065930889216000;;;
+DialogueTable;142;136066129439178752;(상자를 들고 사다리를 내려오며 안 보이는 곳으로 달려감<waitfor=1.0>);(상자를 들고 사다리를 내려오며 안 보이는 곳으로 달려감<waitfor=1.0>);(Спускается по лестнице с ящиком и убегает из виду<waitfor=1.0>)
+DialogueTable;143;136066133201469440;;;
+DialogueTable;144;136116698761609216;;;
+DialogueTable;145;136363112297086976;Eleven crates to Kotosen District,;코토센 지구로 열한 궤짝,;Одиннадцать ящиков в район Котосэн,
+DialogueTable;146;136363118672429056;;;
+DialogueTable;147;136363153065721856;nine crates for the Bronze Citadel, all set!;청동성으로 아홉 궤짝 준비됐습니다!;девять ящиков в Бронзовую цитадель. Всё готово!
+DialogueTable;148;136363156710572032;;;
+DialogueTable;149;136363197705699328;Why on earth would<waitfor=0.4> <size=30><color=yellow><i>the Reaper</i> <color=white><size=25>be here?;답답해 가지고. 알았으니 가 봐.;С какой стати<waitfor=0.4> <size=30><color=yellow><i>Жнецу</i> <color=white><size=25>здесь быть?
+DialogueTable;150;136363201388298240;;;
+DialogueTable;151;136363250709118976;... Yep!;... 넵!;... Ага!
+DialogueTable;152;136363256472092672;;;
+DialogueTable;153;136363298788425728;Why on earth would<waitfor=0.4> <size=30><color=yellow><i>the Reaper</i> <color=white><size=25>be here?;...?;С какой стати<waitfor=0.4> <size=30><color=yellow><i>Жнецу</i> <color=white><size=25>здесь быть?
+DialogueTable;154;136363302508773376;;;
+DialogueTable;155;136363334473564160;;이즈나;Идзуна
+DialogueTable;156;136395832058396672;;;
+DialogueTable;157;136395873938522112;Kid, you done yet? <waitfor=0.4>Soon as she’s fueled up, we’re pulling out.;어이, 아직이야? <waitfor=0.4>연료만 다 차면 바로 출발할 거야.;Парень, ты ещё не закончил? <waitfor=0.4>Как заправимся, сразу отправляемся.
+DialogueTable;158;136396511963463680;<color=#676767>... Nine, <speed=0.4>ten, <speed=0.4>uh... <speed=0.4>eleven.;<color=#676767>... 아홉, <speed=0.4>열, <speed=0.4>열하나.;<color=#676767>... Девять, <speed=0.4>десять, <speed=0.4>э-э... <speed=0.4>одиннадцать.
+DialogueTable;159;136396515893526528;;;
+DialogueTable;160;136396831196135424;<color=#676767>One... <speed=0.4>two... <speed=0.4>three......;<color=#676767>하나... <speed=0.4>둘... <speed=0.4>셋......;<color=#676767>Один... <speed=0.4>два... <speed=0.4>три......
+DialogueTable;161;136396834878734336;;;
+DialogueTable;162;136397332507738112;<shake><color=#676767>Oh—! <waitfor=0.4>A-almost done, miss!;<shake>엇...! <waitfor=0.4>거의 끝났습니다!;<shake><color=#676767>Ой! <waitfor=0.4>П-почти закончил, госпожа!
+DialogueTable;163;136397338790805504;;;
+DialogueTable;164;136405622377627648;<size=30>Count faster!;<size=30>빠릿하게 안 세?;<size=30>Считай быстрее!
+DialogueTable;165;136405629868654592;;;
+DialogueTable;166;136406062045544448;<size=30>Hey.;<size=30>야.;<size=30>Эй.
+DialogueTable;167;136406065807835136;;;
+DialogueTable;168;136406201388711936;<color=#676767>... Eight, <waitfor=0.4>nine! Alright.;<color=#676767>... 여덟, 아홉! 끝.;<color=#676767>... Восемь, <waitfor=0.4>девять! Готово.
+DialogueTable;169;136406205226500096;;;
+DialogueTable;170;136406455651614720;Honestly... <waitfor=0.4>Go on, get outta here.;답답해 가지고... <waitfor=0.4>이제 가 봐.;Ну и копуша... <waitfor=0.4>Ладно, иди отсюда.
+DialogueTable;171;136406459556511744;;;
+DialogueTable;172;136406843188527104;...?;...?;...?
+DialogueTable;173;136406849752612864;;;
+DialogueTable;174;136406937354846208;<shake>Huh?;<shake>어?;<shake>А?
+DialogueTable;175;136406943868600320;;;
+DialogueTable;176;136407066803650560;;이즈나;Идзуна
+DialogueTable;177;136407136928219136;<shake>H-hey, by chance, is anything going on in the Gardens?;<shake>어이, 매화성 쪽에 무슨 일이 생겼나?;<shake>Э-эй, случайно не знаете, что происходит в Садах?
+DialogueTable;178;136407140879253504;;;
+DialogueTable;179;136411627538825216;<shake>Anything you guys should have told me...?;...?;<shake>Может, вы забыли мне о чём-то сообщить...?
+DialogueTable;180;136411631280144384;;;
+DialogueTable;181;136411831008706560;<shake>R-roger that.;...?;<shake>П-понял.
+DialogueTable;182;136411834745831424;;;
+DialogueTable;183;136411931986575360;<shake>Shut up. I'm trying to.;...?;<shake>Замолчи. Я пытаюсь.
+DialogueTable;184;136411938328363008;;;
+DialogueTable;185;136431943883374592;;이즈나;Идзуна
+DialogueTable;186;136429957746618368;...;...;...
+DialogueTable;187;136641240508653568;<shake>My first day here, <waitfor=>and I’m gonna die...?;<shake> 파견 첫날에 죽게 되다니... <waitfor=0.4>말도 안 돼...;<shake>Первый день на новом месте, <waitfor=>и я уже погибну...?
+DialogueTable;188;136641243897651202;검수원 청년;검수원 청년;Молодой инспектор
+DialogueTable;189;136641243897651203;nine crates for the Bronze Citadel, all set!;청동성으로 아홉 궤짝 준비됐습니다!;Девять ящиков для Бронзовой цитадели готовы!
+DialogueTable;190;136641243897651204;... Yep!;... 넵!;... Так точно!
+DialogueTable;191;136641243897651206;<color=#676767>... Nine, <speed=0.4>ten, <speed=0.4>uh... <speed=0.4>eleven.;<color=#676767>... 아홉, <speed=0.4>열, <speed=0.4>열하나.;<color=#676767>... Девять, <speed=0.4>десять, <speed=0.4>э-э... <speed=0.4>одиннадцать.
+DialogueTable;192;136641243901845506;<size=30>Hey.;<size=30>야.;<size=30>Эй.
+DialogueTable;193;136641243901845510;...?;...?;...?
+DialogueTable;194;136641243901845522;난 이제 아무것도 모르겠어.;난 이제 아무것도 모르겠어.;Я уже ничего не понимаю.
+DialogueTable;195;136641243901845529;<shake>Just got posted here <waitfor=>and I’m gonna die...?<waitfor=1.5>;출력을... 이 정도는 낮춰야...;<shake>Только прибыл сюда по назначению, <waitfor=>и уже погибну...?<waitfor=1.5>
+DialogueTable;196;136641243901845531;<shake>Just got posted here <waitfor=>and I’m gonna die...?<waitfor=1.5>;<shake>...!;<shake>Только прибыл сюда по назначению, <waitfor=>и уже погибну...?<waitfor=1.5>
+DialogueTable;197;136641243901845541;What is it you're holding?;계속 듣는다.|지나간다.;Что это у тебя в руках?
+DialogueTable;198;136641243901845543;What is it you're holding?;응.|생각해 볼게.;Что это у тебя в руках?
+DialogueTable;199;136641243901845545;What is it you're holding?;...;Что это у тебя в руках?
+DialogueTable;200;136641243901845549;<shake>I haven’t made it out yet...!<waitfor=1.5>;제가 아직 대피를 못 해서요...!<waitfor=1.5>;<shake>Я ещё не успел выбраться...!<waitfor=1.5>
+DialogueTable;201;136723217957994497;Still... <waitfor=0.3>We must prepare for the next attack.;다만... <waitfor=0.3>다음 침공을 대비해야겠지.;И всё же... <waitfor=0.3>Нам нужно готовиться к следующему нападению.
+DialogueTable;202;137064724237918208;... He would not act so rashly over<br> <size=30><color=#F2E655FF>words of such dubious origin.;<color=#F2E655FF>... <waitfor=0.4>어디에서 시작되었는지도 모를 문장 하나<color=white>로<waitfor=0.4><br> 이런 수를 두실 분은 아냐.;... Он не стал бы действовать столь опрометчиво из-за<br> <size=30><color=#F2E655FF>слов столь сомнительного происхождения.
+DialogueTable;203;137071625436667905;"If they seize my soul and <size=30><color=#FF2E49> take control 
+of the blossoms...";내 영혼과 <waitfor=0.3><size=30><color=#FF2E49>복사꽃의 공급망<color=white><size=25>까지 그들의 손에 들어간다면;"Если они завладеют моей душой и <size=30><color=#FF2E49> получат власть 
+над цветами..."
+DialogueTable;204;137071693208231937;<size=30>...I have to put a stop to this.;<size=30>... <waitfor=0.4>직접 막아야 해.;<size=30>...Я должна положить этому конец.
+DialogueTable;205;136641243897651207;;검수원 청년;Молодой инспектор
+DialogueTable;206;136641243901845507;;기관사;Машинист
+DialogueTable;207;136641243897651216;;이즈나;Идзуна
+DialogueTable;208;136641243897651205;;검수원 청년;Молодой инспектор
+DialogueTable;209;136641243901845511;;기관사;Машинист
+DialogueTable;210;136641243901845542;;이즈나;Идзуна
+DialogueTable;211;136641243901845530;;소녀 기계공;Девушка-механик
+DialogueTable;212;136641243901845532;;소녀 기계공;Девушка-механик
+DialogueTable;213;136641243901845544;;이즈나;Идзуна
+DialogueTable;214;137375633191682048;What is it you're holding?;...;Что это у тебя в руках?
+DialogueTable;215;137375633229430784;;이즈나;Идзуна
+DialogueTable;216;136641243901845546;;이즈나;Идзуна
+DialogueTable;217;137378175615188992;동료 기계공;동료 기계공;Коллега-механик
+DialogueTable;218;137378279185137664;동료 기계공;동료 기계공;Коллега-механик
+DialogueTable;219;137378308377493504;There you were. I was looking for—;여기 있었구나... 한참 찾았잖— ;Вот ты где. Я тебя искал —
+DialogueTable;220;137378574799683584;동료 기계공;동료 기계공;Коллега-механик
+DialogueTable;221;137378574799683585;There you were. I was looking for—;<shake>아......;Вот ты где. Я тебя искал —
+DialogueTable;222;137378630646841344;동료 기계공;동료 기계공;Коллега-механик
+DialogueTable;223;137378630646841345;There you were. I was looking for—;<shake>아......;Вот ты где. Я тебя искал —
+DialogueTable;224;137378676494778368;<shake>Just got posted here <waitfor=>and I’m gonna die...?<waitfor=1.5>;"손을 잡고 도망 나갈 때 읽고 있던 서책이 떨어지고, 
+사라진 자리에 히든 재화가 생겨난다.";<shake>Только прибыл сюда по назначению, <waitfor=>и уже погибну...?<waitfor=1.5>
+DialogueTable;225;137378676494778369;;소녀 기계공;Девушка-механик
+DialogueTable;226;137378891687739392;;;
+DialogueTable;227;137452651459592192;;;
+DialogueTable;228;137452788755939328;;;
+DialogueTable;229;137452807248625664;얼핏 듣기로는...;얼핏 듣기로는...;Краем уха слышал...
+DialogueTable;230;137452930099789824;황야의 부랑자들 입에서 나온 예언이라던데.;황야의 부랑자들 입에서 나온 예언이라던데.;Говорят, это пророчество исходило от бродяг из пустошей.
+DialogueTable;231;137452935476887552;;;
+DialogueTable;232;137453049180274688;사신이니 천계니...;사신이니 천계니...;Жнец, Небесный мир и всё такое...
+DialogueTable;233;137453054347657216;;;
+DialogueTable;234;137453128880439296;전부 우리랑은 상관 없는 옛날 이야기인 줄 알았는데.;전부 우리랑은 상관없는 옛날 이야기인 줄 알았는데.;Я думал, это всё старые сказания, которые нас не касаются.
+DialogueTable;235;137453132403654656;;;
+DialogueTable;236;137453222157565952;아, 공주님께서 앞으로 대피용 가방 하나는 꼭 챙겨 두래.;얼핏 듣기로는...;Краем уха слышал...
+DialogueTable;237;137453225789833216;;;
+DialogueTable;238;137453260971655168;... 정말 전쟁이 시작된 걸까. 천계랑, 지상이랑?;연구원 소녀 NPC 대사;Реплика NPC — девушки-исследовательницы
+DialogueTable;239;137453264499064832;;;
+DialogueTable;240;137453299580223488;에이, 설마... 이러다 말겠지. 사신도 죽었다며?;얼핏 듣기로는...;Краем уха слышал...
+DialogueTable;241;137453304772771840;;;
+DialogueTable;242;137453343922405376;에이, 설마... 이러다 말겠지. 사신도 죽었다며?;에이, 설마... 이러다 말겠지. 사신도 죽었다며?;Да ну, вряд ли... Скоро всё утихнет. Говорят, Жнец ведь тоже погиб?
+DialogueTable;243;137453349056233472;;;
+DialogueTable;244;137453434099941376;일단 저짝에 있는 생육제 표본 좀 줘 봐.;일단 저짝에 있는 생육제 표본 좀 줘 봐.;Для начала дай-ка мне образец стимулятора роста вон оттуда.
+DialogueTable;245;137453437769957376;;;
+DialogueTable;246;137453541310545920;공주님은 강하시니까.;연구원 소녀 NPC 대사;Реплика NPC — девушки-исследовательницы
+DialogueTable;247;137453546540843008;;;
+DialogueTable;248;137453591944183808;... 자, 잠깐. 뭐, 뭐야...;... 자, 잠깐. 뭐, 뭐야...;... П-погоди. Ч-что это...
+DialogueTable;249;137453597111566336;;;
+DialogueTable;250;137454127665856512;그러게...;얼핏 듣기로는...;Краем уха слышал...
+DialogueTable;251;137454133181366272;;;
+DialogueTable;252;137454289565990912;;;
+DialogueTable;253;137454310847889408;... 정말 전쟁이 시작된 걸까. 천계랑, 지상이랑?;... 정말 전쟁이 시작된 걸까. 천계랑, 지상이랑?;... Неужели и правда началась война? Между Небесным миром и Миром смертных?
+DialogueTable;254;137454316443090944;;;
+DialogueTable;255;138586855366934528;<size=30>I swore to protect her<waitfor=0.3> <size=35><color=#10D0A8FF>and this castle <color=white><br><size=30>from {impact s=0.3 t=1}any{/impact}<waitfor=0.3> {impact s=0.3 t=1}and all<waitfor=0.3> {impact s=0.3 t=1}threats.;나는 그분을,<waitfor=0.3> <size=30><color=#10D0A8FF>그분이 계시는 이 성을 <color=white><br>그 어떤 위협에서부터라도 <waitfor=0.3>{impact s=0.3 t=1}지키겠다{/impact} <waitfor=0.3>{impact s=0.3 t=1}맹세했고,;<size=30>Я поклялась защищать её<waitfor=0.3> <size=35><color=#10D0A8FF>и этот замок <color=white><br><size=30>от {impact s=0.3 t=1}любых{/impact}<waitfor=0.3> {impact s=0.3 t=1}и всяческих<waitfor=0.3> {impact s=0.3 t=1}угроз.
+DialogueTable;256;138895777747386368;<size=35><waitfor=0.1>{impact s=0.22 t=1}Her Highness doesn't need to know.;<size=35><waitfor=0.1>{impact s=0.22 t=1}그분께서는 모르셔도 될 일이니.{/impact};<size=35><waitfor=0.1>{impact s=0.22 t=1}Её Высочеству незачем об этом знать.
+DialogueTable;257;139237513896083456;<color=#ACA69EFF>Command me as you wish...;<color=#ACA69EFF>주군의 빛에 따라 드리워질 뿐.;<color=#ACA69EFF>Повелевайте мной, как пожелаете...
+DialogueTable;258;139245318422085632;<color=#ACA69EFF>for I am yours to wield.;<color=#ACA69EFF>소원을 명하시어, <waitfor=0.4>그 뜻과 빛을 내려 주십시오.;<color=#ACA69EFF>ибо я — оружие в ваших руках.
+DialogueTable;259;139651162376716288;<size=25>The people of this land, my sisters... <waitfor=0.4><size=30><color=#FF2E49><br>They would all be in grave peril.;<size=25>이 땅의 사람들도, <waitfor=0.4>나의 자매들도... <waitfor=0.4><size=30><color=#FF2E49>전부 위험해질 테니.;<size=25>Жители этой земли, мои сёстры... <waitfor=0.4><size=30><color=#FF2E49><br>Все они окажутся в страшной опасности.
+DialogueTable;260;139654159869624320;<color=#676767><waitfor=0.1>{impact s=0.1 t=1}No.{/impact} <waitfor=0.3>It doesn't matter anymore.;<color=#676767><waitfor=0.1>{impact s=0.1 t=1}아니,{/impact} <waitfor=0.3>그건 더 이상 중요하지 않아.;<color=#676767><waitfor=0.1>{impact s=0.1 t=1}Нет.{/impact} <waitfor=0.3>Это уже неважно.
+DialogueTable;261;139686311768309760;Yet... <waitfor=0.4>What else could He be after...?;다만, <waitfor=0.4>대체 무엇을 위해...;И всё же... <waitfor=0.4>Чего ещё Он может добиваться...?
+DialogueTable;262;139962357025611776;So, <waitfor=0.4>have you heard?;자네들, <waitfor=0.4>그 이야기 들었는가?;Ну что, <waitfor=0.4>слышали?
+DialogueTable;263;139962487275528193;Hmm?;으음?;М-м?
+DialogueTable;264;139963103636889601;<size=20><color=#676767>You know, about that... <waitfor=0.4>prophecy people are talking about.;<size=23><color=#676767>왜, <waitfor=0.2>요즈음 떠도는 그... <waitfor=0.2>예언 있잖나.;<size=20><color=#676767>Ну, про это... <waitfor=0.4>пророчество, о котором все толкуют.
+DialogueTable;265;139963218627928065;<shake t=1>Come now.</shake> <waitfor=0.2><size=30>That's nonsense.;<shake t=1>허허, <waitfor=0.4>참...</shake> <waitfor=0.2>말도 안 되는 소리.;<shake t=1>Да брось ты.</shake> <waitfor=0.2><size=30>Чепуха какая-то.
+DialogueTable;266;139963349276303361;The Princesses are <size=30><color=#24E3AD>the Lord's daughters, <size=25><color=white>after all.;공주님들은 언제까지나 <size=30><color=#24E3AD>하늘의 자손<color=white><size=25>이야.;Принцессы ведь <size=30><color=#24E3AD>дочери Господина, <size=25><color=white>как-никак.
+DialogueTable;267;139963476581818369;Why<waitfor=0.2> would they turn against their own Father?;그분들이 천신님을 <size=30><waitfor=0.2>왜<size=25><waitfor=0.2> 해하려 들겠나?;Зачем<waitfor=0.2> им идти против родного Отца?
+DialogueTable;268;139970421934006276;"Ah, the fabled <color=#F4E997FF><size=30>Calamity of Light<size=25> <color=white>strikes again! <waitfor=0.4>
+{impact s=0.3 t=1}Ha.{/impact} <waitfor=0.4>It's not like anybody's ever seen it happen.<waitfor=1.5>";<color=#F4E997FF><size=30>빛의 재해<size=25> <color=white>말일세? <waitfor=0.3><wave>허허,</wave> <waitfor=0.3>그걸 실제로 본 사람도 없다는데...;"А, пресловутое <color=#F4E997FF><size=30>Бедствие света<size=25> <color=white>снова в деле! <waitfor=0.4>
+{impact s=0.3 t=1}Ха.{/impact} <waitfor=0.4>Никто ведь его своими глазами не видел.<waitfor=1.5>"
+DialogueTable;269;139970421934006278;You really should take these things <br>with a grain of salt, <waitfor=0.5>my friend.<waitfor=1.0>;그런 뜬소문을 곧이곧대로 믿는 겐가, <waitfor=0.5>자네?;Не стоит принимать такие вещи <br>за чистую монету, <waitfor=0.5>дружище.<waitfor=1.0>
+DialogueTable;270;139970421934006286;<waitfor=0.1><size=30>{impact t=1}Blasphemy!{/impact}<waitfor=1.0>;어잇, <waitfor=0.5><size=30>{impact t=1}하늘이 노할 소리!;<waitfor=0.1><size=30>{impact t=1}Богохульство!{/impact}<waitfor=1.0>
+DialogueTable;271;139970421934006288;"Only fools believe <speed=5><size=30><i>everything</i> <size=25><speed=1>they hear! <waitfor=0.3>I'd think twice
+ if I were you, unless you want to get <size=25><waitfor=0.1>{impact s=0.3 t=1}struck{/impact}<waitfor=0.2> {impact s=0.3 t=1}down!<waitfor=1.0>";아무리 헛소문이래도, <waitfor=0.3>그런 걸 함부로 믿었다간<waitfor=0.3> <size=30><shake>천벌 받아...!;"Только глупцы верят <speed=5><size=30><i>всему</i> <size=25><speed=1>подряд! <waitfor=0.3>Я бы на твоём месте подумал дважды,
+ если не хочешь, чтобы тебя <size=25><waitfor=0.1>{impact s=0.3 t=1}сразила{/impact}<waitfor=0.2> {impact s=0.3 t=1}небесная кара!<waitfor=1.0>"
+DialogueTable;272;139970421934006290;Speaking of... <waitfor=0.3><color=white>A traveling merchant</color> passed through recently with <color=#F5DD27><wave>stories of his own</wave></color>.<waitfor=1.0>;자네 말 한번 잘했네. <waitfor=0.3>유랑 상인 하나가 <color=white>말해 주기를, <waitfor=0.3><br>저번에도 <color=#F5DD27><wave>저어기 북쪽에 있는 마을</wave> <color=white>하나가;К слову... <waitfor=0.3><color=white>Странствующий торговец</color> недавно проезжал здесь и поведал <color=#F5DD27><wave>кое-что интересное</wave></color>.<waitfor=1.0>
+DialogueTable;273;139970421934006292;He heard that a whole village north of the lake vanished with nothing more than a <color=#E33124>flash of light and a clap of thunder.</color><waitfor=1.5>;천둥소리와 함께 빛을 내며 사라졌댔어. <color=#E33124><br>그야말로 천벌 아니겠나, <waitfor=0.4>그게...;Он слышал, что целая деревня к северу от озера исчезла после одной лишь <color=#E33124>вспышки света и раската грома.</color><waitfor=1.5>
+DialogueTable;274;139970421934006294;<size=30>{impact t=1}FOOL!<size=25>{/impact} <waitfor=0.3>No one's seen it <waitfor=0.3>because they <color=#E33124>all ended up <size=30>dead!<waitfor=1.0>;이 <size=30><waitfor=0.3>{impact s=0.3 t=1}답답한 <size=25>{/impact}사람아, <waitfor=0.3>실제로 본 사람은 <br><color=#E33124><size=30>전부 죽었으니 <size=25>없는 거야! <waitfor=1.0>;<size=30>{impact t=1}ДУРАК!<size=25>{/impact} <waitfor=0.3>Никто этого не видел, <waitfor=0.3>потому что <color=#E33124>все свидетели <size=30>погибли!<waitfor=1.0>
+DialogueTable;275;139970421934006298;I wouldn't be so hasty.<waitfor=0.4> I mean,<waitfor=0.4> think of all the <br><bounce>unsettling rumors</bounce> going round of late.<waitfor=1.0>;"아주 터무니없는 이야기는 아니야. <waitfor=0.4>
+요즘 들어 <color=#F5DD27>흉흉한 소문<color=white>이 <bounce>한둘이 아니잖나.</bounce>";Я бы не спешил с выводами.<waitfor=0.4> Сам посуди,<waitfor=0.4> сколько <br><bounce>тревожных слухов</bounce> ходит в последнее время.<waitfor=1.0>
+DialogueTable;276;140240880541843457;.......<waitfor=1.0>;......;.......<waitfor=1.0>
+DialogueTable;277;140328612383375361;It is the hammering of mechanics that wake the dawn...<waitfor=2.0>;이 세계의 피는, <waitfor=0.4>아침을 깨우는 기계공들의 망치질...;Это стук молотков механиков, пробуждающий рассвет...<waitfor=2.0>
+DialogueTable;278;140338629991940097;the pounding of a boy's heart as he races <br>through the streets,<waitfor=1.5>;뜀박질하는 소년의 심장 박동,;биение сердца мальчишки, мчащегося <br>по улицам,<waitfor=1.5>
+DialogueTable;279;141074767652331520;Do not fear death.;죽음을 두려워 마.;Не бойся смерти.
+DialogueTable;280;141165775803072512;Blossoms in wild abandon, <waitfor=0.4>and the city alight <br>with their power.;흐드러진 꽃잎과, <waitfor=0.4>그 꽃을 동력 삼아 빛나고 있는, <waitfor=0.4><br>저 도시의 영롱함을.;Цветы, буйно распустившиеся, <waitfor=0.4>и город, сияющий <br>их силой.
+DialogueTable;281;141166584984977408;and the stubborn grit of a girl clinging to her book <br>as dusk fades to night.<waitfor=1.5>;종잇장을 붙잡고 밤을 지새우는 소녀의 미련함이고,;и упорство девочки, не отрывающейся от книги, <br>когда сумерки сменяются ночью.<waitfor=1.5>
+DialogueTable;282;141376274566029312;<shake>W-Wait,<waitfor=0.3> {impact s=0.23 t=1}<size=30>please...!;자, <waitfor=0.3><size=30>{impact s=0.23 t=1}잠시만요!{/impact};<shake>П-постойте,<waitfor=0.3> {impact s=0.23 t=1}<size=30>прошу...!
+DialogueTable;283;141376326764142593;<shake>Please, stop.;<shake>멈춰 주세요.;<shake>Пожалуйста, остановитесь.
+DialogueTable;284;141425578488053760;<shake>The will of the High Realm... <waitfor=0.2>I've always believed it was never—<waitfor=0.4>never mine to question.;<shake>하늘의 뜻은... <waitfor=0.2>제가, <waitfor=0.2>제가 감히 헤아릴 수 없는 것이라 <br>여기며 살아왔습니다.;<shake>Воля Небесного мира... <waitfor=0.2>Я всегда верила, что не мне —<waitfor=0.4>не мне её оспаривать.
+DialogueTable;285;141425588504051713;<shake t=1>But... this, <waitfor=0.3>This is...;<shake t=1>그치만... <waitfor=0.4>이건,<waitfor=0.2> 이건...;<shake t=1>Но... это, <waitfor=0.3>это же...
+DialogueTable;286;141425595454013441;<shake>...I simply cannot...<waitfor=0.3> understand.;<shake>... <waitfor=0.4>아무리 생각해도 <waitfor=0.2>이해가 되지 않습니다.;<shake>...Я просто не могу...<waitfor=0.3> понять.
+DialogueTable;287;141425606803800065;<shake>Is it because we stopped praying?;<shake>저희가 더 이상 기도를 드리지 않아서인가요?;<shake>Это потому, что мы перестали молиться?
+DialogueTable;288;141425615838330881;<shake>Or else...<waitfor=0.2> is it because we heard that prophecy?;<shake>아니라면... <waitfor=0.2>저희가 그 예언을 들어 버렸기 때문에...;<shake>Или...<waitfor=0.2> потому, что услышали то пророчество?
+DialogueTable;289;141425746205687808;...?;...?;...?
+DialogueTable;290;141376460365307905;<shake>She...;<shake>...... <waitfor=0.4>소중한...;<shake>Она...
+DialogueTable;291;141376398834868225;Yes. <waitfor=0.2>She is......;<shake>네, <waitfor=0.2>공주님께서는......;Да. <waitfor=0.2>Она......
+DialogueTable;292;141376361727860737;<shake>B-<waitfor=0.2>But <waitfor=0.2>I know the will of the High Realm is absolute.;<shake>하, <waitfor=0.2>하지만 <waitfor=0.2>그 무엇도 천명을 앞설 수는 없음을 압니다.;<shake>Н-<waitfor=0.2>но <waitfor=0.2>я знаю, что воля Небесного мира непреложна.
+DialogueTable;293;141376385119494145;<shake>So... <waitfor=0.4>I beg of you.<waitfor=0.3> Walk away, <waitfor=0.4>please.;<shake>그러니... <waitfor=0.4>부디, <waitfor=0.3>그냥 돌아가 주세요.;<shake>Поэтому... <waitfor=0.4>умоляю вас.<waitfor=0.3> Уходите, <waitfor=0.4>прошу.
+DialogueTable;294;141377008258850817;......;......;......
+DialogueTable;295;141377016425160705;Whatever you did, <waitfor=0.4>or didn't do,;무엇을 했든,<waitfor=0.4> 하지 않았든,;Независимо от того, что вы сделали <waitfor=0.4>или чего не сделали,
+DialogueTable;296;141426706579668993;this was never up to you.;너희와는 상관없는 일이야.;это никогда от вас не зависело.
+DialogueTable;297;141377097291341825;Move aside.;물러나.;Отойди.
+DialogueTable;298;141376779539259393;Does Princess Kanae <waitfor=0.4>mean that much to you?;카나에 공주가 너희에게는 그토록 소중한 존재였나?;Неужели Принцесса Канаэ <waitfor=0.4>так много для тебя значит?
+DialogueTable;299;141376874758348801;More than the Lord himself?;하늘의 뜻을 앞설 만큼?;Больше, чем сам господин?
+DialogueTable;300;141514239619579904;<color=#676767><size=20>How the princesses will...;<color=#676767>일곱 공주님들이 <waitfor=0.4>천신님을...;<color=#676767><size=20>Что же будет с принцессами...
+DialogueTable;301;141696064832880640;<shake>If we have failed to serve Him... <waitfor=0.4><br>If that's why this is happening...;<shake>만일 저희가 천신님의 뜻을 제대로 따르지 못했던 것이라면… <waitfor=0.4>그래서 이런 일이 벌어진 것이라면...;<shake>Если мы не сумели послужить Ему... <waitfor=0.4><br>Если всё это происходит по нашей вине...
+DialogueTable;302;141696228263936001;<shake>From here on, <waitfor=0.3>we will devote ourselves to <br>His cause, <waitfor=0.3>I swear it so.;<shake>이제부턴 하늘만을 섬기며 살아가겠습니다.;<shake>Отныне <waitfor=0.3>мы посвятим себя <br>Его делу, <waitfor=0.3>клянусь.
+DialogueTable;303;141730931125731328;...<waitfor=0.4>Princess Kanae.;... <waitfor=0.4>카나에 공주.;...<waitfor=0.4>Принцесса Канаэ.
+DialogueTable;304;141737018163937281;...;...;...
+DialogueTable;305;141737063030407169;The mandate will be carried out.;천명은 내려졌어.;Повеление будет исполнено.
+DialogueTable;306;141737130600644609;I am His shadow. <waitfor=0.3>I do not falter.;그분의 그림자로서, <waitfor=0.3>집행을 망설이진 않아.;Я — Его тень. <waitfor=0.3>Я не дрогну.
+DialogueTable;307;141737563935162369;Izuna <waitfor=0.4>the Reaper. <waitfor=0.4>So...<waitfor=0.4> it has come to this.;사신 이즈나. <waitfor=1.0><size=25>결국, <waitfor=0.2>이렇게 됐네. ;Идзуна, <waitfor=0.4>Жнец. <waitfor=0.4>Значит...<waitfor=0.4> до этого дошло.
+DialogueTable;308;142098902364930048;<shake>......;<shake>...;<shake>......
+DialogueTable;309;142103500316164096;<size=35>{impact s=0.3 t=1}Miss Yuki!{/impact} <waitfor=0.4><size=30>It is not safe here!;<size=35>{impact s=0.3 t=1}유키 님!{/impact} <waitfor=0.4><size=30>이곳은 안전하지 않습니다!;<size=35>{impact s=0.3 t=1}Госпожа Юки!{/impact} <waitfor=0.4><size=30>Здесь небезопасно!
+DialogueTable;310;142106747475017729;<shake>The Reaper...<waitfor=0.3> she's back.;<shake>...... <waitfor=0.4>사신이... <waitfor=0.4>돌아왔어요.;<shake>Жнец...<waitfor=0.3> она вернулась.
+DialogueTable;311;142106861975322625;<size=30>The Princess is in danger.;<size=30>공주님께서 위험합니다.;<size=30>Принцесса в опасности.
+DialogueTable;312;142107108814307328;"<size=30>Alert <waitfor=0.1><size=35>{impact s=0.3 t=1}all units.{/impact} <waitfor=0.4><size=30>The Reaper is advancing 
+on the Princess.";<waitfor=0.1><size=30>{impact s=0.3 t=1}전 병력{/impact}<size=25>에게 알려. <size=30><waitfor=0.4>사신이 공주님께 향하고 있으니, ;"<size=30>Предупредить <waitfor=0.1><size=35>{impact s=0.3 t=1}все подразделения.{/impact} <waitfor=0.4><size=30>Жнец приближается 
+к Принцессе."
+DialogueTable;313;142107177403760640;"<size=30>We are now on red alert.<waitfor=0.4> <color=#EC3238FF>
+Establish <size=30>a defensive line.";<size=30>경계 태세를 격상하고, <waitfor=0.4><color=#EC3238FF>최종 방어선을 구축하라고.;"<size=30>Объявлена красная тревога.<waitfor=0.4> <color=#EC3238FF>
+Возвести <size=30>линию обороны."
+DialogueTable;314;142107234047836160;<size=35>She must not achieve her goal.;<size=35>반드시 막아야 한다.;<size=35>Она не должна достичь своей цели.
+DialogueTable;315;142108022480519168;...<waitfor=0.3>Understood. Leave this place to us, <waitfor=0.3><size=30>and get to safety.;... <waitfor=0.3>알겠습니다. 저희에게 맡기고, <waitfor=0.3><size=30>우선 피해 계십시오.;...<waitfor=0.3>Понятно. Оставьте это место нам, <waitfor=0.3><size=30>а сами укройтесь в безопасном месте.
+DialogueTable;316;142208849417289728;<size=30><shake>Wha-<waitfor=0.3>what the...<waitfor=1.5>;<shake>뭐, <waitfor=0.3>뭐야... <waitfor=0.3>사신이 왜...!;<size=30><shake>Ч-<waitfor=0.3>что за...<waitfor=1.5>
+DialogueTable;317;142209727490637824;<shake>S-<waitfor=0.3>stay back...!<waitfor=1.5>;<shake>오, <waitfor=0.3>오지 마...!;<shake>Н-<waitfor=0.3>не подходи...!<waitfor=1.5>
+DialogueTable;318;142478060878249984;Huh...? <waitfor=0.3>Th-<waitfor=0.3>this can't be...<waitfor=1.5>;어...? <waitfor=0.3>자, <waitfor=0.3>잠깐... <waitfor=0.3>이게 무슨...;А...? <waitfor=0.3>Н-<waitfor=0.3>не может быть...<waitfor=1.5>
+DialogueTable;319;142482084306305024;<size=30><shake>Wha-<waitfor=0.4>what the fuck is going on!<waitfor=1.5>;<size=30><shake>마, <waitfor=0.3>말도 안 돼...! <waitfor=0.3>젠장, <waitfor=0.3>젠장!<waitfor=1.5>;<size=30><shake>Ч-<waitfor=0.4>что за хрень здесь творится?!<waitfor=1.5>
+DialogueTable;320;142515341584449536;Princess...<waitfor=0.8>;공주님...;Принцесса...<waitfor=0.8>
+DialogueTable;321;142517308914352128;Then... <waitfor=0.3>Allow me to do my part as well.;그렇다면... <waitfor=0.3>저도 제 몫을 하겠습니다.;Тогда... <waitfor=0.3>Позвольте и мне внести свой вклад.
+DialogueTable;322;142518302712741889;Those on the wall bought us this time... ;성벽의 모두가 벌어 준 시간을...;Защитники стены выиграли для нас это время... 
+DialogueTable;323;142518432127991809;Yuki, run to <color=#EFD43BFF>the Central Research Wing<color=#FFFFFFFF> and gather <size=30>three years' worth of ledgers and research records.;유키, <waitfor=0.3>당장 <color=#EFD43BFF>중앙 연구동으로<color=#FFFFFFFF> 가서, <waitfor=0.3><size=30>삼 년간의 <br>출하 장부와 연구 자료들<color=#FFFFFFFF><size=25>을 전부 챙겨 줘.;Юки, беги в <color=#EFD43BFF>центральное исследовательское крыло<color=#FFFFFFFF> и собери <size=30>учётные книги и записи исследований за три года.
+DialogueTable;324;142518707941228545;<color=#676767>Ledgers, research records...;<color=#676767>삼 년간의 출하 장부와...;<color=#676767>Учётные книги, записи исследований...
+DialogueTable;325;142547175391313920;Once everything's accounted for, get to safety with <br>the other researchers.;모든 준비를 마치면, <waitfor=0.4>다른 연구원들과 함께 <br>안전한 곳으로 대피하도록.;Когда всё соберёшь, укройся вместе с <br>остальными исследователями.
+DialogueTable;326;142561942478733313;Make three copies of the report on the methods for <size=30><color=#EFD43BFF>drawing maximum power <size=25><color=white>from only a few blossoms,;소량의 꽃만으로 <size=30><color=#EFD43BFF>동력을 극대화하는 <size=25><color=white>방안에 대한 보고서는 ;Сделай три копии отчёта о способах <size=30><color=#EFD43BFF>извлечения максимальной силы <size=25><color=white>всего из нескольких цветов,
+DialogueTable;327;142574441789865985;and have them <size=30><color=#EFD43BFF>sent urgently<color=white> <size=25>to the castles of <size=30><color=#2AE8B5>Ikane, Katori, and Yume.</color><waitfor=2.0>;각각 세 부를 복사해 <waitfor=0.4><size=30><color=#2AE8B5>이카네, 카토리, 그리고 유메<color=white>의 성에 <size=30><color=#EFD43BFF>긴급 서신<size=25><color=white>으로 부쳐 주고.;и <size=30><color=#EFD43BFF>срочно отправь их<color=white> <size=25>в замки <size=30><color=#2AE8B5>Иканэ, Катори и Юмэ.</color><waitfor=2.0>
+DialogueTable;328;142574612175077377;Yes, Princess.;맡겨 주세요, <waitfor=0.4>공주님.;Да, Принцесса.
+DialogueTable;329;142779854598651904;<shake>What of Guardian Aki?<waitfor=0.3> <size=30>Is he safe?;<shake>수호병 아키는요?<waitfor=0.3> <size=30>어떻게 됐나요?;<shake>А что со стражем Аки?<waitfor=0.3> <size=30>Он в безопасности?
+DialogueTable;330;142856232060837888;......;......;......
+DialogueTable;331;142830450731073536;Why resist?;아무것도 바꾸지 못하는데... ;Зачем сопротивляться?
+DialogueTable;332;142831001279610881;It changes nothing.;왜 이리 애쓰는 거지?;Это ничего не изменит.
+DialogueTable;333;142831307908399105;<shake><size=30><waitfor=0.1>{impact s=0.26 t=1}She...{/impact};<shake><size=30><waitfor=0.1>{impact s=0.26 t=1}너희는...{/impact};<shake><size=30><waitfor=0.1>{impact s=0.26 t=1}Она...{/impact}
+DialogueTable;334;142831445460598785;<shake><size=35>will never...<waitfor=1.3>;<shake><size=35>절대... <waitfor=0.4>그분을...<waitfor=1.0>;<shake><size=35>никогда...<waitfor=1.3>
+DialogueTable;335;142846930579308544;The research is incomplete,<waitfor=0.4> <size=30>but it will still be of use.;아직 진행 중인 연구지만,<waitfor=0.4> <size=30>분명 도움이 될 거야.;Исследование не завершено,<waitfor=0.4> <size=30>но всё же принесёт пользу.
+DialogueTable;336;143120511808782336;What my Father bestowed, <waitfor=0.4>He may also reclaim...;내려주신 것이니 거두어 가신다지만…;То, что даровал мне Отец, <waitfor=0.4>Он может и отнять...
+DialogueTable;337;143129053974446080;But I cannot part with it <waitfor=0.4>just yet.;아직은 <waitfor=0.4>작별하고 싶지가 않아.;Но я пока не могу с этим расстаться. <waitfor=0.4>
+DialogueTable;338;143166046859116544;...;...;...
+DialogueTable;339;143258531262316544;<color=#ACA69EFF>......;<color=#ACA69EFF>...;<color=#ACA69EFF>......
+DialogueTable;340;143259321603407873;<color=#BEBEC2FF>But should they be swept up in false faith <br>and rally around it,;<color=#BEBEC2FF>그릇된 믿음에 휩쓸려 뜻을 모으기 시작한다면;<color=#BEBEC2FF>Но если они поддадутся ложной вере <br>и сплотятся вокруг неё,
+DialogueTable;341;143270294267576321;<color=#BEBEC2FF>Heed me now, <waitfor=0.4>my most faithful Executioner, <waitfor=0.4>Izuna.;<color=#BEBEC2FF>세계의 질서로서 명하노라.;<color=#BEBEC2FF>Внемли мне, <waitfor=0.4>мой вернейший палач, <waitfor=0.4>Идзуна.
+DialogueTable;342;143283072017580033;<color=#BEBEC2FF>Setting aside my own sentiments...;<color=#BEBEC2FF>사사로운 마음은 뒤로하고,;<color=#BEBEC2FF>Отбросив собственные чувства...
+DialogueTable;343;143501603330015232;Ikane;이카네;Иканэ
+DialogueTable;344;143501619578748928;<color=#676767>......;<color=#676767>......;<color=#676767>......
+DialogueTable;345;143502910774263808;Ikane;이카네;Иканэ
+DialogueTable;346;143502910774263809;A storm is upon us.;머지않아 피바람이 불겠지만,;На нас надвигается буря.
+DialogueTable;347;143503428611424256;Kamura;카무라;Камура
+DialogueTable;348;143503497247014912;<color=#977230FF>The dragon... <waitfor=0.4>has made its move.;<color=#977230FF>천룡이 <waitfor=0.4>움직이기 시작했군요.;<color=#977230FF>Дракон... <waitfor=0.4>пришёл в движение.
+DialogueTable;349;143503724653789184;Ikane;이카네;Иканэ
+DialogueTable;350;143503724653789185; It will mark the beginning of the end,;아주 오래 기다린 결말이,; Это станет началом конца,
+DialogueTable;351;143543535922003968;Ikane;이카네;Иканэ
+DialogueTable;352;143543535922003969;... Yes.;... <waitfor=0.4>그래.;... Да.
+DialogueTable;353;143546036448608256;Ikane;이카네;Иканэ
+DialogueTable;354;143546036448608257; When she crosses the threshold <waitfor=0.3>of the <color=#1AC790><size=30>Bronze Citadel...;<size=25>그 아이가 <waitfor=0.4><color=#1AC790><size=30>청동성<color=white>의 문턱을 <size=25>밟는 순간...; Когда она переступит порог <waitfor=0.3><color=#1AC790><size=30>Бронзовой цитадели...
+DialogueTable;355;143546361020628992;Ikane;이카네;Иканэ
+DialogueTable;356;143546361020628993;...<waitfor=0.4>Kanae.;... <waitfor=0.4>카나에.;...<waitfor=0.4>Канаэ.
+DialogueTable;357;143554177164853248;Ikane;이카네;Иканэ
+DialogueTable;358;143554177210990592;So the time has come.;시작된 거야, <waitfor=0.4>마침내.;Итак, время пришло.
+DialogueTable;359;143556683999690752;Ikane;이카네;Иканэ
+DialogueTable;360;143556683999690753; Wake all dormant machines.<size=30><waitfor=0.3> <speed=5><camshake=1>Prepare for battle.;잠들어 있던 모든 병기를 깨우고,<size=30> <waitfor=0.3>전투 태세로 전환해.; Пробудите все спящие машины.<size=30><waitfor=0.3> <speed=5><camshake=1>Готовьтесь к бою.
+DialogueTable;361;143567503215247360;Saha;사하;Саха
+DialogueTable;362;143576010924703744;Ikane;이카네;Иканэ
+DialogueTable;363;143576010924703745;But we must watch the winds. <waitfor=0.4><size=30>The moment <size=25>they change...;우린 그 기류를 읽어야 해. <waitfor=0.4><size=30>역풍이 시작되는 순간,;Но нам нужно следить за ветром. <waitfor=0.4><size=30>Как только <size=25>он переменится...
+DialogueTable;364;143576325329731584;Ikane;이카네;Иканэ
+DialogueTable;365;143576325329731585;<color=#BC3030FF> <size=30>We unleash the wildfire.;<color=#BC3030FF><size=30>우리는 들불을 내질러야 하니까.;<color=#BC3030FF> <size=30>Мы выпустим пламя на волю.
+DialogueTable;366;143581906316771328;Ikane;이카네;Иканэ
+DialogueTable;367;143581906316771329; ...<waitfor=0.3>Saha.;... <waitfor=0.3>사하,; ...<waitfor=0.3>Саха.
+DialogueTable;368;143567503215247361;<color=#977230FF>What will you have us do?;<color=#977230FF>저희가 무엇을 하면 되겠습니까.;<color=#977230FF>Что прикажете нам делать?
+DialogueTable;369;143592716640403456;Ikane;이카네;Иканэ
+DialogueTable;370;143592716682346496; <size=30><waitfor=0.1><speed=5>Open <waitfor=0.7>the <waitfor=0.4>hangar.;<size=30><waitfor=0.1><speed=5>격납고의 <waitfor=0.7>불을<waitfor=0.4> 켜.; <size=30><waitfor=0.1><speed=5>Откройте <waitfor=0.7>ворота <waitfor=0.4>ангара.
+DialogueTable;371;143600581019123712;Ikane;이카네;Иканэ
+DialogueTable;372;143600581019123713;<speed=5><waitfor=0.1><size=35>at <waitfor=0.2>long <waitfor=0.6>last.;<speed=5><size=35>앞닥칠 <waitfor=0.6>테니.;<speed=5><waitfor=0.1><size=35>Наконец-то <waitfor=0.2>этот час <waitfor=0.6>настал.
+DialogueTable;373;42139115520;Be my blade, my shadow, and bring them home.;나의 손과 칼이 되어 그들을 처단하거라.;Стань моим клинком, моей тенью и верни их домой.
+DialogueTable;374;42134921216;I strip the Seven Daughters of their thrones, and take them back into my embrace.;일곱 공주들을 그 직위에서 폐하고 나의 품으로 거두어들이노니;Я лишаю Семерых Дочерей престолов и вновь принимаю их в свои объятия.
+DialogueTable;375;42130726912;As my Lord commands.;천명을 받들겠습니다.;Как повелит Мой господин.
+DialogueTable;376;42101366784;— <i>The Codex</i>, Genesis;『천계경』 창세편 발췌;— <i>Кодекс</i>, Книга Бытия
+DialogueTable;377;42097172480;Thus for ten thousand years the realm prospered...;세계는 이로 말미암아 일만 년의 풍요를 이루었다.;Так царство процветало десять тысяч лет...
+DialogueTable;378;143864167205388288;;;
+DialogueTable;379;143864285556064256;;;
+DialogueTable;380;143866137022513152;;;
+DialogueTable;381;143866166550413312;<speed=0.5>......<waitfor=0.4>{impact t=1}!!{/impact};<speed=0.5>......<waitfor=0.4>{impact t=1}!!{/impact};<speed=0.5>......<waitfor=0.4>{impact t=1}!!{/impact}
+DialogueTable;382;143866382049558528;<size=20><shake>Oh, <waitfor=0.2>h-hello, <waitfor=0.2>M-<waitfor=0.2>Miss Reaper...;<size=20><shake>아, <waitfor=0.2>안녕하세요, <waitfor=0.2>사, <waitfor=0.2>사신님...;<size=20><shake>Ой, <waitfor=0.2>з-здравствуйте, <waitfor=0.2>г-<waitfor=0.2>госпожа Жнец...
+DialogueTable;383;143864881512136704;It went <color=#EDD147FF><i>squeak</i>, <color=#FFFFFFFF>and then it stopped running...;<color=#EDD147FF>찍 <color=#FFFFFFFF>하는 소리가 난 뒤로 가동이 멈췄다, 라...;Раздался <color=#EDD147FF><i>писк</i>, <color=#FFFFFFFF>а потом механизм перестал работать...
+DialogueTable;384;143867207354368000;<size=20><shake>Sp-<waitfor=0.2>Spare me, and... <waitfor=0.2>I-<waitfor=0.2>I'll go straight home...;<size=20><shake>사, <waitfor=0.2>살려 주시면... <waitfor=0.2>바, <waitfor=0.2>바로 집에 갈게요...;<size=20><shake>П-по<waitfor=0.2>щадите меня, и... <waitfor=0.2>я-я <waitfor=0.2>сразу пойду домой...
+DialogueTable;385;143866820660510720;<size=20><shake>My soul's not even ripe yet... <waitfor=0.2>i-<waitfor=0.2>it's not worth the pocket space...!;<size=20><shake>아직 영혼도 덜 자라서... <waitfor=0.2>가, <waitfor=0.2>가져가셔도 자리만 차지할걸요...?;<size=20><shake>Моя душа ещё даже не созрела... <waitfor=0.2>о-<waitfor=0.2>она только место в кармане займёт...!
+DialogueTable;386;143865649250123776;...Is something stuck down there?;... 뭐가 끼인 건가?;...Там что-то застряло?
+DialogueTable;387;143865694523441152;But what could even fit in a gap this narrow...?;그치만 이 좁은 틈에 들어갈 만한 게......;Но что вообще могло поместиться в такой узкой щели...?
+DialogueTable;388;143866616527929344;<size=20><shake>I-<waitfor=0.2>I'm just <waitfor=0.2>a little mechanic on loan from the next city over...!;<size=20><shake>저, <waitfor=0.2>저는 그냥 <waitfor=0.2>이웃 도시 청동성에서 파견 나온 기계공일 뿐이에요...!;<size=20><shake>Я-<waitfor=0.2>я всего лишь <waitfor=0.2>механик, которого прислали из соседнего города...!
+DialogueTable;389;143865979337654272;......;......;......
+DialogueTable;390;143918972925853696;Every night...<waitfor=0.4> I would stand here <waitfor=0.4>and look down below.;매일 밤이면... <waitfor=0.4>이곳에 서서, <waitfor=0.4>저 아래를 내려다보곤 했어.;Каждую ночь...<waitfor=0.4> я стояла здесь <waitfor=0.4>и смотрела вниз.
+DialogueTable;391;144268868866490368;Kanae has been dethroned.<waitfor=1.0>;카나에는 폐위됐다.<waitfor=1.0>;Канаэ лишена престола.<waitfor=1.0>
+DialogueTable;392;144328327366131712;I even heard tell of a curious <color=#F5DD27><wave>flying machine</wave> <color=white>being built...<waitfor=1.5>;하늘을 나는 <color=#F5DD27><wave>신묘한 기계</wave><color=white>가 만들어지고 있단 이야기도......;До меня даже дошли слухи о том, что необычную <color=#F5DD27><wave>летательную машину</wave> <color=white>строят...<waitfor=1.5>
+DialogueTable;393;144682738059788288;The lifeblood of this realm doesn't lie in those petals.<waitfor=1.0>;이 세계의 피는 나의 복사꽃이 아냐.;Не в этих лепестках течёт кровь этого мира.<waitfor=1.0>
+DialogueTable;394;144736837362851840;......;......;......
+DialogueTable;395;42092978176;And brought forth Spirit Foxes to uphold absolute order;여우 정령들을 빚으시어 절대 질서를 수호하게 하셨음에,;И сотворил духов-лис, дабы они блюли нерушимый порядок
+DialogueTable;396;42084589568;He sired seven daughters to rule over His realm;일곱 공주를 낳으시어 지상을 다스리게 하셨고,;И породил семерых дочерей, дабы правили они Его царством
+DialogueTable;397;42080395264;In the beginning, when the Azure Dragon created the world;태초에 푸른 용 천신님께서 세계를 창조하실 때;В начале, когда Лазурный Дракон сотворил мир
+DialogueTable;398;41702907904;Be my blade, my shadow, and bring them home.;나의 손과 칼이 되어 그들을 처단하거라.;Стань моим клинком, моей тенью и верни их домой.
+DialogueTable;399;145275492448067584;The High Realm, <waitfor=0.3>huh.;천명이라, <waitfor=0.3>이거지.;Небесный мир, <waitfor=0.3>значит.
+DialogueTable;400;145275492464844800;Do you lead these men?;네가 이들을 이끄는 자인가?;Ты командуешь этими людьми?
+DialogueTable;401;145275492469039104;As of today, <waitfor=0.3><color=#D7A130FF>Princess Kanae, <waitfor=0.3><color=white>has been stripped of her title.;<color=#D7A130FF>카나에 공주<color=white>는 <waitfor=0.3>오늘부로 그 직위를 박탈당했다.;С сегодняшнего дня <waitfor=0.3><color=#D7A130FF>Принцесса Канаэ <waitfor=0.3><color=white>лишена своего титула.
+DialogueTable;402;145275492469039105;Those who forget His benevolence will be shown no mercy.;은혜를 잊은 자들에게까지 자비를 베풀 여유는 없어.;Тем, кто забыл о Его милости, пощады не будет.
+DialogueTable;403;145275492469039106;...<waitfor=0.3>So be it.;… <waitfor=0.3>그렇다면.;...<waitfor=0.3>Да будет так.
+DialogueTable;404;145275492469039107;<size=30>Deliver her to the castle gates by sunset.;<size=30>일몰 전까지 그녀를 성문으로 내어와.;<size=30>Доставьте её к воротам замка до заката.
+DialogueTable;405;145275492469039108;"Do as the Lord commands <waitfor=0.4>and the rest of 
+her subjects will be spared.";천명에 따른다면, <waitfor=0.3>더 이상의 희생은 없을 테니.;"Исполните волю господина, <waitfor=0.4>и остальные её 
+подданные будут помилованы."
+DialogueTable;406;145275492469039109;...Was I unclear?;... <waitfor=0.3>이해하지 못했나?;...Я недостаточно ясно выразилась?
+DialogueTable;407;145275492469039110;You've always obeyed the High Realm. <waitfor=0.3><br>This time should be no different.;너희가 받들어 온 천명, <waitfor=0.3>이번이라고 다를 건 없을 텐데.;Вы всегда повиновались Небесному миру. <waitfor=0.3><br>И на этот раз не должно быть иначе.
+DialogueTable;408;145275492469039111;As Executioner of the High Realm, <waitfor=0.3>I have come <br>to deliver the Lord's will.;천계의 집행자로서, <waitfor=0.3>천신님의 뜻을 전하도록 하지.;Как палач Небесного мира, <waitfor=0.3>я пришла <br>возвестить волю господина.
+DialogueTable;409;145275492469039112;<emotion=glitch><color=#AD9000>...<waitfor=0.3>What <waitfor=0.7>have you done <waitfor=0.2>to<waitfor=0.1> <size=30>{impact s=0.28 t=1}my{/impact} <waitfor=0.3>{impact s=0.28 t=1}men?{/impact};<emotion=glitch><color=#AD9000>... <waitfor=0.3>내 부하들에게 <waitfor=0.7>대체 <size=30>{impact s=0.28 t=1}<waitfor=0.1>무슨{/impact} <waitfor=0.3>{impact s=0.28 t=1}짓을{/impact} <waitfor=0.2><size=25>한 거냐.;<emotion=glitch><color=#AD9000>...<waitfor=0.3>Что <waitfor=0.7>ты сделала <waitfor=0.2>с<waitfor=0.1> <size=30>{impact s=0.28 t=1}моими{/impact} <waitfor=0.3>{impact s=0.28 t=1}людьми?{/impact}
+DialogueTable;410;145275492469039113;<emotion=glitch><size=30><color=#AD9000>Identify yourself. <waitfor=0.3>Why have you attacked us?;<emotion=glitch><color=#AD9000><size=30>당장 정체를 밝혀. <waitfor=0.3>네가 이곳을 습격한 이유도.;<emotion=glitch><size=30><color=#AD9000>Назовись. <waitfor=0.3>Зачем ты напала на нас?
+DialogueTable;411;145275492469039114;"<emotion=glitch><color=#AD9000>Now that's where you're wrong.<waitfor=0.3> 
+His will <waitfor=0.2><size=30>{impact s=0.28 t=1}may be{/impact} <waitfor=0.3>absolute, ";<emotion=glitch><color=#AD9000>단단히 착각한 모양인데, <waitfor=0.3>그토록 존귀한 <waitfor=0.2><size=30>{impact s=0.3 t=1}그분의{/impact}<waitfor=0.3> <size=25>뜻일지라도;"<emotion=glitch><color=#AD9000>Вот тут ты ошибаешься.<waitfor=0.3> 
+Его воля <waitfor=0.2><size=30>{impact s=0.28 t=1}пусть и{/impact} <waitfor=0.3>непреложна, "
+DialogueTable;412;145275492469039115;<emotion=glitch><color=#AD9000>I—<size=30><waitfor=1.0>{impact s=0.25 t=1}We{/impact}<waitfor=0.4 > <size=25>cannot comply.;<emotion=glitch><color=#AD9000>나는… <size=30><waitfor=0.3>{impact s=0.35 t=1}우리는,{/impact} <waitfor=0.3>결코 따를 수 없다.;<emotion=glitch><color=#AD9000>Я...<size=30><waitfor=1.0>{impact s=0.25 t=1}Мы{/impact}<waitfor=0.4 > <size=25>не можем подчиниться.
+DialogueTable;413;145275492469039116;<color=#AD9000><emotion=glitch>But if He means to take<size=30> the princess <size=25>from us...;<emotion=glitch><size=35><color=#AD9000>기어이 공주님을 앗아 가고자 하신다면;<color=#AD9000><emotion=glitch>Но если Он намерен отнять у нас<size=30> Принцессу<size=25>...
+DialogueTable;414;145275492469039117;<emotion=glitch><color=#5A4A27FF>... <waitfor=0.4>Deliver the princess?;<emotion=glitch><color=#AD9000>공주님을 내어오라니...;<emotion=glitch><color=#5A4A27FF>... <waitfor=0.4>Выдать Принцессу?
+DialogueTable;415;145275492469039118;<color=#AD9000><emotion=glitch><size=30>We don't need your mercy.;<color=#AD9000><emotion=glitch><size=30>자비 따위에 기댈 생각은 이쪽도 없었어.;<color=#AD9000><emotion=glitch><size=30>Нам не нужна твоя милость.
+DialogueTable;416;145275492469039119;<color=#AD9000><emotion=glitch>Ask us a <waitfor=0.3><size=30>{impact s=0.12 t=1}thousand {/impact}<waitfor=0.2>{impact s=0.02 t=1}times. {/impact}<waitfor=1.0><size=25>We will not be swayed.;<color=#AD9000><emotion=glitch><size=30><waitfor=0.1>{impact s=0.32 t=1}몇 번을{/impact} <waitfor=0.2>{impact s=0.18 t=1}물어도{/impact} <waitfor=1.0>우리의 대답은 같다.;<color=#AD9000><emotion=glitch>Хоть <waitfor=0.3><size=30>{impact s=0.12 t=1}тысячу {/impact}<waitfor=0.2>{impact s=0.02 t=1}раз спроси. {/impact}<waitfor=1.0><size=25>Мы не отступим.
+DialogueTable;417;145275492469039120;<emotion=glitch><color=#AD9000>Do we know what we're dealing with?</emotion>;<emotion=glitch><color=#AD9000>침입자의 신원은 밝혀졌나?</emotion>;<emotion=glitch><color=#AD9000>Известно, с кем мы имеем дело?</emotion>
+DialogueTable;418;145275492469039121;<emotion=glitch><color=#AD9000>A fox? <size=30>Are you sure?;<emotion=glitch><color=#AD9000>확실한 건가? <waitfor=0.3><size=30>여우라면... <waitfor=0.4>천계의 사자들일 텐데.;<emotion=glitch><color=#AD9000>Лиса? <size=30>Ты уверен?
+DialogueTable;419;145275492473233408;<size=30><emotion=glitch><color=#A42020FF><speed=5>Just <waitfor=0.3>what <waitfor=0.3><speed=1>is the meaning of this?;<size=30><emotion=glitch><color=#A42020FF><speed=5>지금 <waitfor=0.3>무슨<waitfor=0.3> <speed=1>소리를 하고 있는 거지?;<size=30><emotion=glitch><color=#A42020FF><speed=5>Что <waitfor=0.3>всё <waitfor=0.3><speed=1>это значит?
+DialogueTable;420;145275492473233409;"<emotion=glitch><color=#AD9000>They sent a servant of the High Realm here?<waitfor=0.3> 
+Without so much as a warning?";<emotion=glitch><color=#AD9000>그들이 말 한마디 없이, <waitfor=0.3>적의를 품은 여우를 보냈다고?;"<emotion=glitch><color=#AD9000>Они прислали сюда слугу Небесного мира?<waitfor=0.3> 
+Даже не предупредив нас?"
+DialogueTable;421;145275492473233410;"<emotion=glitch><color=#AD9000><size=25>Very well. <waitfor=0.2><size=30>Awaken the automatons. <waitfor=0.41>
+<size=33>Protect the Princess at <camshake=>all costs.";<emotion=glitch><color=#72600AFF><size=30>일단 알겠으니, <waitfor=0.5><size=25>창고의 기계병들을 전부 깨워. <waitfor=0.5><size=30>무엇보다 공주님의 안전이 <camshake=>최우선;"<emotion=glitch><color=#AD9000><size=25>Что ж. <waitfor=0.2><size=30>Пробудите автоматонов. <waitfor=0.41>
+<size=33>Защитите Принцессу <camshake=>любой ценой."
+DialogueTable;422;145275492473233411;<emotion=glitch><color=#AD9000>...What's going on? <waitfor=0.3>{impact t=1}Report, soldier.{/impact} <waitfor=0.33><size=30>Answer me!<waitfor=1.0>;<emotion=glitch><color=#AD9000>... <waitfor=0.4>무슨 일이지? <waitfor=0.3>{impact t=1}어이, {/impact}<waitfor=0.3><size=30>왜 응답이 없어.<waitfor=1.0>;<emotion=glitch><color=#AD9000>...Что происходит? <waitfor=0.3>{impact t=1}Докладывай, солдат.{/impact} <waitfor=0.33><size=30>Отвечай!<waitfor=1.0>
+DialogueTable;423;145275492473233412;Guardian Aki,<waitfor=0.3> <size=30>we've lost contact with the <br>northeast sentry post, <waitfor=0.3>sir.;아키 님, <waitfor=0.3>경보 발령 직후<waitfor=0.3> <size=30>북동쪽 검문 초소<color=white>와의 <br>연락이 두절되었습니다.;Страж Аки,<waitfor=0.3> <size=30>мы потеряли связь с <br>северо-восточным дозорным постом, <waitfor=0.3>господин.
+DialogueTable;424;145275492473233413;And... <waitfor=0.3>This may be hard to believe, <waitfor=0.3>but...;그리고... <waitfor=0.3>믿기 어려우시겠지만...;И... <waitfor=0.3>В это трудно поверить, <waitfor=0.3>но...
+DialogueTable;425;145275492473233414;<color=#D53636FF><size=30>An intruder<waitfor=0.3><color=white><size=25> appears to have made it over the walls.;성벽을 넘은 <color=#D53636FF><size=30>침입자<color=white><size=25>가 <waitfor=0.3>있는 것으로 보입니다.;<color=#D53636FF><size=30>Незваный гость<waitfor=0.3><color=white><size=25>, похоже, перебрался через стены.
+DialogueTable;426;145275492473233415;<shake><color=#676767>Ngh...;<shake><color=#676767>으... <waitfor=0.3>으윽...;<shake><color=#676767>Угх...
+DialogueTable;427;145275492473233416;I-<waitfor=0.2>I cannot confirm,<waitfor=0.2> sir.<waitfor=0.2> But if...<waitfor=0.2> if there's even a chance...;모, <waitfor=0.2>모르겠습니다. <waitfor=0.2>그러나, <waitfor=0.2><shake t=1><size=30>만에 하나...</shake> <size=25><waitfor=0.2>그런 것이라면...;Я...<waitfor=0.2>Я не могу подтвердить,<waitfor=0.2> господин.<waitfor=0.2> Но если...<waitfor=0.2> если есть хоть малейшая вероятность...
+DialogueTable;428;145275492477427712;Not yet. <waitfor=0.3>But every soldier we found <waitfor=0.3>was taken out <br>with  <size=30><speed=5>lethal <waitfor=0.3>precision.;"아직입니다. <waitfor=0.3>다만... <waitfor=0.4>사상자들은 
+<waitfor=0.3>전부<waitfor=0.3> <speed=5><size=30>급소를 노린 일격<size=25>에 당했습니다.";Пока нет. <waitfor=0.3>Но всех найденных нами солдат <waitfor=0.3>сразили <br>со <size=30><speed=5>смертоносной <waitfor=0.3>точностью.
+DialogueTable;429;145275492477427713;One survivor reported seeing a <size=30><i>white fox.;<size=30>새하얀 여우<size=25>를 봤다는 생존자의 증언이 있었습니다.;Один из выживших сообщил, что видел <size=30><i>белую лису.
+DialogueTable;430;145353893754167296;Soldier 1;병사 1;Солдат 1
+DialogueTable;431;145353919804989440;Soldier 3;병사 3;Солдат 3
+DialogueTable;432;145353973492080640;Soldier 1;병사 1;Солдат 1
+DialogueTable;433;145354066999894016;Soldier 1;병사 1;Солдат 1
+DialogueTable;434;145357298593685504;Soldier 2;병사 2;Солдат 2
+DialogueTable;435;145357444509327360;Soldier 2;병사 2;Солдат 2
+DialogueTable;436;145357497009430528;Soldier 2;병사 2;Солдат 2
+DialogueTable;437;145363492133658624;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;438;145380300798509056;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;439;145380445082566656;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;440;145380750541144064;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;441;145381124731781120;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;442;145381714715164672;Izuna;이즈나;Идзуна
+DialogueTable;443;145381720515887104;Izuna;이즈나;Идзуна
+DialogueTable;444;145385471549063168;Soldier;병사;Солдат
+DialogueTable;445;145385511793410048;Soldier;병사;Солдат
+DialogueTable;446;145385545142321152;Soldier;병사;Солдат
+DialogueTable;447;145385578885496832;Soldier;병사;Солдат
+DialogueTable;448;145385608669249536;Soldier;병사;Солдат
+DialogueTable;449;779601767817216;To Be Continued;To Be Continued;Продолжение следует
+DialogueTable;450;792849909014528;Chapter 1;제 1 장;Глава 1
+DialogueTable;451;792849929986048;The Executioner;집행자;Палач
+DialogueTable;452;145701718593585152;The Dragon Lord;천신;Владыка драконов
+DialogueTable;453;145703689853550592;The Dragon Lord;천신;Владыка драконов
+DialogueTable;454;145703694656028672;The Dragon Lord;천신;Владыка драконов
+DialogueTable;455;145710515038928896;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;456;145710567253819392;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;457;145710594017673216;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;458;145710615349903360;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;459;145710628486463488;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;460;145710678465789952;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;461;145710694450282496;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;462;145774958158495744;Soldier;병사;Солдат
+DialogueTable;463;145775867911421952;Soldier;병사;Солдат
+DialogueTable;464;145783932064841728;The Dragon Lord;천신;Владыка драконов
+DialogueTable;465;145783972200136704;The Dragon Lord;천신;Владыка драконов
+DialogueTable;466;145784911694872576;The Dragon Lord;천신;Владыка драконов
+DialogueTable;467;146017284512538624;Izuna;이즈나;Идзуна
+DialogueTable;468;146181103801024512;Kanae;카나에;Канаэ
+DialogueTable;469;146181291638734848;Kanae;카나에;Канаэ
+DialogueTable;470;146181511919386624;Kanae;카나에;Канаэ
+DialogueTable;471;146181595553808384;Kanae;카나에;Канаэ
+DialogueTable;472;146181723131953152;Kanae;카나에;Канаэ
+DialogueTable;473;146181865943810048;Kanae;카나에;Канаэ
+DialogueTable;474;146181908687962112;Kanae;카나에;Канаэ
+DialogueTable;475;146182155141070848;Kanae;카나에;Канаэ
+DialogueTable;476;146182623066013696;Kanae;카나에;Канаэ
+DialogueTable;477;146186026668212224;Kanae;카나에;Канаэ
+DialogueTable;478;146186259145900032;Kanae;카나에;Канаэ
+DialogueTable;479;146186300753395712;Kanae;카나에;Канаэ
+DialogueTable;480;146186539497373696;Kanae;카나에;Канаэ
+DialogueTable;481;146186665414574080;Kanae;카나에;Канаэ
+DialogueTable;482;146196259788505088;Soldier 3;병사 3;Солдат 3
+DialogueTable;483;146196332018614272;Soldier 2;병사 2;Солдат 2
+DialogueTable;484;146196856075927552;Soldier 2;병사 2;Солдат 2
+DialogueTable;485;146891874382110720;Kanae;카나에;Канаэ
+DialogueTable;486;146892702304165888;Yuki;유키;Юки
+DialogueTable;487;146892714299875328;Yuki;유키;Юки
+DialogueTable;488;147195658928865280;Soldier;병사;Солдат
+DialogueTable;489;147209099336957952;Kanae;카나에;Канаэ
+DialogueTable;490;147211149684719616;Kanae;카나에;Канаэ
+DialogueTable;491;147211233650491392;Kanae;카나에;Канаэ
+DialogueTable;492;148726528714162176;Kanae;카나에;Канаэ
+DialogueTable;493;148731867580809216;The Dragon Lord;천신;Владыка драконов
+DialogueTable;494;148732280036081664;Kanae;카나에;Канаэ
+DialogueTable;495;149344668812787712;Izuna;이즈나;Идзуна
+DialogueTable;496;149390382393671680;Soldier 1;병사 1;Солдат 1
+DialogueTable;497;149390586975043584;Soldier 3;병사 3;Солдат 3
+DialogueTable;498;149390671003729920;Soldier 3;병사 3;Солдат 3
+DialogueTable;499;149390753040121856;Soldier 3;병사 3;Солдат 3
+DialogueTable;500;149789205506891776;Yuki;유키;Юки
+DialogueTable;501;149789517919625216;Yuki;유키;Юки
+DialogueTable;502;149790020489519104;Yuki;유키;Юки
+DialogueTable;503;149790810784473088;Yuki;유키;Юки
+DialogueTable;504;149793833447399424;Yuki;유키;Юки
+DialogueTable;505;149795082964115456;Yuki;유키;Юки
+DialogueTable;506;149795868217516032;Yuki;유키;Юки
+DialogueTable;507;149800757907898368;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;508;152976935544111104;Soldier 1;병사 1;Солдат 1
+DialogueTable;509;152977729387446272;Soldier 2;병사 2;Солдат 2
+DialogueTable;510;152980151820304384;Soldier;병사;Солдат
+DialogueTable;511;152981105760223232;Soldier;병사;Солдат
+DialogueTable;512;152981213990043648;Soldier;병사;Солдат
+DialogueTable;513;152982477041778688;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;514;152982578225168384;Soldier;병사;Солдат
+DialogueTable;515;152982627223027712;Soldier;병사;Солдат
+DialogueTable;516;152983962320322560;Izuna;이즈나;Идзуна
+DialogueTable;517;152984123410956288;Izuna;이즈나;Идзуна
+DialogueTable;518;152984133330485248;Izuna;이즈나;Идзуна
+DialogueTable;519;152984308203601920;Izuna;이즈나;Идзуна
+DialogueTable;520;152984918260924416;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;521;152985066617651200;Izuna;이즈나;Идзуна
+DialogueTable;522;152995093998944256;Izuna;이즈나;Идзуна
+DialogueTable;523;153002535692484608;Izuna;이즈나;Идзуна
+DialogueTable;524;153002964505542656;Izuna;이즈나;Идзуна
+DialogueTable;525;153003007434244096;Izuna;이즈나;Идзуна
+DialogueTable;526;153004747789385728;Izuna;이즈나;Идзуна
+DialogueTable;527;153004831692242944;The Dragon Lord;천신;Владыка драконов
+DialogueTable;528;153004913116266496;The Dragon Lord;천신;Владыка драконов
+DialogueTable;529;153005182151507968;The Dragon Lord;천신;Владыка драконов
+DialogueTable;530;153005306697170944;The Dragon Lord;천신;Владыка драконов
+DialogueTable;531;153006553206571008;The Dragon Lord;천신;Владыка драконов
+DialogueTable;532;153007922877513728;The Dragon Lord;천신;Владыка драконов
+DialogueTable;533;153009020883386368;Izuna;이즈나;Идзуна
+DialogueTable;534;153011004181004288;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;535;153011197513252864;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;536;153011275783159808;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;537;153011353805602816;Guardian Aki;수호병 아키;Страж Аки
+DialogueTable;538;153016933043617792;Izuna;이즈나;Идзуна
+DialogueTable;539;153023078621724672;Kanae;카나에;Канаэ
+DialogueTable;540;153023414992322560;Soldier;병사;Солдат
+DialogueTable;541;153023858955206656;Kanae;카나에;Канаэ
+DialogueTable;542;153023951414444032;Kanae;카나에;Канаэ
+DialogueTable;543;153023997384015872;Kanae;카나에;Канаэ
+DialogueTable;544;153024094855446528;Kanae;카나에;Канаэ
+DialogueTable;545;153024218918764544;Kanae;카나에;Канаэ
+DialogueTable;546;153024259536404480;Kanae;카나에;Канаэ
+DialogueTable;547;153024461282426880;Kanae;카나에;Канаэ
+DialogueTable;548;153024512482295808;Yuki;유키;Юки
+DialogueTable;549;153024576965525504;Yuki;유키;Юки
+DialogueTable;550;153024590756397056;Yuki;유키;Юки
+DialogueTable;551;153025074288345088;Kanae;카나에;Канаэ
+DialogueTable;552;153025227099422720;Kanae;카나에;Канаэ
+DialogueTable;553;153025315708289024;Kanae;카나에;Канаэ
+DialogueTable;554;153025409128022016;Kanae;카나에;Канаэ
+DialogueTable;555;153025441252196352;Kanae;카나에;Канаэ
+DialogueTable;556;153026158599815168;;;
+DialogueTable;557;153026181110644736;;;
+DialogueTable;558;153026204368060416;;;
+DialogueTable;559;153026237742137344;Izuna;이즈나;Идзуна
+DialogueTable;560;153026337306525696;;;
+DialogueTable;561;153026532337467392;Kanae;카나에;Канаэ
+DialogueTable;562;153026568181989376;Kanae;카나에;Канаэ
+DialogueTable;563;153026645650784256;Izuna;이즈나;Идзуна
+DialogueTable;564;153026719579586560;Izuna;이즈나;Идзуна
+DialogueTable;565;153026826655973376;Izuna;이즈나;Идзуна
+DialogueTable;566;153026975654428672;Kanae;카나에;Канаэ
+DialogueTable;567;153027689386557440;Kanae;카나에;Канаэ
+DialogueTable;568;153029565830086656;Kanae;카나에;Канаэ
+DialogueTable;569;153030178534014976;Kanae;카나에;Канаэ
+DialogueTable;570;153030203414626304;Kanae;카나에;Канаэ
+DialogueTable;571;153030243998711808;Kanae;카나에;Канаэ
+DialogueTable;572;153030287103574016;Soldier;병사;Солдат
+DialogueTable;573;153030403994632192;Yuki;유키;Юки
+DialogueTable;574;153030579211681792;Yuki;유키;Юки
+DialogueTable;575;153030635339857920;Yuki;유키;Юки
+DialogueTable;576;153030667757633536;Yuki;유키;Юки
+DialogueTable;577;153030718873616384;Yuki;유키;Юки
+DialogueTable;578;153030801115529216;Izuna;이즈나;Идзуна
+DialogueTable;579;153030835756285952;Yuki;유키;Юки
+DialogueTable;580;153030877435084800;Yuki;유키;Юки
+DialogueTable;581;153030909454401536;Yuki;유키;Юки
+DialogueTable;582;153030959333064704;Yuki;유키;Юки
+DialogueTable;583;153031037946904576;Yuki;유키;Юки
+DialogueTable;584;153031081638969344;Izuna;이즈나;Идзуна
+DialogueTable;585;153031641419169792;Soldier;병사;Солдат
+DialogueTable;586;153031718539837440;Soldier;병사;Солдат
+DialogueTable;587;153031787557109760;Soldier;병사;Солдат
+DialogueTable;588;153031962010796032;Soldier;병사;Солдат
+DialogueTable;589;153032308389003264;Izuna;이즈나;Идзуна
+DialogueTable;590;153032326453870592;Kanae;카나에;Канаэ
+DialogueTable;591;153032397362774016;Kanae;카나에;Канаэ
+DialogueTable;592;153032613004525568;Kanae;카나에;Канаэ
+DialogueTable;593;153033686373056512;Izuna;이즈나;Идзуна
+DialogueTable;594;153033717251522560;Izuna;이즈나;Идзуна
+DialogueTable;595;153033773560053760;Yuki;유키;Юки
+DialogueTable;596;153033935623766016;Yuki;유키;Юки
+UITable;1;39459288903573504;Easy;쉬움;Легко
+UITable;2;39459288916156417;Reset to Default;기본값;Сбросить настройки
+UITable;3;39459288916156418;Recall Kunai;수리검 회수;Вернуть кунай
+UITable;4;39459288916156419;Throw Kunai;수리검 던지기;Бросить кунай
+UITable;5;39459288916156420;Slash;베기;Удар
+UITable;6;39459288916156421;Dash;대시;Рывок
+UITable;7;39459288916156422;Interact;상호작용;Взаимодействие
+UITable;8;39459288916156424;Jump;점프;Прыжок
+UITable;9;39459288916156426;Gamepad;게임패드;Геймпад
+UITable;10;39459288916156427;Kunai Blink;수리검 순간 이동;Телепортация к кунаю
+UITable;11;39459288916156435;Down;아래로 이동;Вниз
+UITable;12;39459288916156436;Up;위로 이동;Вверх
+UITable;13;39459288916156437;Right;오른쪽 이동;Вправо
+UITable;14;39459288916156438;Left;왼쪽 이동;Влево
+UITable;15;39459288916156440;Keyboard;키보드;Клавиатура
+UITable;16;39459288916156443;Unlimited;무제한;Без ограничений
+UITable;17;39459288916156444;Frame Rate Limit;프레임 제한;Ограничение частоты кадров
+UITable;18;39459288916156447;Attack Toward Mouse Cursor;마우스 커서 방향으로 공격;Атака в направлении курсора мыши
+UITable;19;39459288916156448;Gamepad Stick Sensitivity;게임패드 스틱 민감도;Чувствительность стиков геймпада
+UITable;20;39459288916156449;Gamepad Vibration Strength;게임패드 진동 강도;Интенсивность вибрации геймпада
+UITable;21;39459288916156450;None;없음;Нет
+UITable;22;39459288916156453;Audio;오디오;Звук
+UITable;23;39459288916156454;Video;비디오;Графика
+UITable;24;39459288916156455;Gameplay;게임 플레이;Игровой процесс
+UITable;25;39459288916156460;Boss Challenge;보스 챌린지;Испытание с боссами
+UITable;26;39459288916156461;Credits;크레딧;Титры
+UITable;27;39459288916156462;New Game;새로 하기;Новая игра
+UITable;28;39459288920350720;Load;불러오기;Загрузить
+UITable;29;39459288920350728;Display Mode;화면 모드;Режим отображения
+UITable;30;39459288920350729;Resolution;해상도;Разрешение
+UITable;31;39459288920350731;Camera Shake;카메라 흔들림;Тряска камеры
+UITable;32;39459288920350732;V-Sync;수직 동기화;Вертикальная синхронизация
+UITable;33;39459288920350733;Sound Effects;효과음;Звуковые эффекты
+UITable;34;39459288920350735;Master Volume;전체 음량;Общая громкость
+UITable;35;39459288920350736;Brightness;화면 밝기;Яркость
+UITable;36;39459288920350739;Music;배경음;Музыка
+UITable;37;39459288920350740;"Recommended for players who 
+prefer a little more room for error.
+Grants an extra chance
+after taking one hit.";"비교적 여유로운 액션을 즐기고 싶은 
+플레이어에게 추천합니다.
+한 번의 피격을 버틸 수 있으며, 
+실수를 만회할 기회가 주어집니다.";"Рекомендуется игрокам, которые 
+хотят иметь право на ошибку.
+Даёт дополнительный шанс
+после получения одного удара."
+UITable;38;39459288920350748;Exit;나가기;Выход
+UITable;39;39459288920350749;Credits;크레딧;Титры
+UITable;40;39459288920350750;Options;환경 설정;Настройки
+UITable;41;39459288920350751;Start Game;게임 시작;Начать игру
+UITable;42;39459288920350755;Language - English;언어 - 한국어;Язык - русский
+UITable;43;39459288920350763;Options;환경 설정;Настройки
+UITable;44;39459288920350764;Resume;계속하기;Продолжить
+UITable;45;39459288920350765;No;아니요;Нет
+UITable;46;39459288920350766;Yes;네;Да
+UITable;47;39459288920350767;Activate;작동;Активировать
+UITable;48;39459288920350769;Talk;대화;Поговорить
+UITable;49;39459288920350770;Main Menu;메인 메뉴;Главное меню
+UITable;50;39459288920350771;Quit game?;게임을 종료하시겠습니까?;Выйти из игры?
+UITable;51;39459288920350772;"Story Mode is recommended for players who want to focus on the story. 
+Increased player health lowers combat difficulty.";"스토리 모드는 스토리에 집중하고 싶은 유저에게 추천합니다.
+플레이어 체력이 증가해 전투 난이도가 낮아집니다.";"Сюжетный режим рекомендуется тем, кто хочет сосредоточиться на истории. 
+Увеличенный запас здоровья игрока упрощает сражения."
+UITable;52;39459288920350773;Return to main menu?;메인 메뉴로 돌아가시겠습니까?;Вернуться в главное меню?
+UITable;53;39459288920350774;Loading...;불러오는 중...;Загрузка...
+UITable;54;39459288920350775;Are you sure you want to delete Save Slot {0}?;정말로 {0}번째 데이터를 삭제하시겠습니까?;Вы уверены, что хотите удалить сохранение {0}?
+UITable;55;39459288920350776;On;켜기;Вкл.
+UITable;56;39459288920350777;Off;끄기;Выкл.
+UITable;57;39459288920350778;Close;닫기;Закрыть
+UITable;58;39459288920350779;Fullscreen;전체 화면;Полноэкранный режим
+UITable;59;39459288920350780;Windowed;창 모드;Оконный режим
+UITable;60;39459288920350781;Borderless Windowed;테두리 없는 창 모드;Оконный режим без рамки
+UITable;61;39459288920350782;Petal Processing Plant No. 3;제3 원료 가공소;Цех переработки лепестков № 3
+UITable;62;39459288920350783;Central Conservatory;중앙 온실;Центральная оранжерея
+UITable;63;39459288920350786;Northern Gate;북문 일대;Северные ворота
+UITable;64;39459288920350787;-;-;-
+UITable;65;39459288920350788;"This Boss Challenge is recommended for 
+players who have cleared the game.
+The difficulty is extremely high, 
+and some sections may feel unfair and stressful.";"보스 챌린지는 게임을 클리어한 플레이어에게 추천합니다.
+난이도가 매우 높으며, 일부 구간은 불합리하게 느껴질 수 있고 강한 스트레스를 유발할 수 있습니다.";"Это испытание с боссами рекомендуется
+игрокам, уже прошедшим игру.
+Сложность чрезвычайно высока,
+а некоторые этапы могут показаться несправедливыми и изнурительными."
+UITable;66;124530127621054464;Detonate Marks;표식 폭발;Взорвать метки
+UITable;67;126704794406477824;Skip;건너뛰기;Пропустить
+UITable;68;135442889247285248;Try again?;다시 시도하시겠습니까?;Попробовать снова?
+UITable;69;135453143913717760;Hard;어려움;Высокая
+UITable;70;135453143930494976;"Recommended for players 
+seeking a brutal challenge.
+A single hit means death. 
+There is no room for error.";"극악의 난이도에 도전하고 싶은 
+플레이어에게 추천합니다.
+단 한 번의 피격으로도 사망하며, 
+실수는 용납되지 않습니다. ";"Рекомендуется игрокам,
+жаждущим суровых испытаний.
+Одно попадание означает смерть.
+Права на ошибку нет."
+UITable;71;142286287178555392;Ambience;환경음;Звуки окружения
+UITable;72;143782985323241472;Inner Palace;내궁;Внутренний дворец
+UITable;73;143842992274227200;The Crimson Gardens;화륜성;Алые сады
+UITable;74;143845353780625408;The sole source of Crimson Blossoms, the lifeblood of the Mortal Realm;세계의 주요 자원, 붉은 복사꽃의 유일 생산지;Единственный источник Алых цветов — жизненно важного ресурса Мира смертных
+UITable;75;143845844660994048;Central Research Wing;중앙 연구동;Центральный исследовательский корпус
+UITable;76;143861738292330496;Northern Gate Bridge;북문 진입교;Мост у северных ворот
+UITable;77;143873322142089216;Audience Hall;알현실;Зал аудиенций
+UITable;78;143881405392175104;The High Realm;천계;Небесный мир
+UITable;79;143883095486971904;Princess Kanae's Domain: The Crimson Gardens;카나에 공주의 영지, 화륜성;Владения Принцессы Канаэ: Алые сады
+UITable;80;143883180916555776;The sole source of Crimson Blossoms, the lifeblood of the Mortal Realm;세계의 주요 자원, 붉은 복사꽃의 유일 생산지;Единственный источник Алых цветов — жизненно важного ресурса Мира смертных
+UITable;81;144557234640117760;Basic Combat;기본 전투;Основы боя
+UITable;82;144557234640117761;Special Kunai;특수 수리검;Особый кунай
+UITable;83;144557687629144064;Action Guide;액션 가이드;Руководство по действиям
+UITable;84;144595185268940800;Special Kunai;특수 수리검;Особый кунай
+UITable;85;144805117570310144;Continue;이어 하기;Продолжить
+UITable;86;144805117872300032;Select Area;지역 선택;Выбрать область
+UITable;87;144805117872300033;Delete Data;데이터 삭제;Удалить данные
+UITable;88;144807746568445952;"Changing areas will reset your progress in the current area.
+Change area?";"지역을 변경하면 현재 지역의 진행 상황이 초기화됩니다. 
+지역을 변경하시겠습니까?";"При смене области прогресс в текущей области будет сброшен.
+Сменить область?"
+UITable;89;144826955247640576;Show Death Count;사망 횟수 표시;Показывать число смертей
+UITable;90;144826955331526656;Gamepad Aim Assist Strength;게임패드 조준 보정 강도;Сила помощи в прицеливании на геймпаде
+UITable;91;144826955331526657;Gamepad Aim Snap Strength;게임패드 조준 스냅 강도;Сила автодоводки прицела на геймпаде
+UITable;92;144840299576811520;Switch to Easy Mode;난이도 쉬움으로 전환;Перейти на лёгкий режим
+UITable;93;144840299669086208;"The difficulty will be lowered to Easy, and you will survive a single hit.
+You cannot switch back to Hard mode after this change.";"난이도가 쉬움으로 낮아지며, 공격에 한 번 맞아도 살아남습니다.
+변경 후에는 어려움으로 되돌릴 수 없습니다.";"Сложность будет снижена до лёгкой, и вы сможете пережить одно попадание.
+После этого вернуться к высокой сложности будет невозможно."
+UITable;94;144916108182282240;100%;100%;100%
+UITable;95;144916108199059456;50%;50%;50%
+UITable;96;144949478123626496;Kanae;Kanae;Канаэ
+UITable;97;144949478132015106;Aki;Aki;Аки
+UITable;98;144949478132015107;SUCCESS;성공;УСПЕХ
+UITable;99;144949478136209408;FAIL;실패;НЕУДАЧА
+UITable;100;144970576529711104;Princess;Princess;Принцесса
+UITable;101;144970576538099712;Guardian;Guardian;Страж
+UITable;102;145246693916401664;Slash and Detonate Marks;베기 및 표식 폭발;Удар клинком и взрыв меток
+UITable;103;145246693928984576;Throw Kunai / Blink to Kunai;수리검 던지기 및 순간 이동;Бросок куная / телепортация к кунаю
+UITable;104;145318893692379136;Guardian Aki;수호병 아키;Страж Аки
+UITable;105;145318898427748352;Izuna;이즈나;Идзуна
+UITable;106;145318901577670656;Kanae;카나에;Канаэ
+UITable;107;145318909865615360;Yuki;유키;Юки
+UITable;108;145318914110251008;Soldier;병사;Солдат
+UITable;109;145318918094839808;Young Handmaid;어린 시녀;Юная служанка
+UITable;110;145345078933577728;The Dragon Lord;천신;Владыка драконов
+UITable;111;145604606770012160;Take;수집하기;Взять
+UITable;112;145669050812284928;Princess Kanae's Quarters;공주의 방;Покои Принцессы Канаэ
+UITable;113;145947708634423296;Use Key;열쇠 사용하기;Использовать ключ
+UITable;114;145962424022851584;Examine;살펴보기;Осмотреть
+UITable;115;150706728402370560;Temple of the World's One True God;세계 유일신의 신전;Храм единственного истинного бога мира
+UITable;116;150707171752886272;The Crimson Gardens, Middle Floor · Blossom Preservation and Cultivation Facilities;화륜성 중층부 · 복사꽃 품종 보존 및 육성시설;Алые сады, средний этаж · Центр сохранения и выращивания сортов цветов
+UITable;117;150707309011484672;The Crimson Gardens, Middle Floor · Crimson Blossom Refinery;화륜성 중층부  · 붉은 복사꽃의 산업용 원료 생산시설;Алые сады, средний этаж · Предприятие по переработке Алых цветов
+UITable;118;150707596933677056;The Crimson Gardens, Top Floor · Where the Princess's Royal Seal rests;화륜성 최상층 · 공주의 옥새가 놓인 곳;Алые сады, верхний этаж · Место хранения царской печати Принцессы
+UITable;119;150708305997545472;Crimson Gardens Outskirts · Northern Patrol Zone;화륜성 외곽  · 북부 경비구역;Окрестности Алых садов · Северная зона патрулирования
+UITable;120;150709882967769088;The Crimson Gardens, Upper Floor · Princess Kanae’s Residence;화륜성 상층부 · 카나에 공주의 거처;Алые сады, верхние этажи · Резиденция Принцессы Канаэ
+UITable;121;150710429074538496;Crimson Garden Walls · Main Line of Defense;화륜성 성벽 · 주 방어선;Стены Алых садов · Главный рубеж обороны
+UITable;122;150713874355535872;The Crimson Gardens, Lower Floor · Princess Kanae’s Private Research Institute;화륜성 하층부 · 카나에 공주 직속 연구기관;Алые сады, нижний этаж · Личный исследовательский институт Принцессы Канаэ
+UITable;123;150719498329997312;The Crimson Gardens, Top Floor · Princess Kanae’s Bedchambers;화륜성 최상층 · 카나에 공주의 침전;Алые сады, верхний этаж · Опочивальня Принцессы Канаэ
+UITable;124;152063138474221568;This is an alpha build. Content is subject to change.;이 버전은 알파 버전이며, 이후 업데이트에서 변경될 수 있습니다.;Это альфа-версия. Содержимое игры может измениться.
+ItemTable;1;136939618236882944;샘플 아이템;동력 극대화를 위한 꽃잎 가공 지침 II;Инструкция по обработке лепестков для достижения максимальной мощности II
+ItemTable;2;136939624092131328;"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.";"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.";"Это тестовый предмет для проверки окна получения. 
+Название, описание и значок можно изменить в ItemData."
+ItemTable;3;136957895600234496;← 이쁨;← 이쁨;← Красиво
+ItemTable;4;136958007877558272;일하기 싫다.;일하기 싫다.;Не хочу работать.
+ItemTable;5;136967074444468224;연구 일지;연구 일지;Исследовательский журнал
+ItemTable;6;136967079750262784;9월 28일;9월 28일;28 сентября
+ItemTable;7;136968366294294528;관찰 기록;관찰 기록;Записи наблюдений
+ItemTable;8;136968366294294529;10월 3일 · 흐림;10월 3일 · 흐림;3 октября · Облачно
+ItemTable;9;136968366294294530;"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.";"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.";"Каждую ночь со стороны северного святилища доносится один и тот же звук. Стоит приблизиться — он стихает, стоит отойти — раздаётся снова.
+
+На третью ночь я нарочно ступал громче. Источник звука немного приблизился ко мне."
+ItemTable;10;136968366294294531;마지막 장;마지막 장;Последняя страница
+ItemTable;11;136968366294294532;날짜 없음;날짜 없음;Без даты
+ItemTable;12;136968366294294533;나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.;나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.;Остальное я оставил в мастерской наверху. Если кто-нибудь найдёт этот журнал, ни в коем случае не храните все лепестки в одном месте.
+ItemTable;13;136968366294294534;K.;K.;K.
+ItemTable;14;137016626870435841;Achieve Maximum Power Output;꽃잎 가공 지침;для достижения максимальной мощности
+ItemTable;15;137016626870435842;Petals are classified into three grades: Burgundy, Scarlet, and Blush. Processing methods will vary according to designated usage:;"하나, 꽃잎은 진홍·다홍·담홍의 세 등급으로 나눈다.
+둘, 용도별 가공법은 다음과 같다.";Лепестки делятся на три сорта: бордовые, алые и нежно-розовые. Способы обработки зависят от назначения:
+ItemTable;16;137017341588226048;"* The phrase “before the morning has passed” has raised questions due to its ambiguous nature. The Princess replies, “If one has to ask whether it is still morning, then it no longer is.” — Yuki
+";"* ""아침이 가기 전에""는 해석의 여지가 있다는 물음이 접수되었으나, 공주님께서 '아침인가?' 싶다면 아침이 아니라고 답하셨습니다. — 유키";"* Выражение «пока не миновало утро» вызвало вопросы из-за своей неоднозначности. Принцесса ответила: «Если приходится спрашивать, утро ли ещё, значит, уже нет». — Юки
+"
+ItemTable;17;137019099613970432;"i. Dry petals using heating coils in a shaded drying facility. Exposure to sunlight may cause discoloration and reduce potency by up to 30%.
+ii. The internal temperature of the drying facility must be between 38°C and 42°C. Adjust temperature according to humidity and drying conditions within the permitted range.
+iii. Use the inner bark of Crimson Blossom trees to weave drying baskets so air can circulate adequately. Apply specially processed root oil to prevent loss of potency.
+iv. Dry until the petals rustle when squeezed by hand without crumbling. Commit this rustling sound to memory.";"하나, 그늘진 건조장에서 열선으로 말린다. 직사광선에 노출될 경우 색이 바래고 화력이 약 3할 떨어질 수 있다.
+
+둘, 건조장 내부 온도는 반드시 38도에서 42도 사이를 유지한다. 습도와 건조 상태에 따라 출력을 조절하되, 허용 범위를 지키도록 한다.
+
+셋, 꽃을 담은 건조통은 복사나무의 속껍질로 엮어 바람이 잘 통하도록 하고, 특수히 가공된 뿌리향유를 발라 화력 손실을 막는다.
+
+넷, 손으로 쥐었을 때 바스락 소리가 나되 부서지지 않을 때까지만 말린다. 그 소리를 외울 것.";"i. Сушите лепестки с помощью нагревательных спиралей в затенённой сушильне. Солнечный свет может привести к выцветанию и снижению мощности на 30%.
+ii. Температура внутри сушильни должна составлять от 38°C до 42°C. Регулируйте её в допустимых пределах с учётом влажности и степени просушки.
+iii. Плетите корзины для сушки из внутреннего слоя коры деревьев Алых цветов, чтобы обеспечить циркуляцию воздуха. Наносите особым образом обработанное масло из корней, чтобы предотвратить потерю мощности.
+iv. Сушите лепестки до тех пор, пока при сжатии в руке они не начнут шелестеть, но ещё не будут крошиться. Запомните этот шелест."
+ItemTable;18;137019104072515584;"* Per the Princess’ instructions we play music in the drying facility. Three comparative trials showed no difference in power output, though worker morale improved significantly. 
+— Yuki";* 공주님 지시로 건조장에 음악을 틀어 두고 있습니다. 3회 대조 실험 결과 화력에 유의미한 차이는 없었습니다. 작업자 피로도는 유의미하게 낮아졌습니다. — 유키;"* По распоряжению Принцессы в сушильне играет музыка. Три сравнительных испытания не выявили различий в мощности, однако настроение работников заметно улучшилось. 
+— Юки"
+ItemTable;19;137033367549853696;SCARLET: GROUND CITY TRAINS AND GENERAL MACHINERY;다홍빛: 지상 도시들의 기차 및 일반 기계;АЛЫЕ: ПОЕЗДА НАЗЕМНЫХ ГОРОДОВ И ОБЫЧНЫЕ МЕХАНИЗМЫ
+ItemTable;20;137033370582335488;"Dry and compress into even-sized blocks to reduce volume and moisture during transit. Wrap each block in two layers of oil paper before loading. Label each block with its manufacturing date and specific grade.
+";"건조 후 일정한 굵기로 압착해 덩이로 만든다. 운송 중 부피와 습기를 줄이기 위함이다. 
+기차 화물칸에 싣기 전 기름종이로 두 겹 감싸고, 덩이마다 제조 날짜와 상세 등급을 표기할 것.";"Высушите и спрессуйте лепестки в блоки одинакового размера, чтобы уменьшить объём и влажность при перевозке. Перед погрузкой оберните каждый блок двумя слоями промасленной бумаги. Укажите на каждом блоке дату изготовления и точный сорт.
+"
+ItemTable;21;137034915742957568;Offerings for the High Realm;천계 공물용;Подношения Небесному миру
+ItemTable;22;137047176146534400;Bullet Necklace;꽃잎 탄환;Ожерелье из пуль
+ItemTable;23;137054474302603272;Safety Guidelines;복사꽃 화약고 관리 수칙;Правила безопасности
+ItemTable;24;137054474306797569;"1. Handle with <b>extreme care,</b> as any impact may cause an explosion.
+2. Explosive crates are not chairs. <b>Do not sit on them.</b>
+3. Lids must <b>always</b> be securely closed.
+If several crates are missing, <b>bundlebugs </b>may have crawled inside and can be found wandering the corridors. When retrieving these strolling crates, <b>please take care</b> so as not to startle the bugs within.
+
+— Kanae";"1. 충격을 가하면 폭발할 수 있으니 각별히 주의하세요.
+2. 폭약 상자는 의자가 아닙니다. 앉지 마세요.
+3. 뚜껑은 반드시 닫아 주세요.
+
+상자들이 몇 개 모자라다면 뭉치벌레들이 들어가 복도를 돌아다니고 있기 때문입니다. 뒤로 살금살금 다가가 놀라지 않도록 붙잡아 주세요.
+
+— 카나에";"1. Обращайтесь с <b>крайней осторожностью,</b> поскольку любой удар может вызвать взрыв.
+2. Ящики со взрывчаткой — не стулья. <b>Не садитесь на них.</b>
+3. Крышки должны <b>всегда</b> быть плотно закрыты.
+Если нескольких ящиков недостаёт, возможно, <b>жуки-клубочки </b>забрались внутрь и теперь бродят по коридорам. Возвращая эти гуляющие ящики, <b>будьте осторожны,</b> чтобы не напугать жуков внутри.
+
+— Канаэ"
+ItemTable;25;137057910058336261;Ikane,;이카네에게;Иканэ,
+ItemTable;26;137057910058336262;"Thank you for sending a technician to repair our press. In return, I’ve sent you the items you requested last time. Whatever do you need so many petals for? I won't pry further, though I’ll admit, I am curious. I haven’t mentioned it in the ledgers submitted to the High Realm, per our agreement.
+Father is an enigma, I admit, but even He would not be so reckless. I understand what concerns you, but I would hate for you to worry yourself sick.
+
+Oh, you wanted to know what I’ve been up to lately. Recently I moved the conservatory saplings to the gardens. I’ve been experimenting with a new nutrient formula this spring, and what do you know? They’ve taken root ten days faster than ever before.
+They were a treat to behold, so delicate and fresh. I almost expected them to start uttering words.
+
+";"기술자를 보내 압착기를 고쳐 준 것은 고마워. 답례로 저번에 부탁했던 것을 보내 두었어. 대체 무얼 하길래 그리 많은 꽃잎이 필요하단 거야? 캐묻진 않겠지만... 그래도 궁금해지는 건 어쩔 수가 없네. 약속대로 천계에 올리는 장부엔 적지 않았어.
+
+아버지는 분명 속을 알 수 없는 분이지만, 그래도 그리 무모하신 분은 아니야. 네가 무얼 걱정하는지 나도 아주 모르는 건 아니지만, 과한 걱정으로 건강을 해치지는 않았으면 하는 나의 마음도 알아줘.
+
+참, 요즈음엔 무얼 하고 지내냐고 물었었지. 며칠 전에는 온실에서 기르던 복사나무 묘목들을 화원으로 옮겨심었어. 올봄에 양액 배합을 새로 바꿔 보았는데, 뿌리 내림이 예년보다 열흘은 빨랐지 뭐야. 
+
+바라보고 있으면 너무도 파릇거리는 게, 세 마디까지는 말도 할 수 있을 것만 같았어.";"Спасибо, что прислала мастера починить наш пресс. В благодарность я отправила тебе то, о чём ты просила в прошлый раз. Зачем тебе столько лепестков? Не стану расспрашивать, хотя, признаюсь, мне любопытно. Как мы и договорились, я не упомянула об этом в отчётных книгах для Небесного мира.
+Отец — загадка, признаю, но даже Он не стал бы поступать столь опрометчиво. Я понимаю, что тебя тревожит, но мне бы не хотелось, чтобы ты извела себя переживаниями.
+
+Ах да, ты спрашивала, чем я занималась в последнее время. Недавно я пересадила саженцы из оранжереи в сад. Этой весной я испытала новый состав питательного раствора, и представляешь? Они укоренились на десять дней раньше обычного.
+На них было любо-дорого смотреть — такие нежные, свежие. Казалось, ещё немного, и они заговорят.
+
+"
+ItemTable;27;137063548582838272;"There will always be corners of this city that I cannot tend to, and without enough sunlight or nourishment some blossoms will wither away...
+
+How ironic. To protect something, we must stay by its side. But to help it grow, we must take a step back.
+Ikane. Even if I, no, we were to spend our entire lives in thought…could we ever truly comprehend it? Life?
+Fragile, yet unfathomably strong…
+
+You were always the smartest of us, so I feel as if you’ll have an answer to my dilemma. Would your cool logic (a quality I’ve always envied) tell me it's simply impossible to protect everyone?
+
+Well. I will be in touch if anything of note occurs. Until we meet again, take care.";"
+제 몸보다도 큰 책임감을 짊어지며 끙끙대는 아키에게는?
+
+이 도시에서 내가 미처 돌보지 못하는 구석들은 생겨나기 마련일 테고, 어떤 꽃들은 끝내 충분한 햇볕과 양분을 얻지 못한 채 시들고야 말 텐데...
+
+지키려면 곁에 있어야 하고, 자라게 하려면 한 걸음 물러서야 하는 야속한 이치라니.
+
+이카네, 나의, 우리의 평생을 다 쓴대도 헤아릴 수 있을까? 생명이란 것을... 그 연약함과, 그 안에 깃든 아득한 강인함을?
+
+너는 우리 자매들 중 그 누구보다도 똑똑하니까... 
+이 난제에 대한 답도 알고 있을 것만 같았어. 어쩌면 내가 늘 부러워했던 그 냉철함으로, 모두를 지키는 건 불가능에 가깝다 이야기하려나?
+
+모쪼록 이카네, 다음에 만날 때까지 몸 성히 지내. 
+무슨 일이 생기면 연락할게.";"В этом городе всегда будут уголки, о которых я не сумею позаботиться, и некоторые цветы увянут, так и не получив достаточно света и питания...
+
+Какая ирония. Чтобы уберечь кого-то, нужно оставаться рядом. А чтобы помочь ему вырасти, нужно отступить на шаг.
+Иканэ. Даже если я, нет, если мы посвятим этому размышлению всю жизнь… сможем ли мы по-настоящему постичь её? Жизнь?
+Хрупкую, но наделённую непостижимой силой…
+
+Ты всегда была самой умной из нас, и мне кажется, что ты найдёшь ответ на мой вопрос. Не подскажет ли тебе твоя холодная рассудительность (которой я всегда завидовала), что уберечь всех попросту невозможно?
+
+Что ж. Если случится что-нибудь важное, я напишу. Береги себя до нашей следующей встречи."
+ItemTable;28;137063553859272704;Yours, Kanae;카나에로부터;Твоя Канаэ
+ItemTable;29;137067999670517760;"But after moving them outdoors, I found myself in a state of constant worry. These little ones are only familiar with the warmth of the steam pipes. Can they withstand the fierce winds of this land? I mulled over adding more supports, or putting a glass dome over them for the time being...
+
+After a long period of fretting, a saying suddenly came to mind: that keeping a tree safe and helping it grow are two very different things.
+
+<b>Keeping something safe... Helping it grow...</b>
+
+What a dilemma. How long should I let Kyoro, the bundlebug who doesn't get along with the others, stay in my room? What words do I have for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  언제 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"Но стоило вынести их на открытый воздух, как меня одолели тревоги. Эти малыши привыкли лишь к теплу паровых труб. Выдержат ли они свирепые ветры этих земель? Я всё думала, не поставить ли дополнительные опоры или не накрыть ли их пока стеклянным куполом...
+
+После долгих переживаний мне вдруг вспомнилось изречение: уберечь дерево и помочь ему вырасти — совсем разные вещи.
+
+<b>Уберечь... Помочь вырасти...</b>
+
+Какая дилемма. Как долго мне позволять Кёро, жуку-клубочку, который не ладит с остальными, оставаться в моей комнате? Какие слова подобрать для Юки, такой робкой и тихой по сравнению со сверстниками? А как быть с Аки, который изнемогает под непосильным грузом ответственности?
+"
+ItemTable;30;137403253849579520;날카로운 강철 조각;바로 먹어져야 함;Должно подбираться сразу
+ItemTable;31;137403253866356736;"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.";히든 재화입니다;Это скрытая валюта
+ItemTable;32;138512247687168000;- Processing -;- 가공 -;- Обработка -
+ItemTable;33;138512901776293888;Select heavy, richly colored blossoms. Layer fresh petals in a mother-of-pearl box and seal before the morning has passed.;무겁고 빛깔이 고운 것을 고른다. 건조하지 않은 생꽃잎을 자개함에 포개어 담고, 아침이 가기 전에 봉할 것.;Отберите тяжёлые цветы насыщенного оттенка. Уложите свежие лепестки слоями в перламутровую шкатулку и запечатайте её, пока не миновало утро.
+ItemTable;34;138512905580527616;Dry the remaining petals then crush coarsely to leave the veins intact. Machinery operating 24/7 (petal transport, processing equipment, and water tanks) must be given priority.;공물로 고르고 남은 진홍 꽃잎은 건조 후 잎맥이 남도록 굵게 부순다. 꽃잎 운송 및 가공기·수자원 탱크 등 상시 가동 기관에 우선 배정하고, 잔여분은 청동성의 제조 공장으로 당일 직송한다.;Оставшиеся лепестки высушить и крупно раздробить, сохранив прожилки. В первую очередь снабжать круглосуточно работающие механизмы (оборудование для перевозки и обработки лепестков, а также резервуары для воды).
+ItemTable;35;138515573879291904;"Grind into a fine powder. Allocate 30% to gunpowder 
+and 70% to automaton fuel.";아주 고운 가루로 빻는다. 생산량의 3할은 화약 제조용으로, 7할은 기계병 연료용으로 배정한다.;"Измельчить в мелкий порошок. Выделить 30% на производство пороха 
+и 70% на топливо для автоматонов."
+ItemTable;36;138600121799491584;Sheet of Paper;종이 한 장;Лист бумаги
+ItemTable;37;138600126299979776;"A sheet of paper rough to the touch. Two humans smile awkwardly, 
+with the princess resting one hand on each of their shoulders.";"조금 거친 촉감의 종이 한 장. 두 명의 인간과 
+그들의 어깨를 짚은 공주의 모습이 선명하게 정지되어 있다.";"Лист шероховатой на ощупь бумаги. Двое людей неловко улыбаются, 
+а Принцесса положила руки им на плечи."
+ItemTable;38;138880130829246464;"A bullet powered by Crimson Blossoms, strung on a cord.
+The casing is engraved with a soldier's name and the words ""Be safe.""
+
+";"복사꽃잎을 동력으로 하는 조총 탄환에 목걸이 줄을 꿴 것.
+탄피에는 병사의 이름과 '무사히'라는 글씨가 새겨져 있다.";"Пуля, работающая на энергии Алых цветов, продетая в шнурок.
+На гильзе выгравированы имя солдата и слова «Береги себя».
+
+"
+ItemTable;39;141687953044750336;날카로운 강철 조각;바로 먹어져야 함;Должно подбираться сразу
+ItemTable;40;141687953132830720;"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.";히든 재화입니다;Это скрытая валюта
+ItemTable;41;141692391436271616;날카로운 강철 조각;바로 먹어져야 함;Должно подбираться сразу
+ItemTable;42;141692391511769088;"부서진 수리검에서 떨어져 나온 강철 조각.
+날이 아직 살아 있어 새 수리검을 벼리는 재료로 쓸 수 있다.";히든 재화입니다;Это скрытая валюта
+ItemTable;43;143556432773505024;아이템 이름;아이템 이름;Название предмета
+ItemTable;44;143556432773505025;아이템 설명;아이템 설명;Описание предмета
+ItemTable;45;143557981176324096;연구 일지;연구 일지;Исследовательский журнал
+ItemTable;46;143557981176324097;;;
+ItemTable;47;143557981176324098;이름;이름;Имя
+ItemTable;48;143557981176324099;;;
+ItemTable;49;143557981176324100;설명;설명;Описание
+ItemTable;50;143557981671251970;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;51;143578285688700928;"Just yesterday you were a bold little thing sneaking over the garden wall and into the greenhouse to steal petals. And now look at you, one of our newest Guardians.
+Commander Ubo may be firmly convinced that you'll cause us trouble someday, but I've never regretted taking a bet on you. 
+I trust you will take good care of my walls!
+
+Congratulations on your appointment as a Guardian!
+— Kanae
+";"꽃잎을 훔치려 성벽을 넘고 온실까지 숨어들던 
+배짱 좋은 꼬마가 벌써 어엿한 수호병이 됐네.
+
+군단장 우보 씨는 네가 언젠가 사고를 칠 거라 
+굳게 믿고 있지만, 나는 그 반대에 내 손가락을 걸었던 걸 
+단 한 번도 후회한 적 없어. 
+
+앞으로도 나의 성벽을 잘 부탁한다!
+
+수호병 임명을 축하하며, 카나에";"Ещё вчера ты была отчаянной малышкой, перелезавшей через садовую стену и пробиравшейся в оранжерею за лепестками. А теперь ты одна из наших новых Стражей.
+Командир Убо твёрдо убеждён, что однажды ты навлечёшь на нас беду, но я ни разу не пожалела, что поверила в тебя. 
+Надеюсь, ты будешь беречь мои стены!
+
+Поздравляю с назначением на должность Стража!
+— Канаэ
+"
+ItemTable;52;143606588210405376;연구 일지;연구 일지;Исследовательский журнал
+ItemTable;53;143606588256542720;9월 28일;9월 28일;28 сентября
+ItemTable;54;143606588256542721;샘플 아이템;동력 극대화를 위한 꽃잎 가공 지침 II;Руководство по обработке лепестков для максимальной мощности II
+ItemTable;55;143606588256542722;"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.";"획득 팝업 확인용 샘플 아이템입니다. 
+이름·설명·아이콘은 ItemData 에서 바꿀 수 있습니다.";"Тестовый предмет для проверки окна получения. 
+Название, описание и значок можно изменить в ItemData."
+ItemTable;56;143606588256542723;← 이쁨;← 이쁨;← Красиво
+ItemTable;57;143606588256542724;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;58;143606588256542725;관찰 기록;관찰 기록;Записи наблюдений
+ItemTable;59;143606588256542726;10월 3일 · 흐림;10월 3일 · 흐림;3 октября · Облачно
+ItemTable;60;143606588256542727;"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.";"밤마다 북쪽 사당 쪽에서 같은 소리가 난다. 가까이 가면 멎고, 물러나면 다시 시작된다.
+
+세 번째 밤에는 일부러 발소리를 크게 냈다. 소리는 내 쪽을 향해 조금 다가왔다.";"Каждую ночь со стороны северного святилища доносится один и тот же звук. Стоит приблизиться — он стихает, стоит отойти — раздаётся снова.
+
+На третью ночь я нарочно громко топала. Источник звука немного приблизился ко мне."
+ItemTable;61;143606588256542728;일하기 싫다.;일하기 싫다.;Не хочется работать.
+ItemTable;62;143606588256542729;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;63;143606588256542730;마지막 장;마지막 장;Последняя страница
+ItemTable;64;143606588256542731;날짜 없음;날짜 없음;Без даты
+ItemTable;65;143606588256542732;나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.;나머지는 위쪽 공방에 두었다. 이 일지를 찾은 사람이 있다면, 꽃잎은 절대 한곳에 모아 두지 말 것.;Остальное я оставила в мастерской наверху. Если кто-нибудь найдёт этот журнал, ни в коем случае не храните все лепестки в одном месте.
+ItemTable;66;143606588256542733;K.;K.;K.
+ItemTable;67;143606588256542734;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;68;143589565090709504;BURGUNDY:;진홍빛;БОРДОВЫЙ:
+ItemTable;69;143590031262433280;HIGH-OUTPUT MACHINERY;고출력 기관용;МОЩНЫЕ МЕХАНИЗМЫ
+ItemTable;70;144216325926895616;Crimson Blossom Explosives;복사꽃 화약고 관리 수칙;Взрывчатка из Алых цветов
+ItemTable;71;144219488817987584;The Crimson Gardens;화륜성;Алые сады
+ItemTable;72;144220465017077760;A Guide on Petal Processing to;동력 극대화를 위한;Руководство по обработке лепестков
+ItemTable;73;144221126827917312;"AUTHOR: Kanae
+CO-AUTHORS: Yuki, Tsumugi, and the Lab";"작성: 카나에
+공동 작성: 유키, 츠무기 및 가공법 연구실 일동";"АВТОР: Канаэ
+СОАВТОРЫ: Юки, Цумуги и сотрудники лаборатории"
+ItemTable;74;144221967467102208;BURGUNDY:;진홍빛;БОРДОВЫЙ:
+ItemTable;75;144224958953766912;- Processing -;- 가공 -;- Обработка -
+ItemTable;76;144225392783212544;"BLUSH: 
+GUNPOWDER / AUTOMATON FUEL";담홍빛: 화약 제조 / 기계병 연료;"БЛЕДНО-РОЗОВЫЙ: 
+ПОРОХ / ТОПЛИВО ДЛЯ АВТОМАТОНОВ"
+ItemTable;77;144226008792252416;"Mix fuel-grade powder with sunseed oil. Sift twice through a fine-mesh sieve before dispatch.
+";연료용 가루는 복사씨 기름에 개어 완성하며, 납품 전 고운 체에 두 번 거른다.;"Смешать топливный порошок с маслом солнечных семян. Перед отправкой дважды просеять через мелкое сито.
+"
+ItemTable;78;144226997796552704;- Drying -;- 건조 -;- Сушка -
+ItemTable;79;144253682818473984;"Brass Key
+";놋쇠 열쇠;"Латунный ключ
+"
+ItemTable;80;144253682872999936;"Brass. Polished smooth. Its purpose is unclear.
+";반들반들한 표면의, 쓰임을 알 수 없는 열쇠.;"Латунный ключ с гладкой полированной поверхностью. Его назначение неизвестно.
+"
+ItemTable;81;144253688908603392;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;82;144253688908603393;Research Journal;연구 일지;Исследовательский журнал
+ItemTable;83;144678439917404160;An Ecological Report on Bundlebugs;뭉치벌레 생태 조사 보고서;Отчёт об экологии жуков-клубочков
+ItemTable;84;144678440005484544;"Bundlebugs are small, gelatinous creatures found throughout the world, typically characterized by their soft, black bodies.
+";뭉치벌레는 세계 각지에 서식하는 소형 점액질 생물로, 대체로 검고 말랑한 몸을 지닌다.;"Жуки-клубочки — небольшие студенистые существа, обитающие по всему миру. Обычно у них мягкое чёрное тело.
+"
+ItemTable;85;144678440005484545;"Unlike other regional varieties, Bundlebugs in the Crimson Gardens grow to a relatively large size and retain exceptionally soft, pliable bodies. They are often found basking in the sunlight or nestled among flower petals.
+
+Of all the regional variations observed to date, they exhibit the least wariness and the most docile temperament. They also display a notable sense of companionship, often gathering around individuals separated from their group and remaining with them until they rejoin the others.";"다른 지역 개체와 달리, 화륜성의 뭉치벌레는 비교적 크게 자라며 몸이 유달리 말랑하고 유연하다. 볕을 쬐고 있거나 꽃잎 사이에 파묻혀 있는 모습으로 종종 관측된다.
+
+지금까지 관찰된 지역 변종 가운데 경계심이 가장 낮고 성질도 가장 온순하다. 동료 의식 또한 두드러져, 무리에서 떨어진 개체가 있으면 그 곁에 모여들어 다시 합류할 때까지 함께 머무르는 일이 많다. ";"В отличие от сородичей из других областей, жуки-клубочки в Алых садах вырастают довольно крупными, а их тела отличаются особой мягкостью и гибкостью. Их часто можно увидеть греющимися на солнце или уютно устроившимися среди лепестков.
+
+Среди всех изученных региональных разновидностей они наименее пугливы и обладают самым кротким нравом. Им также свойственна удивительная забота о сородичах: если кто-то отбивается от группы, они собираются вокруг него и остаются рядом, пока он не вернётся к остальным."
+ItemTable;86;144678440005484546;"There will always be corners of this city that I cannot tend to, and without enough sunlight or nourishment some blossoms will wither away...
+
+How ironic. To protect something, we must stay by its side. But to help it grow, we must take a step back.
+Ikane. Even if I, no, we were to spend our entire lives… could we ever truly comprehend it? Life?
+Fragile, yet unfathomably strong…
+
+You were always the smartest of us, so I feel as if you’ll have an answer to my dilemma. Would your cool logic (a quality I’ve always envied) tell me it's simply impossible to protect everyone?
+
+Well. Take care until we meet again. I will be in touch if anything happens.";"
+제 몸보다도 큰 책임감을 짊어지며 끙끙대는 아키에게는?
+
+이 도시에서 내가 미처 돌보지 못하는 구석들은 생겨나기 마련일 테고, 어떤 꽃들은 끝내 충분한 햇볕과 양분을 얻지 못한 채 시들고야 말 텐데...
+
+지키려면 곁에 있어야 하고, 자라게 하려면 한 걸음 물러서야 하는 야속한 이치라니.
+
+이카네, 나의, 우리의 평생을 다 쓴대도 헤아릴 수 있을까? 생명이란 것을... 그 연약함과, 그 안에 깃든 아득한 강인함을?
+
+너는 우리 자매들 중 그 누구보다도 똑똑하니까... 
+이 난제에 대한 답도 알고 있을 것만 같았어. 어쩌면 내가 늘 부러워했던 그 냉철함으로, 모두를 지키는 건 불가능에 가깝다 이야기하려나?
+
+모쪼록 이카네, 다음에 만날 때까지 몸 성히 지내. 
+무슨 일이 생기면 연락할게.";"В этом городе всегда будут уголки, о которых я не смогу позаботиться, и без достаточного света и питания некоторые цветы увянут...
+
+Какая ирония. Чтобы уберечь кого-то, нужно оставаться рядом. Но чтобы помочь ему вырасти, нужно отступить на шаг.
+Иканэ. Даже если я, нет, если мы посвятим этому всю жизнь… сможем ли мы по-настоящему постичь её? Жизнь?
+Хрупкую, но обладающую непостижимой силой…
+
+Ты всегда была самой умной из нас, поэтому мне кажется, что у тебя найдётся ответ на мой вопрос. Подскажет ли твоя холодная логика (которой я всегда завидовала), что защитить всех попросту невозможно?
+
+Что ж. Береги себя до нашей следующей встречи. Если что-нибудь случится, я напишу."
+ItemTable;87;144678440005484547;Yours, Kanae;카나에로부터;Твоя Канаэ
+ItemTable;88;144689711039856640;"Originally classified as pests that fed on the young leaves and petals of Crimson Blossoms, they were later reclassified under Princess Kanae's rule as an indicator species for monitoring the overall health of local ecosystems. Under protective management, their population has gradually increased, and they have established stable habitats around major cities and Crimson Blossom groves. Princess Katori's Kotosen District is a notable exception, having declined to adopt these measures.
+
+Their habitat significantly influences physical characteristics and behavior, including body size, texture, coloration, activity patterns, as well as social behaviors and tendencies.
+";"본디 복사꽃잎과 어린잎을 먹어 치우는 해충으로 분류되었으나, 카나에 공주의 통치 정책으로 복사꽃 수확량과 지역 생태계 전반의 건강을 가늠하는 지표종으로서 재분류되었다. 이후 보호 관리 아래 개체 수가 점차 늘어, 주요 도시와 복사꽃 군락 주변에 안정적인 서식지를 이루었다. 다만 카토리 공주의 코토센 지구는 이 보호 조치를 거부하며 유일한 예외로 남아 있다.
+
+서식지에 따라 몸 크기, 질감, 몸빛, 활동 양상, 무리 짓는 습성 등에서 뚜렷한 차이를 보인다.";"Изначально их считали вредителями, питающимися молодыми листьями и лепестками Алых цветов. Позднее, при правлении Принцессы Канаэ, их признали видом-индикатором состояния местных экосистем. Благодаря мерам охраны их численность постепенно выросла, и они обосновались в окрестностях крупных городов и рощах Алых цветов. Исключением стал район Котосэн, где Принцесса Катори отказалась вводить эти меры.
+
+Среда обитания существенно влияет на их внешность и поведение: размеры тела, его текстуру, окраску, периоды активности и особенности взаимодействия с сородичами.
+"
+ItemTable;89;144689967425077248;"But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"Но, переселив их на улицу, я стала постоянно тревожиться. Как быть с Юки, такой робкой и тихой по сравнению со сверстниками? А с Аки, который изнемогает под грузом непосильной ответственности?
+"
+ItemTable;90;144690579558580224;"But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"Но, переселив их на улицу, я стала постоянно тревожиться. Как быть с Юки, такой робкой и тихой по сравнению со сверстниками? А с Аки, который изнемогает под грузом непосильной ответственности?
+"
+ItemTable;91;144690604284002304;"But after moving them outdoors, I found myself in constant worry. ave for Yuki, so timid and quiet compared to her peers? And what of Aki, who struggles under the weight of responsibilities greater than himself?
+";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"Но, переселив их на улицу, я стала постоянно тревожиться. Как быть с Юки, такой робкой и тихой по сравнению со сверстниками? А с Аки, который изнемогает под грузом непосильной ответственности?
+"
+ItemTable;92;144695340303335424;- Overview -;- 개요 -;- Общие сведения -
+ItemTable;93;144695481458442240;"* Diet: Fresh Crimson Blossoms
+* Appearance: Large, with a soft and elastic body
+* Temperament: Docile; tends to gather in small groups
+* Activity Patterns: Diurnal. Prefers sunlit areas
+* Habits: Enjoys resting inside containers or wooden boxes used to store petals.";"* 먹이: 갓 딴 복사꽃
+* 외형: 크고 부드러우며 탄력 있는 몸
+* 성질: 온순함. 소규모로 모이는 경향이 있음
+* 활동: 주행성. 볕이 드는 곳을 선호함
+* 습성: 복사꽃을 보관하는 용기나 나무 상자 안에서 쉬기를 즐김";"* Питание: свежие Алые цветы
+* Внешность: крупное, мягкое и упругое тело
+* Характер: миролюбивый; собирается небольшими группами
+* Активность: дневная; предпочитает солнечные места
+* Повадки: любит отдыхать в ёмкостях и деревянных ящиках для хранения лепестков."
+ItemTable;94;144695541923528704;- Regional Varieties -;- 지역별 변종 -;- Региональные разновидности -
+ItemTable;95;144696643746217984;"* Diet: Processed Crimson Blossoms
+* Appearance: Relatively firm, with a drier texture
+* Temperament: Generally docile; tends to congregate in confined spaces
+* Activity Patterns: Active both day and night
+* Habits: Prefers hiding in groups inside pipes and industrial conduits";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"* Питание: обработанные Алые цветы
+* Внешность: сравнительно твёрдое и сухое тело
+* Характер: обычно миролюбивый; собирается в тесных пространствах
+* Активность: дневная и ночная
+* Повадки: предпочитает прятаться группами в трубах и промышленных каналах"
+ItemTable;96;144697045585707008;연구 일지;연구 일지;Исследовательский журнал
+ItemTable;97;144697048882429952;;;
+ItemTable;98;144697054074978304;이름;이름;Название
+ItemTable;99;144697057308786688;;;
+ItemTable;100;144697060530012160;설명;설명;Описание
+ItemTable;101;144697065806446592;아이템 이름;아이템 이름;Название предмета
+ItemTable;102;144697834983079936;"* Diet: Processed Crimson Blossoms
+* Appearance: Relatively firm, with a drier texture
+* Temperament: Clever and vindictive; retaliates as a group when provoked
+* Activity Patterns: Cathemeral, with no particular preference for day or night
+* Habits: Lurks in groups inside pipes and industrial conduits";"* 먹이: 가공된 복사꽃
+* 외형: 비교적 단단하고 건조한 몸
+* 성질: 영리함 / 좁은 공간에 밀집하며 무리지어 생활
+* 활동: 밤낮없이 활동함
+* 습성: 배관과 산업용 도관 속에 숨기를 선호함";"* Питание: обработанные Алые цветы
+* Внешность: сравнительно твёрдое и сухое тело
+* Характер: сообразительный и злопамятный; при угрозе мстит сообща
+* Активность: без выраженного предпочтения дня или ночи
+* Повадки: прячется группами в трубах и промышленных каналах"
+ItemTable;103;144698393219776512;"Bundlebugs in the Bronze Citadel are firmer and drier than those in the Crimson Gardens, likely due to their diet of dried Crimson Blossoms. They typically cluster in dark pipes and conduits, quiet and unbothered.
+
+However, this changes the moment one of them is harmed. Word spreads through the pipe network within moments, and what follows is what can only be described as organized retaliation: bursting pipes to blast perceived offenders with scalding steam, pelting them with stones, and blocking off exits. This variant also seem to remember faces. Workers who caused inadvertent harm to single bundlebug have reported being ambushed days later in entirely different parts of the city.
+
+Maintenance personnel are advised to treat them with the utmost respect and, under no circumstances, step on one.";"청동성의 뭉치벌레는 화륜성의 개체보다 몸이 단단하고 건조한 편인데, 가공된 복사꽃을 주식으로 삼기 때문인 것으로 추정된다. 주로 공장 지대의 어두운 배관과 도관 속에 무리 지어 서식하며, 평상시에는 조용하고 무던한 이웃으로 지내는 것으로 보고된다.
+
+다만 일부 주민들 사이에서는 이 공생 관계가 사실상 선택의 여지가 없는 것이라는 불만도 제기된다. 한 마리라도 해를 입는 순간 그 소식이 눈 깜짝할 새에 배관망을 타고 퍼지고, 곧바로 조직적인 보복이 뒤따르기 때문이다. 뭉치벌레들은 떼로 몰려와 배관을 터뜨려 뜨거운 증기를 뿜거나, 돌을 던지거나, 퇴로를 막아 버린다. 게다가 이들은 얼굴까지 기억하는 것으로 보인다. 실수로 뭉치벌레 한 마리를 밟은 작업자가 며칠 뒤 도시의 전혀 다른 구역에서 매복을 당했다는 사례도 여러 건 보고된 바 있다.
+
+이에 따라 정비 인력은 뭉치벌레를 각별히 예우하고, 어떠한 경우에도 밟지 않도록 교육받는다고 한다.";"Жуки-клубочки Бронзовой цитадели твёрже и суше своих сородичей из Алых садов, вероятно, из-за питания сушёными Алыми цветами. Обычно они тихо и спокойно собираются в тёмных трубах и каналах.
+
+Однако всё меняется, стоит причинить вред одному из них. Весть мгновенно разносится по сети труб, и начинается не что иное, как организованная месть: жуки прорывают трубы, обдавая обидчиков обжигающим паром, забрасывают их камнями и перекрывают выходы. Похоже, эта разновидность запоминает лица. Рабочие, случайно навредившие одному жуку, рассказывали, что спустя несколько дней попадали в засаду в совершенно другой части города.
+
+Обслуживающему персоналу настоятельно рекомендуется относиться к ним с величайшим уважением и ни при каких обстоятельствах не наступать на них."
+ItemTable;104;144698929331519488;"Having evolved under constant exposure to Kotosen's relentless pest control systems, this district's Bundlebugs have developed acute senses and sharp defensive instincts. Their most distinctive feature is a pair of elongated antennae that double as listening organs, often mistaken for ears due to their shape.
+
+Most live solitary lives, which makes it easier to evade extermination. Even so, they communicate with one another through ultrasonic signals beyond the range of human and mechanical perception. They keep strictly to their own daily patterns, foraging at set hours and traveling only along set paths to avoid pest control cycles, and will attack any stranger who approaches without regard for their predetermined patterns.
+
+Those who learn these habits and approach both patiently and in step, however, will find the bugs' guard lowered. The rare few that come to trust a person are said to be the most loyal of all Bundlebugs.";"코토센의 뭉치벌레는 혹독한 방역 체계에 끊임없이 노출된 채 생존에 맞춰 진화해 온 탓에, 오감과 방어 본능이 예민하게 발달했다. 가장 큰 특징은 청각 기능을 겸하는 기다란 더듬이로, 그 생김새 때문에 귀로 오인되기도 한다.
+
+대부분의 개체는 박멸 시스템을 피하기 쉽도록 단독 생활을 하지만, 이 더듬이를 통해 인간과 기계가 들을 수 없는 초음파 신호로 개체 간 소통을 주고받는다. 방역 시스템의 작동 주기를 피해 정해진 시간에 먹이를 찾고 정해진 경로로만 이동하는 등 각자의 일과를 철저히 지키며, 이를 모르고 접근하는 낯선 이는 격렬하게 공격한다.
+
+반면 이 습성에 맞춰 꾸준히 접근해 안면을 튼 상대에게는 경계를 푼다. 드물게 사람을 따르게 된 개체는 모든 뭉치벌레 중 가장 충성스럽다고 알려져 있다.";"Под постоянным воздействием беспощадных систем борьбы с вредителями Котосэна местные жуки-клубочки развили острые чувства и сильные защитные инстинкты. Их отличительная черта — пара удлинённых усиков, служащих органами слуха. Из-за формы их часто принимают за уши.
+
+Большинство ведёт одиночный образ жизни, позволяющий избегать истребления. Тем не менее они общаются посредством ультразвуковых сигналов, недоступных человеческому слуху и приборам. Они строго соблюдают распорядок дня, добывают пищу в определённые часы и передвигаются по установленным маршрутам, избегая циклов обработки от вредителей. Они нападают на любого чужака, который приближается, не считаясь с их привычками.
+
+Однако тому, кто изучит их повадки и будет приближаться терпеливо, подстраиваясь под их ритм, удастся усыпить их бдительность. Говорят, немногие жуки, доверившиеся человеку, становятся самыми преданными среди всех жуков-клубочков."
+ItemTable;105;144698964299431936;"* Diet: Crimson Blossoms waste
+* Appearance: Slender body with elongated antennae
+* Temperament: Highly alert and aggressive when threatened
+* Activity Patterns: Nocturnal; primarily solitary
+* Habits: Navigates urban structures and secluded spaces, avoiding detection";"* 먹이: 복사꽃 폐기물과 도시 곳곳의 유기물
+* 외형: 가는 몸과 긴 더듬이
+* 성질: 경계심이 매우 높음. 위협을 받으면 공격적으로 변함
+* 활동: 야행성. 주로 단독 생활
+* 습성: 도시 구조물과 외진 공간을 오가며 눈에 띄지 않게 움직임";"* Питание: отходы Алых цветов
+* Внешность: стройное тело с удлинёнными усиками
+* Характер: крайне бдительный, агрессивный при угрозе
+* Активность: ночная; преимущественно одиночный образ жизни
+* Повадки: скрытно перемещается по городским сооружениям и укромным местам"
+ItemTable;106;144698989289095168;"Unlike other geographical varieties, bundlebugs here have pale coloring and emit a faint glow in the dark. This unusual appearance is thought to result from two factors: the lake's distinctive water composition, and the Crimson Blossoms processed exclusively for Princess Yume's castle. Their glow reportedly has a strangely calming effect on onlookers, though the source of this remains unknown.
+
+They are often seen drifting across the water's surface, and even sleep as they float. This may be possible due to low body density or a specialized buoyancy organ, but unfortunately neither theory has been confirmed. Dissecting a carcass to investigate further is not an option as, like spirits, they leave no remains upon death.
+
+Despite their placid appearance, they carry a potent venom. Even brief contact causes excruciating pain. Lake keepers strongly advise wearing tinted goggles to resist the lure of their glow, and never touching them under any circumstances.";"다른 지역 개체와 달리, 이곳의 뭉치벌레는 몸체의 색이 창백하고 어두운 곳에서 희미하게 발광하는 빛을 낸다. 호수 특유의 수질과 그 속에 녹아든, 유메 공주의 성만을 위해 가공된 복사꽃 자원의 성분이 이 특이한 외형의 원인으로 추정된다. 그 빛을 바라보면 묘하게 마음이 가라앉는다고 하나, 이유는 밝혀지지 않았다.
+
+물에 뜰 수 있는 것은 신체 밀도가 낮거나 특수한 부력 기관을 지닌 덕으로 보이나, 죽을 때 사체가 남지 않는 정령의 특성도 함께 지니고 있는 탓에 해부가 불가능, 어느 쪽도 사실로는 확인되지 않았다. 수면 위를 떠다니는 모습이 자주 관찰되며, 떠 있는 채로 잠들기도 한다.
+
+온순해 보이는 겉모습과 달리 강한 맹독을 지니고 있다. 잠깐만 닿아도 극심한 통증을 유발하므로, 호수 관리인들은 그 빛에 현혹되지 않도록 빛 차단 안경을 착용하거나, 절대 손대지 말 것을 강력히 권고한다.";"В отличие от других региональных разновидностей, здешние жуки-клубочки имеют бледную окраску и слабо светятся в темноте. Предполагается, что необычный облик обусловлен двумя факторами: особым составом озёрной воды и Алыми цветами, обработанными специально для замка Принцессы Юмэ. По рассказам, их свечение странным образом успокаивает наблюдателей, хотя причина этого неизвестна.
+
+Их часто видят дрейфующими по поверхности воды, где они даже спят. Возможно, это объясняется низкой плотностью тела или особым органом плавучести, но ни одна из гипотез пока не подтверждена. Вскрытие для дальнейшего исследования невозможно: подобно духам, после смерти они не оставляют останков.
+
+Несмотря на безмятежный вид, они обладают сильным ядом. Даже краткое прикосновение вызывает мучительную боль. Смотрители озера настоятельно рекомендуют носить затемнённые очки, чтобы не поддаться очарованию их свечения, и ни при каких обстоятельствах не прикасаться к ним."
+ItemTable;107;144698992590012416;"* Diet: Drifting Crimson Blossom petals
+* Appearance: Pale, almost translucent with a faint bioluminescent glow
+* Temperament: Extremely sluggish, but highly venomous to the touch
+* Activity Patterns: No distinct day-night cycle
+* Habits: Floats on the water and often sleeps while drifting";"* 먹이: 미세 유기물과 물에 젖은 복사꽃 조각
+* 외형: 창백하고 거의 투명한 몸, 희미한 생체 발광
+* 성질: 느긋함. 외부 자극에 느리게 반응함
+* 활동: 뚜렷한 주야 구분 없음
+* 습성: 수면에 떠다니며, 떠내려가는 채로 잠드는 일이 많음";"* Питание: плавающие лепестки Алых цветов
+* Внешность: бледное, почти прозрачное тело со слабым биолюминесцентным свечением
+* Характер: крайне медлительный, но очень ядовитый при прикосновении
+* Активность: без выраженного суточного цикла
+* Повадки: плавает на поверхности воды и часто спит во время дрейфа"
+ItemTable;108;144699154116853760;Crimson Gardens;화륜성;Алые сады
+ItemTable;109;144699501614940160;Bronze Citadel;청동성;Бронзовая цитадель
+ItemTable;110;144699561836756992;Kotosen District;코토센 구역;Район Котосэн
+ItemTable;111;144699592279015424;Lake ;호수;Озеро 
+ItemTable;112;144701310471454720;"Regardless of their region or habitat, bundlebugs are found in unusually high concentrations around the Seven Princesses.
+
+When a bundlebug spots one of the Princesses, it will instinctively move toward her, regardless of its usual behavioral patterns. This attraction occurs without any apparent food stimulus or external influence.
+
+In some recorded cases, entire clusters have been observed reacting simultaneously, including individuals hidden beneath the water's surface or deep within distant pipe networks.
+
+The cause of such behavior remains unknown, though it has been hypothesized that bundlebugs are drawn to a specific energy or life force emanating from the princesses.";"지역과 서식지를 막론하고, 뭉치벌레는 일곱 공주 주변에서 유독 높은 밀도로 발견된다.
+
+공주를 발견한 뭉치벌레는 평소의 행동 양상과 무관하게 본능적으로 그쪽을 향해 움직인다. 이 유인 현상은 뚜렷한 먹이 자극이나 외부 요인 없이 일어난다.
+
+일부 기록에 따르면, 수면 아래나 먼 배관망 깊숙이 숨어 있던 개체까지 포함해 무리 전체가 동시에 반응한 사례도 있다.
+
+이 행동의 원인은 아직 밝혀지지 않았다. 공주들에게서 나오는 모종의 특이한 기운이나 생명력에 이끌리는 것이라는 가설이 제기되어 있다.";"Независимо от региона и среды обитания жуки-клубочки в необычайно большом количестве собираются вокруг Семи Принцесс.
+
+Заметив одну из Принцесс, жук-клубочек инстинктивно направляется к ней, независимо от своих обычных повадок. Это влечение возникает без видимого пищевого стимула или внешнего воздействия.
+
+В некоторых задокументированных случаях целые группы реагировали одновременно, включая особей, скрытых под водой или глубоко в отдалённых сетях труб.
+
+Причина такого поведения неизвестна, однако существует гипотеза, что жуков привлекает особая энергия или жизненная сила, исходящая от принцесс."
+ItemTable;113;144701314225356800;"Diet: Microscopic organic matter and aquatic plants found around the lake
+Appearance: Pale, almost translucent bodies with a faint bioluminescent glow
+Temperament: Docile; responds slowly to external stimuli
+Activity Patterns: No distinct day-night cycle
+Habits: Floats on the water's surface and often sleeps while drifting";"그런데 막상 바깥에 내놓고 나니 걱정이 끝이 없더라고. 증기관 온기에만 익숙하던 아이들이 이 땅의 돌풍을 견딜 수 있을지... 지지대를 더 세워야 할지, 당분간이라도 유리 덮개라도 씌워 둬야 할지...
+
+한참을 노심초사하다 문득, 나무가 쓰러지지 않도록 지키는 것과 나무가 자라도록 돕는 것은 아주 다른 일이라고, 언제인가, 누군가에게서 들었던 것 같은 한마디를 떠올렸어.
+
+<i>쓰러지지 않도록 지키는 것. 자라도록 돕는 것... </i>
+
+온실에서 너무 곱게만 자란 묘목들은 키가 웃자랐지만 속이 무르지. 바깥에서 자라난다면 속은 단단하겠지만, 그리 단단해질 수 있기까지 살아남는 아이들은 몇 되지 않고 말야.
+
+생각해 보면 이리도 아리송한 것들투성이야. 무리와 어울리지 못하는 뭉치벌레 쿄로를 언제까지 나의 방에 두어도 되는 걸까?  늘 제 또래에 비해 소심하고 조용할 유키에게는 어떤 이야기를 해 주어야 할까? ";"Питание: микроскопические органические частицы и водные растения в окрестностях озера
+Внешность: бледное, почти прозрачное тело со слабым биолюминесцентным свечением
+Характер: миролюбивый; медленно реагирует на внешние раздражители
+Активность: без выраженного суточного цикла
+Повадки: плавает на поверхности воды и часто спит во время дрейфа"
+ItemTable;114;144701320407760896;- Common Behavior -;- 공통 행동 -;- Общие особенности поведения -
+ItemTable;115;144985584927981568;"Written by Yuki and Kiru
+Illustrated by Kanae";"작성: 유키, 키루
+삽화: 카나에";"Авторы: Юки и Киру
+Иллюстрации: Канаэ"
+TutorialTable;1;37505186611060736;Stack Marks;표식 중첩;Накопление меток
+TutorialTable;2;37505186611060737;Marks can stack up to <color=yellow>three times.</color>;표식은 <color=yellow>최대 세 개</color>까지 중첩됩니다.;Метки могут накапливаться до <color=yellow>трёх раз.</color>
+TutorialTable;3;37505186611060738;Each stack increases <color=yellow>detonation damage.</color>;중첩된 표식이 많을수록 <color=yellow>폭발 위력</color>이 증가합니다.;Каждая метка увеличивает <color=yellow>урон от взрыва.</color>
+TutorialTable;4;37505186611060739;Marks can stack up to <color=yellow>three times.</color>;표식은 <color=yellow>최대 세 개</color>까지 중첩됩니다.;Метки могут накапливаться до <color=yellow>трёх раз.</color>
+TutorialTable;5;37505186611060740;Each stack increases <color=yellow>detonation damage.</color>;중첩된 표식이 많을수록 <color=yellow>폭발 위력</color>이 증가합니다.;Каждая метка увеличивает <color=yellow>урон от взрыва.</color>
+TutorialTable;6;37505186611060741;Blink to Kunai;수리검 순간 이동;Рывок к кунаю
+TutorialTable;7;37505186611060742;{Key:Throw} Throw a <color=yellow>Kunai</color> toward the cursor.;;{Key:Throw} Бросьте <color=yellow>кунай</color> в направлении курсора.
+TutorialTable;8;37505186611060743;{Key:ShurikenMove} <color=yellow>Blink</color> to the lodged Kunai.;{Key:ShurikenMove} 수리검이 꽂힌 위치로 <color=yellow>순간 이동</color>합니다.;{Key:ShurikenMove} <color=yellow>Переместитесь</color> к застрявшему кунаю.
+TutorialTable;9;37505186611060744;;;
+TutorialTable;10;37505186611060745;;;
+TutorialTable;11;37505186611060746;{Key:GP_Throw&ShurikenMove} <color=yellow>Blink</color> to the lodged Kunai.;{Key:GP_Throw&ShurikenMove} 수리검이 꽂힌 위치로 <color=yellow>순간 이동</color>합니다.;{Key:GP_Throw&ShurikenMove} <color=yellow>Переместитесь</color> к застрявшему кунаю.
+TutorialTable;12;37505186611060747;{Key:ShurikenCancel} <color=yellow>Recall</color> the lodged Kunai.;{Key:ShurikenCancel} <color=yellow>수리검을 회수</color>합니다.;{Key:ShurikenCancel} <color=yellow>Верните</color> застрявший кунай.
+TutorialTable;13;37505186611060748;{Key:ShurikenCancel} <color=yellow>Recall</color> the lodged Kunai.;{Key:ShurikenCancel} <color=yellow>수리검을 회수</color>합니다.;{Key:ShurikenCancel} <color=yellow>Верните</color> застрявший кунай.
+TutorialTable;14;37505186611060749;{Key:Throw} Throw Kunai;{Key:Throw} 수리검 던지기;{Key:Throw} Бросить кунай
+TutorialTable;15;37505186611060750;{Key:Throw&ShurikenMove} Throw Kunai;{Key:Throw&ShurikenMove} 수리검 던지기;{Key:Throw&ShurikenMove} Бросить кунай
+TutorialTable;16;37505186611060751;{Key:ShurikenMove} Kunai Blink;{Key:ShurikenMove} 수리검 순간 이동;{Key:ShurikenMove} Рывок к кунаю
+TutorialTable;17;37505186611060752;{Key:Throw&ShurikenMove} Kunai Blink;{Key:Throw&ShurikenMove} 수리검 순간 이동;{Key:Throw&ShurikenMove} Рывок к кунаю
+TutorialTable;18;37505186611060753;Stamina;기력;Выносливость
+TutorialTable;19;37505186611060754;Kunai Blink <color=yellow>consumes Stamina.</color>;수리검 순간 이동 시 <color=yellow>기력을 소모</color>합니다.;Рывок к кунаю <color=yellow>расходует выносливость.</color>
+TutorialTable;20;37505186611060755;You cannot <color=yellow>Blink</color> when Stamina is low.;기력이 부족하면 수리검 순간 이동이 <color=yellow>불가능</color>합니다.;При низкой выносливости <color=yellow>рывок</color> невозможен.
+TutorialTable;21;37505186611060756;Kunai Blink <color=yellow>consumes Stamina.</color>;수리검 이동 시 <color=yellow>기력을 소모</color>합니다.;Рывок к кунаю <color=yellow>расходует выносливость.</color>
+TutorialTable;22;37505186611060757;You cannot <color=yellow>Blink</color> when Stamina is low.;기력이 부족하면 수리검 순간 이동이 <color=yellow>불가능</color>합니다.;При низкой выносливости <color=yellow>рывок</color> невозможен.
+TutorialTable;23;37505186611060758;{Key:Attack} Hit enemies to <color=yellow>restore Stamina.</color>;{Key:Attack} 적을 베면 <color=yellow>기력을 회복</color>합니다.;{Key:Attack} Атакуйте врагов, чтобы <color=yellow>восстановить выносливость.</color>
+TutorialTable;24;37505186611060759;{Key:GP_Attack} Hit enemies to <color=yellow>restore Stamina</color>;{Key:GP_Attack} 적을 베면 <color=yellow>기력을 회복</color>합니다.;{Key:GP_Attack} Атакуйте врагов, чтобы <color=yellow>восстановить выносливость</color>
+TutorialTable;25;136968366218797056;;;
+TutorialTable;26;136968366231379968;연구 일지;연구 일지;Исследовательский журнал
+TutorialTable;27;136968366231379969;;;
+TutorialTable;28;136968366231379970;이름;이름;Название
+TutorialTable;29;136968366231379971;;;
+TutorialTable;30;136968366231379972;설명;설명;Описание
+TutorialTable;31;136968366403346435;;;
+TutorialTable;32;136968366407540738;Recall Kunai;수리검 회수;Вернуть кунай
+TutorialTable;33;136968366411735040;Restore Stamina;기력 회복;Восстановить выносливость
+TutorialTable;34;137402619817615360;;;
+TutorialTable;35;137402619872141312;;;
+TutorialTable;36;138880130674057216;;;
+TutorialTable;37;138880130724388864;;;
+TutorialTable;38;141066026890551296;{Key:Attack} Slash Enemy to Restore Stamina;{Key:Attack} 적을 베어서 기력 회복;{Key:Attack} Ударьте врага, чтобы восстановить выносливость
+TutorialTable;39;142152964657635328;{Key:Attack} Slash;{Key:Attack} 베기;{Key:Attack} Удар
+TutorialTable;40;142444094282182656;{Key:Jump} Jump to Wall;{Key:Jump} 벽으로 점프;{Key:Jump} Прыжок к стене
+TutorialTable;41;142870199451430912;{Key:Horizontal:negative}{Key:Horizontal:positive} Move Left / Right;{Key:Horizontal:negative}{Key:Horizontal:positive} 좌우 이동;{Key:Horizontal:negative}{Key:Horizontal:positive} Движение влево / вправо
+TutorialTable;42;142870960432394240;{Key:Vertical:positive}{Key:Vertical:negative} Move Up / Down;{Key:Vertical:positive}{Key:Vertical:negative} 상하 이동;{Key:Vertical:positive}{Key:Vertical:negative} Движение вверх / вниз
+TutorialTable;43;143118509863329792;{Key:Interactive} Interact;{Key:Interactive} 상호작용;{Key:Interactive} Взаимодействие
+TutorialTable;44;143124991434547200;Marked Strike;표식 공격;Удар по метке
+TutorialTable;45;143124991459713024;{Key:Throw} Throw a <color=yellow>Kunai</color> at an enemy.;{Key:Throw} 적에게 <color=yellow>수리검</color>을 던집니다.;{Key:Throw} Бросьте <color=yellow>кунай</color> во врага.
+TutorialTable;46;143124991459713025;{Key:GP_Throw&ShurikenMove} Throw a <color=yellow>Kunai</color> at an enemy.;{Key:GP_Throw&ShurikenMove} 적에게 <color=yellow>수리검</color>을 던집니다.;{Key:GP_Throw&ShurikenMove} Бросьте <color=yellow>кунай</color> во врага.
+TutorialTable;47;143124991459713026;{Key:ShurikenMove} Blink to an enemy to <color=yellow>apply a Mark.</color>;{Key:ShurikenMove} 적에게 순간 이동하면 <color=yellow>표식이 생성</color>됩니다.;{Key:ShurikenMove} Мгновенно переместитесь к врагу, чтобы <color=yellow>наложить метку.</color>
+TutorialTable;48;143124991459713027;{Key:GP_Throw&ShurikenMove} Blink to an enemy to <color=yellow>apply a Mark.</color>;{Key:GP_Throw&ShurikenMove} 적에게 순간 이동하면 <color=yellow>표식이 생성</color>됩니다.;{Key:GP_Throw&ShurikenMove} Мгновенно переместитесь к врагу, чтобы <color=yellow>наложить метку.</color>
+TutorialTable;49;143124991476490240;Marked Strike;표식 공격;Удар по метке
+TutorialTable;50;143124991476490241;{Key:DashAttack} Slash within the Mark's <color=yellow>detonation radius</color> to detonate it.;{Key:DashAttack} 표식의 <color=yellow>폭발 범위 안에서</color> 적을 베면 표식이 폭발합니다.;{Key:DashAttack} Нанесите удар в пределах <color=yellow>радиуса взрыва</color> метки, чтобы взорвать её.
+TutorialTable;51;143124991476490242;{Key:GP_Attack} Slash within the Mark's <color=yellow>detonation radius</color> to detonate it.;{Key:GP_Attack} 표식의 <color=yellow>폭발 범위 안에서</color> 적을 가리키며 베면 표식이 폭발합니다.;{Key:GP_Attack} Нанесите удар в пределах <color=yellow>радиуса взрыва</color> метки, чтобы взорвать её.
+TutorialTable;52;143124991476490243;Marked Strike;표식 공격;Удар по метке
+TutorialTable;53;143124991476490244;You cannot detonate the Mark from outside its detonation radius.;폭발 범위를 벗어나면 표식을 폭발시킬 수 없습니다.;За пределами радиуса взрыва метку нельзя взорвать.
+TutorialTable;54;143124991476490245;You cannot detonate the Mark from outside its detonation radius.;폭발 범위를 벗어나면 표식을 폭발시킬 수 없습니다.;За пределами радиуса взрыва метку нельзя взорвать.
+TutorialTable;55;143128832636870656;Perfect Dodge;저스트 회피;Идеальное уклонение
+TutorialTable;56;143128832645259264;{Key:Dash} Dash just before taking a hit to perform a <color=yellow>Perfect Dodge.</color>;{Key:Dash} 적의 공격에 <color=yellow>맞기 직전에 대시</color>하면 발동합니다.;{Key:Dash} Совершите рывок перед самым попаданием, чтобы выполнить <color=yellow>идеальное уклонение.</color>
+TutorialTable;57;143128832645259265;{Key:GP_Dash} Dash just before taking a hit to perform a <color=yellow>Perfect Dodge.</color>;{Key:GP_Dash} 적의 공격에 <color=yellow>맞기 직전에 대시</color>하면 발동합니다.;{Key:GP_Dash} Совершите рывок перед самым попаданием, чтобы выполнить <color=yellow>идеальное уклонение.</color>
+TutorialTable;58;143128832645259266;A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>;저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.;Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>
+TutorialTable;59;143128832645259267;A successful Perfect Dodge <color=yellow>fully restores Stamina.</color>;저스트 회피에 성공하면 <color=yellow>기력을 모두 회복</color>합니다.;Успешное идеальное уклонение <color=yellow>полностью восстанавливает выносливость.</color>
+TutorialTable;60;143129011955949568;Explosive Kunai;도화 수리검;Взрывной кунай
+TutorialTable;61;143129011968532480;{Key:SkillSlot1} Throw an Explosive Kunai using <color=yellow>Stamina.</color>;{Key:SkillSlot1} <color=yellow>기력을 소모</color>해 도화 수리검을 던집니다.;{Key:SkillSlot1} Бросьте взрывной кунай, расходуя <color=yellow>выносливость.</color>
+TutorialTable;62;143129011968532481;{Key:GP_SkillSlot1} Throw an Explosive Kunai using <color=yellow>Stamina.</color>;{Key:GP_SkillSlot1} <color=yellow>기력을 소모</color>해 도화 수리검을 던집니다.;{Key:GP_SkillSlot1} Бросьте взрывной кунай, расходуя <color=yellow>выносливость.</color>
+TutorialTable;63;143129011968532482;Once it sticks, the Kunai <color=yellow>explodes after a short delay</color>, damaging nearby enemies.;수리검이 꽂히면 <color=yellow>일정 시간 후 폭발</color>해 주변 적에게 피해를 줍니다.;Вонзившись в цель, кунай <color=yellow>взрывается спустя короткое время</color>, нанося урон ближайшим врагам.
+TutorialTable;64;143129011968532483;Once it sticks, the Kunai <color=yellow>explodes after a short delay</color>, damaging nearby enemies.;수리검이 꽂히면 <color=yellow>일정 시간 후 폭발</color>해 주변 적에게 피해를 줍니다.;Вонзившись в цель, кунай <color=yellow>взрывается спустя короткое время</color>, нанося урон ближайшим врагам.
+TutorialTable;65;143129174799802368;Assassination;암살;Скрытное убийство
+TutorialTable;66;143129174808190976;{Key:GP_Attack}Ambush unaware enemies from behind to assassinate them.;{Key:Attack} 적에게 들키지 않고 <color=yellow>등 뒤로 접근</color>하면 암살할 수 있습니다.;{Key:GP_Attack}Подкрадитесь к ничего не подозревающему врагу сзади и убейте его.
+TutorialTable;67;143129174808190977;{Key:GP_Attack} Attack unaware enemies from behind to <color=yellow>assassinate them.</color>;{Key:GP_Attack} 적에게 들키지 않고 <color=yellow>등 뒤로 접근</color>하면 암살할 수 있습니다.;{Key:GP_Attack} Атакуйте ничего не подозревающего врага со спины, чтобы <color=yellow>скрытно убить его.</color>
+TutorialTable;68;143129174808190978;Stay behind an enemy for too long and they'll notice you.;적의 등 뒤에 오래 머무르면 발각되어 암살할 수 없습니다.;Если слишком долго стоять за спиной врага, он вас заметит.
+TutorialTable;69;143129174808190979;Stay behind an enemy for too long and they'll notice you.;적의 등 뒤에 오래 머무르면 발각되어 암살할 수 없습니다.;Если слишком долго стоять за спиной врага, он вас заметит.
+TutorialTable;70;143176350021890048;{Key:Throw} Throw Kunai at Enemy;{Key:Throw} 적에게 수리검 던지기;{Key:Throw} Бросьте кунай во врага
+TutorialTable;71;143176406003265536;{Key:ShurikenMove} Blink to Apply a Mark;{Key:ShurikenMove} 순간 이동으로 표식 생성;{Key:ShurikenMove} Переместитесь к врагу, чтобы наложить метку
+TutorialTable;72;143176459560333312;{Key:DashAttack} Slash to Detonate Mark;{Key:DashAttack} 표식 폭발시키기;{Key:DashAttack} Нанесите удар, чтобы взорвать метку
+TutorialTable;73;143176625277284352;{Key:Throw} Throw Kunai at Enemy;{Key:Throw} 적에게 수리검 던지기;{Key:Throw} Бросьте кунай во врага
+TutorialTable;74;143176656520654848;{Key:ShurikenMove} Blink to Enemy;{Key:ShurikenMove} 적에게 순간 이동;{Key:ShurikenMove} Переместитесь к врагу
+TutorialTable;75;143179940186730496;When hit, your <color=yellow>Soul Shard</color> escapes into a strong enemy.;피격 시 <color=yellow>영혼 파편</color>이 빠져나와 강한 적에게 깃듭니다.;При получении урона ваш <color=yellow>осколок души</color> перемещается в сильного врага.
+TutorialTable;76;143181554834386944;If you take damage again without your Soul Shard, you <color=yellow>die.</color>;영혼 파편을 잃은 채 다시 피해를 입으면 <color=yellow>사망</color>합니다.;Если вы снова получите урон без осколка души, то <color=yellow>погибнете.</color>
+TutorialTable;77;143184725895983104;{Key:ShurikenMove} Blink to Apply a Mark;{Key:ShurikenMove} 순간 이동으로 표식 생성;{Key:ShurikenMove} Переместитесь к врагу, чтобы наложить метку
+TutorialTable;78;143184781227241472;{Key:DashAttack} Slash to Detonate Mark;{Key:DashAttack} 표식 폭발시키기;{Key:DashAttack} Нанесите удар, чтобы взорвать метку
+TutorialTable;79;143185379481792512;Dodge at the last moment to perform a Perfect Dodge.;공격 직전 회피 시 저스트 회피;Уклонитесь в последний момент, чтобы выполнить идеальное уклонение.
+TutorialTable;80;143205642628227072;{Key:Throw} Throw Kunai at Enemy;{Key:Throw} 표적에 수리검 던지기;{Key:Throw} Бросьте кунай во врага
+TutorialTable;81;143205642657587200;{Key:GP_Throw&ShurikenMove} Throw Kunai at Enemy;{Key:GP_Throw&ShurikenMove} 표적에 수리검 던지기;{Key:GP_Throw&ShurikenMove} Бросьте кунай во врага
+TutorialTable;82;143205642741473280;{Key:GP_Throw&ShurikenMove} Throw Kunai at Enemy;{Key:GP_Throw&ShurikenMove} 적에게 수리검 던지기;{Key:GP_Throw&ShurikenMove} Бросьте кунай во врага
+TutorialTable;83;143205642741473281;{Key:GP_Throw&ShurikenMove} Blink to Apply a Mark;{Key:GP_Throw&ShurikenMove} 순간 이동으로 표식 생성;{Key:GP_Throw&ShurikenMove} Телепортируйтесь, чтобы наложить метку
+TutorialTable;84;143205642741473282;{Key:GP_Attack} Aim and Slash to Detonate Mark;{Key:GP_Attack} 조준 후 표식 폭발시키기;{Key:GP_Attack} Прицельтесь и нанесите удар, чтобы взорвать метку
+TutorialTable;85;143205642745667584;{Key:Throw} Throw Kunai at Enemy;{Key:Throw} 적에게 수리검 던지기;{Key:Throw} Бросьте кунай во врага
+TutorialTable;86;143205642745667585;{Key:GP_Throw&ShurikenMove} Throw Kunai at Enemy;{Key:GP_Throw&ShurikenMove} 적에게 수리검 던지기;{Key:GP_Throw&ShurikenMove} Бросьте кунай во врага
+TutorialTable;87;143205642745667586;{Key:GP_Throw&ShurikenMove} Blink to Apply a Mark;{Key:GP_Throw&ShurikenMove} 순간 이동으로 표식 생성;{Key:GP_Throw&ShurikenMove} Телепортируйтесь, чтобы наложить метку
+TutorialTable;88;143205642745667587;{Key:GP_Attack} Slash to Detonate Mark;{Key:GP_Attack} 표식 폭발시키기;{Key:GP_Attack} Нанесите удар, чтобы взорвать метку
+TutorialTable;89;143205642749861888;{Key:Dash} Dash;{Key:Dash} 대시;{Key:Dash} Рывок
+TutorialTable;90;143205642749861889;{Key:GP_Dash} Dash;{Key:GP_Dash} 대시;{Key:GP_Dash} Рывок
+TutorialTable;91;143205642775027712;Wall Climb;벽에 붙어 벽 타기;Взбирание по стене
+TutorialTable;92;143205642775027713;{Key:Dash} Dash;{Key:Dash} 대시;{Key:Dash} Рывок
+TutorialTable;93;143205642779222016;{Key:Jump} Double Jump;{Key:Jump} 공중에서 2단 점프;{Key:Jump} Двойной прыжок
+TutorialTable;94;143205642779222017;{Key:Vertical:negative}{Key:+}{Key:Jump} Drop Through;{Key:Vertical:negative}{Key:+}{Key:Jump} 하단 점프;{Key:Vertical:negative}{Key:+}{Key:Jump} Прыжок сквозь платформу вниз
+TutorialTable;95;143205642783416320;{Key:Jump} Jump;{Key:Jump} 점프;{Key:Jump} Прыжок
+TutorialTable;96;143205642795999232;{Key:Jump} Wall Jump;{Key:Jump} 벽에서 점프;{Key:Jump} Прыжок от стены
+TutorialTable;97;143205642795999233;{Key:GP_Throw&ShurikenMove} Throw Kunai at Enemy;{Key:GP_Throw&ShurikenMove} 적에게 수리검 던지기;{Key:GP_Throw&ShurikenMove} Бросьте кунай во врага
+TutorialTable;98;143205642795999234;{Key:GP_Throw&ShurikenMove} Blink to Enemy;{Key:GP_Throw&ShurikenMove} 적에게 순간 이동;{Key:GP_Throw&ShurikenMove} Телепортируйтесь к врагу
+TutorialTable;99;143556432735756288;Collectible Acquired;수집품 획득;Коллекционный предмет получен
+TutorialTable;100;143556433171963904;Collectible Acquired;수집품 획득;Коллекционный предмет получен
+TutorialTable;101;143556433171963905;아이템 이름;아이템 이름;Название предмета
+TutorialTable;102;143556433373290496;New Skill;새로운 기술;Новый навык
+TutorialTable;103;143556433373290497;기술 이름;기술 이름;Название навыка
+TutorialTable;104;143556433373290498;기술 설명;기술 설명;Описание навыка
+TutorialTable;105;143557981125992448;Collectible Acquired;수집품 획득;Коллекционный предмет получен
+TutorialTable;106;143557981176324101;아이템 이름;아이템 이름;Название предмета
+TutorialTable;107;143598191897468928;"It’s a shame. The boy’s loyalty was misplaced.
+
+The Dragon Lord commends you for your efforts 
+and has instructed me to give you this, 
+should your path prove arduous.
+
+This kunai is crafted from Holy Jade, a material 
+capable of drawing in surrounding energy.
+
+In the garden of Princess Kanae, 
+it will absorb the explosive power of the Crimson Blossoms 
+and take on a crimson hue.
+
+May His blessing be with you.";"가여운 소년입니다. 
+충심이 향할 곳을 잘못 고른 모양이군요.
+
+천신님께서 당신의 수고를 치하하시며,
+길이 험하거든 이것을 사용하시라 하셨습니다.
+천옥으로 제작되어, 주변 힘을 머금을 수 있는 수리검입니다.
+
+현재 계신 카나에 공주의 화륜성에서라면, 
+복사꽃의 폭발하는 힘을 품고 붉은빛을 띠게 되겠지요.
+
+그럼, 당신께 천신님의 가호가 깃들길.";"Как жаль. Этот юноша был предан не тому, кому следовало.
+
+Владыка драконов высоко ценит ваши усилия
+и велел передать вам это,
+если ваш путь окажется труден.
+
+Этот кунай изготовлен из священного нефрита,
+способного впитывать окружающую энергию.
+
+В саду Принцессы Канаэ
+он впитает взрывную силу Алых цветов
+и окрасится в багряный цвет.
+
+Да пребудет с вами Его благословение."
+TutorialTable;108;143958963089563648;Kunai Teleport;수리검 이동;Телепортация к кунаю
+TutorialTable;109;143958963106340864;Stamina;기력;Выносливость
+TutorialTable;110;143958963106340865;Mark Attack;표식 공격;Атака по метке
+TutorialTable;111;143958963106340866;Mark Stacking;표식 중첩;Накопление меток
+TutorialTable;112;143958963106340867;Just Dodge;저스트 회피;Идеальное уклонение
+TutorialTable;113;143958963106340868;Assassination;암살;Скрытное убийство
+TutorialTable;114;143958963106340869;Soul Recovery;영혼 회수;Возвращение души
+TutorialTable;115;143958963106340870;Explosive Kunai;폭발 수리검;Взрывной кунай
+TutorialTable;116;144012956396072960;When hit, your <color=yellow>Soul Shard</color> escapes into a strong enemy.;피격 시<color=yellow> 영혼 파편</color>이 빠져나와 강한 적에게 깃듭니다.;При получении урона ваш <color=yellow>осколок души</color> покидает тело и вселяется в сильного врага.
+TutorialTable;117;144013203503493120;If you take damage again without your Soul Shard, you <color=yellow>die.</color>;영혼 파편을 잃은 채 다시 피해를 입으면 <color=yellow>사망</color>합니다.;Если вы снова получите урон без осколка души, то <color=yellow>погибнете.</color>
+TutorialTable;118;144265283437060096;Soul Flame;영혼 불꽃;Пламя души
+TutorialTable;119;144265283495780352;Touch a Soul Flame to <color=yellow>save your progress.</color>;영혼 불꽃에 닿으면 <color=yellow>진행 상황이 저장</color>됩니다.;Коснитесь пламени души, чтобы <color=yellow>сохранить прогресс.</color>
+TutorialTable;120;144265283495780353;Upon death, you'll <color=yellow>respawn at the last Soul Flame</color> you touched.;사망하면 <color=yellow>마지막으로 닿은 영혼 불꽃</color>에서 다시 시작합니다.;После гибели вы <color=yellow>возродитесь у последнего пламени души</color>, которого коснулись.
+TutorialTable;121;144265283499974656;Soul Flame;영혼 불꽃;Пламя души
+TutorialTable;122;144265283499974657;Touch a Soul Flame to <color=yellow>increase your movement speed.</color>;영혼 불꽃에 닿으면 <color=yellow>이동 속도가 증가</color>합니다.;Коснитесь пламени души, чтобы <color=yellow>увеличить скорость передвижения.</color>
+TutorialTable;123;144265283499974658;Defeat enemies to fill the <color=yellow>Soul Flame gauge</color> and maintain your speed boost.;적을 처치해 <color=yellow>영혼 불꽃 게이지</color>를 채우면 빠른 이동 속도가 유지됩니다.;Побеждайте врагов, чтобы заполнить <color=yellow>шкалу пламени души</color> и сохранить повышенную скорость.
+TutorialTable;124;144265283499974659;;;
+TutorialTable;125;144569648785907712;Reclaim Soul;영혼 회수;Вернуть душу
+TutorialTable;126;144569648823656448;Reclaim Soul;영혼 회수;Вернуть душу
+TutorialTable;127;144569648823656449;<color=yellow>Defeat the enemy</color> holding your Soul Shard to reclaim it.;영혼 파편이 깃든 <color=yellow>적을 처치</color>하면 파편을 회수합니다.;<color=yellow>Победите врага</color>, в котором находится ваш осколок души, чтобы вернуть его.
+TutorialTable;128;144569648823656450;Reclaiming your Soul Shard lets you survive <color=yellow>one more</color> hit.;영혼 파편을 회수하면 공격을 <color=yellow>한 번 더</color> 버틸 수 있습니다.;Вернув осколок души, вы сможете выдержать <color=yellow>ещё один</color> удар.
+TutorialTable;129;145349437083869184;It's locked. <br>Looks like I need a key.;잠겨 있다. 열쇠가 필요한 모양이다.;Заперто. <br>Похоже, нужен ключ.
+TutorialTable;130;149734062063005696;Throw Kunai;수리검 던지기;Бросок куная
+TutorialTable;131;149734470420443136;{Key:GP_RightStick} Aim direction.;{Key:GP_RightStick} 수리검 던질 방향을 조준합니다.;{Key:GP_RightStick} Выберите направление броска.
+TutorialTable;132;149734576427282432;{Key:GP_Throw&ShurikenMove} Throw a <color=yellow>Kunai</color> in the aimed direction.;{Key:GP_Throw&ShurikenMove} 조준한 방향으로 <color=yellow>수리검</color>을 던집니다.;{Key:GP_Throw&ShurikenMove} Бросьте <color=yellow>кунай</color> в выбранном направлении.
+TutorialTable;133;149737517229977600;{Key:Throw} Throw a <color=yellow>Kunai</color> toward the cursor.;{Key:Throw} 마우스 커서 방향으로 <color=yellow>수리검</color>을 던집니다.;{Key:Throw} Бросьте <color=yellow>кунай</color> в сторону курсора.
+ReportTable;1;3664764928;URGENT DISPATCH;긴급 전문;СРОЧНАЯ ДЕПЕША
+ReportTable;2;3673153536;CRIMSON GARDENS OUTPOST / WALL PATROL TEAM 1;화륜성 지부 / 성벽 정찰조 1팀;ПОСТ АЛЫХ САДОВ / ПАТРУЛЬ СТЕНЫ № 1
+ReportTable;3;3673153537;"SIGHTINGS OF IZUNA THE REAPER, <waitfor=0.5>EXECUTIONER OF THE HIGH REALM.
+
+FIRST SPOTTED AT THE NORTHEAST CASTLE WALL BRIDGE.";"천계의 집행자, <waitfor=0.5>사신 이즈나 현현.
+
+화륜성 북동쪽 성벽 진입교에서 최초 포착.";"ОБНАРУЖЕНА ИДЗУНА, ЖНЕЦ, <waitfor=0.5>ПАЛАЧ НЕБЕСНОГО МИРА.
+
+ВПЕРВЫЕ ЗАМЕЧЕНА НА МОСТУ У СЕВЕРО-ВОСТОЧНОЙ СТЕНЫ ЗАМКА."
+ReportTable;4;3673153538;STATUS REPORT;현장 보고;ОПЕРАТИВНЫЙ ОТЧЁТ
+ReportTable;5;3677347840;CRIMSON GARDENS OUTPOST / WALL PATROL TEAM 1;화륜성 지부 / 성벽 정찰조 1팀;ПОСТ АЛЫХ САДОВ / ПАТРУЛЬ СТЕНЫ № 1
+ReportTable;6;3677347841;CASTLE-WIDE ALERT ISSUED. <waitfor=0.5>SECURITY LEVEL ELEVATED.;성내 비상 경보 발령 및 경비 태세 격상.;В ЗАМКЕ ОБЪЯВЛЕНА ТРЕВОГА. <waitfor=0.5>УСИЛЕНЫ МЕРЫ ОХРАНЫ.
+ReportTable;7;3677347842;STATUS REPORT;현장 보고;ОПЕРАТИВНЫЙ ОТЧЁТ
+ReportTable;8;3677347843;CRIMSON GARDENS OUTPOST / CASTLE PATROL TEAM 2;화륜성 지부 / 성내 정찰조 2팀 ;ПОСТ АЛЫХ САДОВ / ПАТРУЛЬ ЗАМКА № 2
+ReportTable;9;3677347844;REAPER HAS NEUTRALIZED WALL GUARDIAN. <waitfor=0.5>ENTERED THE EAST SECTOR, <waitfor=0.5>PETAL PROCESSING PLANT NO. 3.;사신, <waitfor=0.5>성벽 수호병 무력화. <waitfor=0.5>직후 화륜성 동측 제 3 원료 가공소 진입.;ЖНЕЦ НЕЙТРАЛИЗОВАЛ СТРАЖА СТЕНЫ. <waitfor=0.5>ПРОНИК В ВОСТОЧНЫЙ СЕКТОР, <waitfor=0.5>НА ЗАВОД ПО ПЕРЕРАБОТКЕ ЛЕПЕСТКОВ № 3.
+ReportTable;10;3677347845;STATUS REPORT;현장 보고;ОПЕРАТИВНЫЙ ОТЧЁТ
+ReportTable;11;3677347846;CRIMSON GARDENS OUTPOST / LOOKOUTS;화륜성 지부 / 망원 관측조;ПОСТ АЛЫХ САДОВ / НАБЛЮДАТЕЛИ
+ReportTable;12;3677347847;REAPER MADE CONTACT WITH PRINCESS KANAE. <waitfor=0.5>BATTLE ATOP PLATFORM 8 FOLLOWED BY REAPER'S FALL. <waitfor=0.5>PRESUMED DEAD.;사신, <waitfor=0.5>카나에 공주 대면. <waitfor=0.5>코토센 지구 방면 8번 승강장 위에서 난전 후 추락. <waitfor=0.5>사망으로 추정.;ЖНЕЦ ВСТРЕТИЛСЯ С ПРИНЦЕССОЙ КАНАЭ. <waitfor=0.5>ПОСЛЕ БОЯ НА ПЛАТФОРМЕ № 8 ЖНЕЦ СОРВАЛСЯ ВНИЗ. <waitfor=0.5>ПРЕДПОЛОЖИТЕЛЬНО ПОГИБ.
+ReportTable;13;3677347848;STATUS UPDATE;상황 갱신;СВОДКА ОБСТАНОВКИ
+ReportTable;14;3677347849;CRIMSON GARDENS OUTPOST / INTELLIGENCE;화륜성 지부 / 첩보조;ПОСТ АЛЫХ САДОВ / РАЗВЕДКА
+ReportTable;15;3677347850;REAPER CONFIRMED ALIVE AND ACTIVE. <waitfor=0.5>ENTERED THE CASTLE VIA THE CENTRAL RESEARCH WING.;사신, <waitfor=0.5>생존 및 재출현 확인. <waitfor=0.5>중앙 연구동을 경유해 성 내궁으로 진입한 것으로 파악됨.;ПОДТВЕРЖДЕНО: ЖНЕЦ ЖИВ И ПРОДОЛЖАЕТ ДЕЙСТВОВАТЬ. <waitfor=0.5>ПРОНИК В ЗАМОК ЧЕРЕЗ ЦЕНТРАЛЬНОЕ ИССЛЕДОВАТЕЛЬСКОЕ КРЫЛО.
+ReportTable;16;3677347851;TRANSMITTED;발신;ПЕРЕДАНО
+ReportTable;17;3677347852;REMAINING FORCES;잔존 병력;ОСТАВШИЕСЯ СИЛЫ
+ReportTable;18;3677347853;NONE;없음;НЕТ
+ReportTable;19;3677347854;;명;чел.
+ReportTable;20;3677347855;URGENT DISPATCH;긴급 전문;СРОЧНАЯ ДЕПЕША
+ReportTable;21;3677347856;CRIMSON GARDENS OUTPOST / LOOKOUTS;화륜성 지부 / 첨탑 감시조;ПОСТ АЛЫХ САДОВ / НАБЛЮДАТЕЛИ
+ReportTable;22;3677347857;REAPER HAS NEUTRALIZED FINAL LINE OF DEFENSE <waitfor=0.5>INFILTRATED THE TOP-FLOOR AUDIENCE HALL.;사신 이즈나, <waitfor=0.5>최종 방어선 무력화 후 내궁 최상층 알현실로 진입.;ЖНЕЦ НЕЙТРАЛИЗОВАЛ ПОСЛЕДНИЙ РУБЕЖ ОБОРОНЫ. <waitfor=0.5>ПРОНИК В ТРОННЫЙ ЗАЛ НА ВЕРХНЕМ ЭТАЖЕ.
+ReportTable;23;3677347858;FINAL REPORT;최종 보고;ИТОГОВЫЙ ОТЧЁТ
+ReportTable;24;3677347859;CRIMSON GARDENS OUTPOST / LOOKOUTS;화륜성 지부 / 첨탑 감시조;ПОСТ АЛЫХ САДОВ / НАБЛЮДАТЕЛИ
+ReportTable;25;3677347860;LUMINOUS ENTITY, <waitfor=0.5>POSSIBLY THE PRINCESS'S SOUL, <waitfor=0.5>ABSORBED BY REAPER.<waitfor=0.5><br>PRINCESS KANAE: <waitfor=0.5>PRESUMED DEAD.;카나에 공주의 혼으로 추정되는 발광체가 사신의 신체에 흡수됨. <waitfor=0.5>카나에 공주, <waitfor=0.5>사망으로 추정.;СВЕТЯЩАЯСЯ СУЩНОСТЬ, <waitfor=0.5>ПРЕДПОЛОЖИТЕЛЬНО ДУША ПРИНЦЕССЫ, <waitfor=0.5>ПОГЛОЩЕНА ЖНЕЦОМ.<waitfor=0.5><br>ПРИНЦЕССА КАНАЭ: <waitfor=0.5>ПРЕДПОЛОЖИТЕЛЬНО ПОГИБЛА.
+BarkTable;1;143874185292144640;<size=30><shake>W-<waitfor=0.3>Wait... The Reaper?! Why...!<waitfor=1.5>;<shake>뭐, <waitfor=0.3>뭐야... <waitfor=0.3>사신이 왜...!;<size=30><shake>П-<waitfor=0.3>Постойте... Жнец?! Почему...?!<waitfor=1.5>
+BarkTable;2;143874185304727552;<shake>S-<waitfor=0.3>Stay back...!<waitfor=1.5>;<shake>오, <waitfor=0.3>오지 마...!<waitfor=0.3> 오지 마!;<shake>Н-<waitfor=0.3>Не подходи...!<waitfor=1.5>
+BarkTable;3;143874192548290560;Huh...? <waitfor=0.3>Th-They said<waitfor=0.3> the Reaper was dead...!<waitfor=1.5>;어...? <waitfor=0.3>자, <waitfor=0.3>잠깐... <waitfor=0.3>분명 죽었다고...;Что...? <waitfor=0.3>Г-Говорили же,<waitfor=0.3> что Жнец погиб...!<waitfor=1.5>
+BarkTable;4;143874192548290561;<size=30><shake>Wh-<waitfor=0.4>What is going on!<waitfor=1.5>;<size=30><shake>마, <waitfor=0.3>말도 안 돼...! <waitfor=0.3>젠장, <waitfor=0.3>젠장!<waitfor=1.5>;<size=30><shake>Ч-<waitfor=0.4>Что происходит?!<waitfor=1.5>
+BarkTable;5;143874195970842624;All units,<waitfor=0.3> {impact s=0.28 t=1}<size=30>commence <waitfor=0.3>{impact s=0.28 t=1}operation!;전원,<waitfor=0.3> {impact s=0.28 t=1}<size=30>작전 <waitfor=0.3>{impact s=0.28 t=1}개시!;Всем отрядам,<waitfor=0.3> {impact s=0.28 t=1}<size=30>начать <waitfor=0.3>{impact s=0.28 t=1}операцию!
+BarkTable;6;144950874562576384;<shake>Eep—!<waitfor=1.5>;<shake>히익—!<waitfor=1.5>;<shake>А-а-а!<waitfor=1.5>
+BarkTable;7;144953789536747520;{impact s=0.28 t=1}<size=30>Hold formation!;{impact s=0.28 t=1}<size=30>진형을 유지하라!;{impact s=0.28 t=1}<size=30>Держать строй!
+BarkTable;8;144997021100531712;<shake>Just keep walking... <waitfor=0.4>Just keep walking...<waitfor=2.5>;<shake>그냥 지나가라... <waitfor=0.4>그냥 지나가라...<waitfor=2.5>;<shake>Только бы мимо... <waitfor=0.4>Только бы мимо...<waitfor=2.5>
+BarkTable;9;144997021796786176;Let's go!;가자!;Вперёд!
+BarkTable;10;261944807211008;;;
+BarkTable;11;262229034221568;;;
+BarkTable;12;262241822654464;Young Handmaid;어린 시녀;Юная служанка
+BarkTable;13;262251570216960;;;
+BarkTable;14;262262169223168;;;
+BarkTable;15;262269672833024;;;
+BarkTable;16;262287934832640;;;
+BarkTable;17;262606777434112;<shake><color=#676767>We are doomed... <waitfor=0.5>Doomed...!;<shake><color=#676767>천벌이야... <waitfor=0.3>천벌이 시작된 거야...!;<shake><color=#676767>Мы обречены... <waitfor=0.5>Обречены...!
+BarkTable;18;262610166431744;;;
+BarkTable;19;356252101107712;The damage assessment has arrived, Miss Yuki. <waitfor=0.5><br>It reports we've lost <color=#E3363E>three-tenths of the castle’s forces.;피해 추산치가 도착했습니다, <waitfor=0.4>유키 님. <waitfor=0.5>성 전체 병력의 <br><color=#E3363E>삼 할을 잃었다고 합니다.;Пришла сводка о потерях, госпожа Юки. <waitfor=0.5><br>Согласно отчёту, мы потеряли <color=#E3363E>три десятых гарнизона замка.
+BarkTable;20;356252193382400;Yes, I should have it ready for the Princess within the hour.;네, <waitfor=0.4>한 시간 정도면 공주님께 보고드릴 수 있을 것 같네요.;Да, думаю, через час отчёт будет готов для Принцессы.
+BarkTable;21;356252193382401;...Ah, <waitfor=0.4>Miss Yuki. <waitfor=0.4>About your brother...;...... <waitfor=0.4>아, <waitfor=0.4>유키 님. <waitfor=0.4>아키 님의 일은...;...Ах, <waitfor=0.4>госпожа Юки. <waitfor=0.4>Насчёт вашего брата...
+BarkTable;22;356252193382402;...Oh, <waitfor=0.2>uh, <waitfor=0.2>of course.<waitfor=0.5> I’ll start by checking last winter’s inventory.;... <waitfor=0.4>아,<waitfor=0.2> 그, <waitfor=0.2>알겠습니다.<waitfor=0.5> 지난겨울의 재고 목록부터 <br>확인해 보도록 하겠습니다.;...А, <waitfor=0.2>э-э, <waitfor=0.2>конечно.<waitfor=0.5> Начну с проверки запасов за прошлую зиму.
+BarkTable;23;356252906414080;...I'll calculate how many blossoms are needed for repairs <waitfor=0.5>and send the figures to the emergency storehouse.;...... <waitfor=0.5>복구에 필요한 복사꽃은 제가 산출해 <br>비상 창고에 전달할게요.;...Я подсчитаю, сколько цветов потребуется для восстановления, <waitfor=0.5>и передам данные на резервный склад.
+BarkTable;24;356252906414081;In the meantime, could you check our timber and brass stocks and make note of any shortages?;그동안 목재와 놋쇠의 재고를 파악하고, <waitfor=0.4><br>부족분을 정리해 주실 수 있나요?;А пока не могли бы вы проверить запасы древесины и латуни и составить список недостающих материалов?
+BarkTable;25;356252910608384;......;......;......
+BarkTable;26;356252910608385;Thank you for thinking of him. <waitfor=0.2>But right now... <waitfor=0.2>I want to be of use to the Princess <waitfor=0.2>and this castle.;마음 써 주셔서 감사해요. <waitfor=0.2>하지만 지금은...<waitfor=0.3> 당장은, <waitfor=0.2>공주님과 이 성에 도움이 되고 싶어요.;Спасибо, что помните о нём. <waitfor=0.2>Но сейчас... <waitfor=0.2>я хочу быть полезной Принцессе <waitfor=0.2>и этому замку.
+BarkTable;27;1463789533782016;Yuki;유키;Юки
+BarkTable;28;2146945467408384;;;
+BarkTable;29;2148357416935424;;;
+BarkTable;30;2154129869758464;Yuki;유키;Юки
+BarkTable;31;2154197158977536;;;
+BarkTable;32;2154224430342144;Yuki;유키;Юки
+BarkTable;33;2154255296225280;Yuki;유키;Юки
+BarkTable;34;2154285524574208;;;
+BarkTable;35;3964148252663808;<shake><color=#676767>Th-<waitfor=0.3>The Reaper...?;<shake><color=#676767>사...<waitfor=0.3> 사신...?;<shake><color=#676767>Ж-<waitfor=0.3>Жнец...?
+BarkTable;36;3973836860022784;;;
+BarkTable;37;7561288333869056;;;
+BarkTable;38;7561360282959872;;;
+# contributor: ChatGPT (перевод)
